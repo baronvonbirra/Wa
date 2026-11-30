@@ -407,6 +407,121 @@ export const TRIP_DATA: TripItinerary = {
           "accommodationId": "hotel-2",
           "activities": [
             {
+              "id": "act-4-5",
+              "title": "Mirador Shibuya SKY",
+              "locationQuery": "Shibuya Sky Tokyo",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Shibuya SKY",
+                "subtitle": "24 de Diciembre • Shibuya",
+                "summary": "El mirador al aire libre de la azotea de Shibuya Scramble Square, a 229 metros de altura, con vistas de 360° sobre el cruce, Harajuku y toda la ciudad.",
+                "pills": [
+                  {
+                    "label": "Consejo Práctico",
+                    "text": "Las entradas son con hora fija y las franjas del atardecer se agotan rápido: reservadlas online con antelación. Arriba hace viento y frío, así que id bien abrigados.",
+                    "type": "general"
+                  },
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Con el cielo despejado se puede ver el Monte Fuji en el horizonte; en invierno el aire es más limpio y hay más probabilidades de lograrlo.",
+                    "type": "geography"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-4-7",
+              "title": "Estatua de Hachiko",
+              "locationQuery": "Hachiko Statue Shibuya Station",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Estatua de Hachiko",
+                "subtitle": "24 de Diciembre • Shibuya",
+                "summary": "La estatua del perro Akita más fiel de la historia, frente a la estación de Shibuya.",
+                "pills": [
+                  {
+                    "label": "Dato Emotivo",
+                    "text": "Hachiko esperaba cada tarde en esta estación a su dueño, el profesor Hidesaburō Ueno. Aunque el profesor falleció en 1925, Hachiko siguió acudiendo durante casi diez años.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Dato Cultural",
+                    "text": "La estatua actual es de 1948: la original de 1934 se fundió durante la guerra. Hoy es el punto de quedada más famoso de Tokio, junto a la salida Hachikō de la estación JR.",
+                    "type": "cultural"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-4-4",
+              "title": "Cruce de Shibuya (Shibuya Scramble)",
+              "locationQuery": "Shibuya Crossing Tokyo",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Cruce de Shibuya (Shibuya Scramble)",
+                "subtitle": "24 de Diciembre • Shibuya",
+                "summary": "El cruce peatonal más concurrido del planeta: con cada semáforo en verde pueden cruzar hasta 3.000 personas desde todas las direcciones a la vez.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Todos los semáforos para vehículos se ponen en rojo a la vez y la gente cruza incluso en diagonal. Pese al caos aparente, todo fluye con una coordinación sorprendente.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Consejo para Fotos",
+                    "text": "Para verlo desde arriba, además de Shibuya SKY, las ventanas y pasarelas de los edificios frente al cruce ofrecen buenas vistas.",
+                    "type": "general"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-4-8",
+              "title": "Nintendo TOKYO (Shibuya PARCO)",
+              "locationQuery": "Nintendo TOKYO Shibuya PARCO",
+              "type": "shopping",
+              "learnInfo": {
+                "title": "Nintendo TOKYO",
+                "subtitle": "24 de Diciembre • Shibuya PARCO (6F)",
+                "summary": "La primera tienda oficial de Nintendo en Japón, abierta en 2019 en la planta 6 de Shibuya PARCO, con juegos, consolas y merchandising exclusivo de Japón.",
+                "pills": [
+                  {
+                    "label": "Cultura Pop",
+                    "text": "Por la tienda veréis figuras a gran tamaño de Mario, Link y la chica Inkling de Splatoon: ideales para la foto familiar.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Dato Práctico",
+                    "text": "Peluches, chapas y llaveros son lo más vendido, y hay artículos que solo se encuentran en Japón. En esa misma planta está el Pokémon Center.",
+                    "type": "general"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-4-9",
+              "title": "Pokémon Center Shibuya (Shibuya PARCO)",
+              "locationQuery": "Pokemon Center Shibuya",
+              "type": "shopping",
+              "learnInfo": {
+                "title": "Pokémon Center Shibuya",
+                "subtitle": "24 de Diciembre • Shibuya PARCO (6F)",
+                "summary": "La tienda oficial de Pokémon de Shibuya, en la misma planta que Nintendo TOKYO, con peluches, cartas y artículos propios de esta tienda.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Un Mewtwo gigante da la bienvenida en la entrada de la tienda: parada obligatoria para la foto.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Dato Práctico",
+                    "text": "Está a pocos pasos de Nintendo TOKYO, así que se pueden visitar seguidas. En fechas señaladas puede haber cola para entrar.",
+                    "type": "general"
+                  }
+                ]
+              }
+            },
+            {
               "id": "act-4-1",
               "title": "Santuario Meiji Jingu",
               "locationQuery": "Meiji Jingu Shrine Tokyo",
@@ -420,6 +535,29 @@ export const TRIP_DATA: TripItinerary = {
                     "label": "Dato Curioso",
                     "text": "Al entrar veréis un muro enorme con barriles de sake decorados (Kazaridaru), donados anualmente a los dioses del santuario.",
                     "type": "historical"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-4-10",
+              "title": "Harry Potter Shop Harajuku",
+              "locationQuery": "Harry Potter Shop Harajuku",
+              "type": "shopping",
+              "learnInfo": {
+                "title": "Harry Potter Shop Harajuku",
+                "subtitle": "24 de Diciembre • Harajuku",
+                "summary": "La primera tienda insignia de Harry Potter en Japón, inaugurada en agosto de 2025 en Harajuku y ambientada en el Bosque Prohibido.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Dentro hay árboles altos, búhos de aspecto muy real y criaturas mágicas, con Buckbeak el hipogrifo como estrella de la exposición.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Dato Práctico",
+                    "text": "Tiene un bar de Butterbeer para hacer una pausa y un bollo exclusivo de Harajuku con forma de Buckbeak, sabor pizza. Abre de 11:00 a 21:00.",
+                    "type": "general"
                   }
                 ]
               }
@@ -446,40 +584,85 @@ export const TRIP_DATA: TripItinerary = {
               "id": "act-4-3",
               "title": "Avenida Omotesando",
               "locationQuery": "Omotesando Avenue Tokyo",
-              "type": "sights"
-            },
-            {
-              "id": "act-4-4",
-              "title": "Cruce de Shibuya (Shibuya Scramble)",
-              "locationQuery": "Shibuya Crossing Tokyo",
               "type": "sights",
               "learnInfo": {
-                "title": "Cruce de Shibuya y Estatua de Hachiko",
-                "subtitle": "24 de Diciembre • Shibuya",
-                "summary": "El cruce peatonal más concurrido del planeta (hasta 3.000 personas cruzan en un solo verde) y la estatua del perro Akita más fiel de la historia.",
+                "title": "Avenida Omotesando",
+                "subtitle": "24 de Diciembre • Omotesando",
+                "summary": "Un elegante bulevar bordeado de zelkovas (keyaki), a menudo comparado con los Campos Elíseos de París.",
                 "pills": [
                   {
-                    "label": "Dato Emotivo",
-                    "text": "Hachiko esperó a su dueño fallecido en la estación de Shibuya cada día durante casi 10 años.",
+                    "label": "Dato Cultural",
+                    "text": "Su nombre significa 'camino de aproximación frontal': nació como el acceso principal al santuario Meiji, que acabáis de visitar.",
+                    "type": "cultural"
+                  },
+                  {
+                    "label": "Dato Arquitectónico",
+                    "text": "Es un escaparate de arquitectura de autor: fijaos en Omotesando Hills (Tadao Ando) y en el edificio de Tod's (Toyo Ito).",
                     "type": "historical"
                   }
                 ]
               }
             },
             {
-              "id": "act-4-5",
-              "title": "Mirador Shibuya Sky",
-              "locationQuery": "Shibuya Sky Tokyo",
-              "type": "sights",
+              "id": "act-4-11",
+              "title": "Kiddy Land Harajuku",
+              "locationQuery": "Kiddy Land Harajuku",
+              "type": "shopping",
               "learnInfo": {
-                "title": "Shibuya SKY & Nintendo/Pokémon Store (Shibuya Parco)",
-                "subtitle": "24 de Diciembre • Shibuya",
-                "summary": "Un mirador al aire libre a 229 metros de altura y la tienda oficial de Nintendo con una figura a tamaño real de Mewtwo en incubadora.",
+                "title": "Kiddy Land Harajuku",
+                "subtitle": "24 de Diciembre • Omotesando",
+                "summary": "Una de las jugueterías más famosas de Tokio, en plena avenida Omotesando, con varias plantas llenas de personajes: Sanrio (Hello Kitty), Studio Ghibli, Snoopy, Rilakkuma y más.",
                 "pills": [
                   {
-                    "label": "Cultura Pop",
-                    "text": "En la tienda oficial de Nintendo podrás contemplar estatuas a tamaño real de Mario, Link y Mewtwo.",
+                    "label": "Dato Divertido",
+                    "text": "Es parada obligada para los peques: buscad los rincones dedicados a Hello Kitty y a Totoro y sus amigos de Studio Ghibli.",
                     "type": "funFact"
+                  },
+                  {
+                    "label": "Dato Práctico",
+                    "text": "Está en la propia avenida, así que encaja a la perfección en el paseo de Omotesando antes de coger el metro.",
+                    "type": "general"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-4-12",
+              "title": "Estación Aoyama-itchōme",
+              "locationQuery": "Aoyama-itchome Station Tokyo",
+              "type": "transit",
+              "learnInfo": {
+                "title": "Estación Aoyama-itchōme",
+                "subtitle": "24 de Diciembre • Aoyama • Transporte",
+                "summary": "Estación de metro en la avenida Aoyama-dōri donde enlazan las líneas Ginza, Hanzōmon y Toei Ōedo. Desde aquí se llega a Roppongi en una sola parada por la línea Ōedo.",
+                "pills": [
+                  {
+                    "label": "Consejo Práctico",
+                    "text": "Con una tarjeta IC (Suica o PASMO) se enlaza entre Tokyo Metro y Toei sin comprar billetes aparte: basta con pasarla por el torno en cada entrada y salida.",
+                    "type": "general"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-4-13",
+              "title": "Estación Roppongi",
+              "locationQuery": "Roppongi Station Tokyo",
+              "type": "transit",
+              "learnInfo": {
+                "title": "Estación Roppongi",
+                "subtitle": "24 de Diciembre • Roppongi • Transporte",
+                "summary": "Estación de las líneas Hibiya y Toei Ōedo, a pocos minutos a pie de Roppongi Hills.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "El andén de la línea Ōedo está a unos 40 metros bajo tierra, de los más profundos de la red: preparad paciencia con las escaleras mecánicas.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Dato Cultural",
+                    "text": "Según la tradición, Roppongi significa 'seis árboles', en referencia a seis familias feudales de la época Edo cuyos apellidos incluían la palabra árbol.",
+                    "type": "cultural"
                   }
                 ]
               }
@@ -490,14 +673,88 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Roppongi Hills Mori Tower",
               "type": "sights",
               "learnInfo": {
-                "title": "Roppongi Hills y Torre de Tokio",
+                "title": "Roppongi Hills",
                 "subtitle": "24 de Diciembre • Roppongi",
-                "summary": "El complejo urbano vanguardista con vistas a la icónica Torre de Tokio iluminada de rojo y blanco para la Nochebuena.",
+                "summary": "El complejo urbano vanguardista de la Mori Tower, con tiendas, jardines y, en Navidad, iluminaciones y ambiente festivo.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Junto a la Mori Tower os espera Maman, la gigantesca araña de bronce de Louise Bourgeois, de unos 10 metros de altura.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Navidad",
+                    "text": "Cada Navidad se organiza una iluminación en la calle Keyakizaka y un mercadillo navideño. Confirmad fechas y horarios en la web oficial del complejo.",
+                    "type": "cultural"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-4-14",
+              "title": "Torre de Tokio",
+              "locationQuery": "Tokyo Tower",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Torre de Tokio",
+                "subtitle": "24 de Diciembre • Shiba / Roppongi",
+                "summary": "El símbolo de la ciudad desde 1958, de 333 metros y pintada de rojo anaranjado y blanco, visible desde Roppongi Hills.",
                 "pills": [
                   {
                     "label": "Dato Arquitectónico",
-                    "text": "La Torre de Tokio se inspiró en la Torre Eiffel de París pero mide 332,9 metros (3 metros más alta) y luce iluminación especial navideña.",
+                    "text": "Se inspiró en la Torre Eiffel de París, pero es unos 3 metros más alta. Se construyó en 1958 como torre de antenas de televisión.",
                     "type": "historical"
+                  },
+                  {
+                    "label": "Dato Práctico",
+                    "text": "Tiene dos miradores (Main Deck a 150 m y Top Deck a 250 m). Su iluminación nocturna cambia según la época del año y en Navidad suele lucir versiones especiales.",
+                    "type": "general"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-4-15",
+              "title": "ONE PIECE Mugiwara Store (Shibuya)",
+              "locationQuery": "ONE PIECE Mugiwara Store Shibuya",
+              "type": "shopping",
+              "learnInfo": {
+                "title": "ONE PIECE Mugiwara Store (Shibuya)",
+                "subtitle": "24 de Diciembre • Shibuya • MAGNET by SHIBUYA109",
+                "summary": "La tienda oficial de ONE PIECE de Shibuya, a un paso del cruce, con merchandising del manga y anime, máquinas gachapon y figuras a tamaño real.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Hay figuras a tamaño real de personajes como Chopper y Zoro para haceros fotos con la tripulación.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Dato Cultural",
+                    "text": "'Mugiwara' significa 'sombrero de paja': es el nombre con el que se conoce a la tripulación de Luffy. Confirmad horario y planta en la web oficial antes de ir.",
+                    "type": "cultural"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-4-16",
+              "title": "Jump Shop (Shibuya PARCO)",
+              "locationQuery": "JUMP SHOP Shibuya PARCO",
+              "type": "shopping",
+              "learnInfo": {
+                "title": "Jump Shop Shibuya PARCO",
+                "subtitle": "24 de Diciembre • Shibuya PARCO (6F)",
+                "summary": "La tienda oficial de Weekly Shōnen Jump (editorial Shueisha), con merchandising de ONE PIECE, My Hero Academia y otras series, en la planta 6 de Shibuya PARCO.",
+                "pills": [
+                  {
+                    "label": "Dato Cultural",
+                    "text": "Weekly Shōnen Jump es la revista semanal donde nacieron series como Dragon Ball, Naruto y One Piece.",
+                    "type": "cultural"
+                  },
+                  {
+                    "label": "Dato Práctico",
+                    "text": "La tienda abre de 10:00 a 21:00. Si la dejáis para el final del día, llegad con margen antes del cierre.",
+                    "type": "general"
                   }
                 ]
               }
@@ -505,18 +762,25 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "shops": [
             {
-              "id": "shop-4-1",
-              "name": "MEGA Don Quijote Shibuya",
-              "category": "Compras Generales / Tax Free",
-              "note": "Tienda gigante de 8 plantas con cosmética, dulces y merchandising.",
-              "locationQuery": "MEGA Don Quijote Shibuya"
+              "id": "shop-4-2",
+              "name": "Nintendo TOKYO (Shibuya PARCO)",
+              "category": "Gaming & Pop Culture",
+              "note": "Planta 6 de Shibuya PARCO. Figuras de Mario, Link y Splatoon y merchandising exclusivo de Japón.",
+              "locationQuery": "Nintendo TOKYO Shibuya PARCO"
             },
             {
-              "id": "shop-4-2",
-              "name": "Shibuya PARCO (Nintendo TOKYO & Pokémon Center)",
-              "category": "Gaming & Pop Culture",
-              "note": "Tienda oficial de Nintendo, Pokémon Center Shibuya y Capcom Store.",
-              "locationQuery": "Shibuya PARCO Nintendo TOKYO"
+              "id": "shop-4-4",
+              "name": "Pokémon Center Shibuya",
+              "category": "Pokémon",
+              "note": "Planta 6 de Shibuya PARCO, con un Mewtwo gigante en la entrada.",
+              "locationQuery": "Pokemon Center Shibuya"
+            },
+            {
+              "id": "shop-4-5",
+              "name": "Harry Potter Shop Harajuku",
+              "category": "Harry Potter",
+              "note": "Tienda insignia ambientada en el Bosque Prohibido, con bar de Butterbeer. Abre de 11:00 a 21:00.",
+              "locationQuery": "Harry Potter Shop Harajuku"
             },
             {
               "id": "shop-4-3",
@@ -524,6 +788,27 @@ export const TRIP_DATA: TripItinerary = {
               "category": "Juguetes y Personajes",
               "note": "4 plantas de Sanrio, Studio Ghibli, Snoopy y Rilakkuma.",
               "locationQuery": "Kiddy Land Harajuku"
+            },
+            {
+              "id": "shop-4-6",
+              "name": "ONE PIECE Mugiwara Store Shibuya",
+              "category": "Anime & Manga",
+              "note": "Merchandising oficial de ONE PIECE, gachapon y figuras a tamaño real, junto al cruce de Shibuya.",
+              "locationQuery": "ONE PIECE Mugiwara Store Shibuya"
+            },
+            {
+              "id": "shop-4-7",
+              "name": "Jump Shop (Shibuya PARCO)",
+              "category": "Anime & Manga",
+              "note": "Planta 6 de Shibuya PARCO. Merchandising de Weekly Shōnen Jump; abre de 10:00 a 21:00.",
+              "locationQuery": "JUMP SHOP Shibuya PARCO"
+            },
+            {
+              "id": "shop-4-1",
+              "name": "MEGA Don Quijote Shibuya",
+              "category": "Compras Generales / Tax Free",
+              "note": "Tienda gigante de 8 plantas con cosmética, dulces y merchandising.",
+              "locationQuery": "MEGA Don Quijote Shibuya"
             }
           ],
           "restaurants": [

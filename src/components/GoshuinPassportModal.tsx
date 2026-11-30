@@ -54,7 +54,7 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stage: 'Etapa 1 • Shibuya',
     stageGroup: 'Etapa 1',
     description: 'Cruce de Shibuya / Hachiko Statue.',
-    isUnlocked: (ids) => ids.includes('act-4-4')
+    isUnlocked: (ids) => ids.includes('act-4-4') || ids.includes('act-4-7')
   },
   {
     id: 'crepe-badge',
@@ -472,13 +472,12 @@ export const GoshuinPassportModal: React.FC<GoshuinPassportModalProps> = ({
                   return (
                     <div
                       key={badge.id}
-                      className={`p-2 sm:p-2.5 rounded-2xl border-2 transition-all relative overflow-hidden flex flex-col justify-between select-none squishy ${
-                        unlocked
+                      className={`p-2 sm:p-2.5 rounded-2xl border-2 transition-all relative overflow-hidden flex flex-col justify-between select-none squishy ${unlocked
                           ? badge.id === 'legend-sun-badge'
                             ? 'bg-gradient-to-br from-amber-100 via-yellow-50 to-amber-200 dark:from-amber-950/80 dark:to-yellow-900/80 border-amber-500 shadow-md col-span-3 md:col-span-4'
                             : 'bg-rose-50/90 dark:bg-slate-850 border-rose-500 shadow-sm'
                           : 'bg-slate-100/60 dark:bg-slate-850/40 border-slate-300 dark:border-slate-700 opacity-60 grayscale'
-                      }`}
+                        }`}
                     >
                       {/* Physical Stamp Press & Kumo Cloud Effect for Unlocked */}
                       <div className="flex items-start justify-between gap-1 mb-1 relative">
