@@ -11,9 +11,8 @@ import { SakuraConfetti } from './SakuraConfetti';
 import { GoshuinPassportModal, FEATURED_BADGES } from './GoshuinPassportModal';
 import { JapanScheduleRadarWidget } from './JapanScheduleRadarWidget';
 import { isNewYearSpecialPeriod } from '../data/holidayData';
-import { Accommodation, DayItinerary, Activity, LearnInfo } from '../types/itinerary';
+import { Accommodation, DayItinerary, Activity, LearnInfo, ActivityPractical } from '../types/itinerary';
 import {
-  Search,
   CheckCircle2,
   Circle,
   MapPin,
@@ -22,7 +21,6 @@ import {
   ChevronRight,
   Sparkles,
   ExternalLink,
-  Filter,
   ShoppingBag,
   UtensilsCrossed,
   ChevronDown,
@@ -75,11 +73,113 @@ function getActivityLearnInfo(act: Activity, dayTitle: string): LearnInfo {
   };
 }
 
+function toLocalISODate(date: Date = new Date()): string {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+// Durante el viaje abre en el dia de hoy. Antes (o despues) del viaje se queda en la
+// primera pantalla: Etapa 0 / primer dia.
+function getInitialPosition(): { stageId: number; date: string } {
+  const today = toLocalISODate();
+  for (const stage of TRIP_DATA.stages) {
+    const day = stage.days.find((d) => d.date === today);
+    if (day) return { stageId: stage.stage_id, date: day.date };
+  }
+  const first = TRIP_DATA.stages[0];
+  return { stageId: first.stage_id, date: first.days[0].date };
+}
+
+// Las URLs de Google Maps admiten origen + destino + 9 paradas intermedias como maximo,
+// asi que los dias con muchas paradas se dividen en tramos que enlazan entre si.
+const MAX_ROUTE_POINTS = 11;
+
+interface RouteLeg {
+  url: string;
+  from: number;
+  to: number;
+}
+
+function buildRouteLegs(activities: Activity[]): RouteLeg[] {
+  const stops = activities.filter((a) => a.locationQuery && a.locationQuery.trim().length > 0);
+  if (stops.length < 2) return [];
+
+  const legs: RouteLeg[] = [];
+  for (let start = 0; start < stops.length - 1; start += MAX_ROUTE_POINTS - 1) {
+    const slice = stops.slice(start, start + MAX_ROUTE_POINTS);
+    if (slice.length < 2) break;
+    const params = new URLSearchParams({
+      api: '1',
+      origin: slice[0].locationQuery,
+      destination: slice[slice.length - 1].locationQuery
+    });
+    const waypoints = slice.slice(1, -1).map((s) => s.locationQuery);
+    if (waypoints.length > 0) params.set('waypoints', waypoints.join('|'));
+    legs.push({
+      url: `https://www.google.com/maps/dir/?${params.toString()}`,
+      from: start + 1,
+      to: start + slice.length
+    });
+  }
+  return legs;
+}
+
+const RESERVATION_LABELS: Record<string, string> = {
+  required: 'Reserva obligatoria',
+  recommended: 'Reserva recomendada'
+};
+
+const PracticalInfo: React.FC<{ practical?: ActivityPractical }> = ({ practical }) => {
+  if (!practical) return null;
+  const { hours, closed, reservation, note, bookingUrl, warning } = practical;
+  const reservationLabel = reservation ? RESERVATION_LABELS[reservation] : undefined;
+
+  return (
+    <div className="mt-1.5 space-y-1.5">
+      <div className="flex flex-wrap items-center gap-1.5">
+        {hours && (
+          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+            🕒 {hours}
+          </span>
+        )}
+        {closed && (
+          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+            🚫 {closed}
+          </span>
+        )}
+        {reservationLabel && (
+          <span className="text-[10px] font-black px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-900">
+            🎟️ {reservationLabel}
+          </span>
+        )}
+        {bookingUrl && (
+          <a
+            href={bookingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[10px] font-black px-2 py-0.5 rounded-full bg-rose-50 dark:bg-rose-950/70 text-rose-600 dark:text-rose-300 border border-rose-200 dark:border-rose-900 hover:bg-rose-100"
+          >
+            Reservar ↗
+          </a>
+        )}
+      </div>
+      {note && <p className="text-[11px] font-medium text-slate-500 dark:text-slate-400 leading-snug">{note}</p>}
+      {warning && (
+        <p className="text-[11px] font-bold leading-snug px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200 border border-amber-300 dark:border-amber-800">
+          ⚠️ {warning}
+        </p>
+      )}
+    </div>
+  );
+};
+
 export const ItineraryModule: React.FC = () => {
-  const [activeStageId, setActiveStageId] = useState<number>(0);
-  const [activeDayDate, setActiveDayDate] = useState<string>(TRIP_DATA.stages[0].days[0].date);
-  const [searchQuery, setSearchQuery] = useState<string>('');
-  const [filterState, setFilterState] = useState<'all' | 'pending' | 'completed'>('all');
+  const [initialPosition] = useState(getInitialPosition);
+  const [activeStageId, setActiveStageId] = useState<number>(initialPosition.stageId);
+  const [activeDayDate, setActiveDayDate] = useState<string>(initialPosition.date);
+  const todayISO = toLocalISODate();
   const [selectedAccommodation, setSelectedAccommodation] = useState<Accommodation | null>(null);
 
   // Modal Learn state
@@ -201,46 +301,10 @@ export const ItineraryModule: React.FC = () => {
     }
   };
 
-  const isSearching = searchQuery.trim().length > 0;
-
-  const searchResults = useMemo(() => {
-    if (!isSearching) return [];
-    const query = searchQuery.toLowerCase().trim();
-    const results: { day: DayItinerary; stageName: string; matchedActivities: typeof currentDay.activities }[] = [];
-
-    TRIP_DATA.stages.forEach((stage) => {
-      stage.days.forEach((day) => {
-        const matchesDayTitle = day.title.toLowerCase().includes(query);
-        const matchedActs = day.activities.filter((act) => {
-          const isDone = completed.includes(act.id);
-          if (filterState === 'pending' && isDone) return false;
-          if (filterState === 'completed' && !isDone) return false;
-          return act.title.toLowerCase().includes(query) || matchesDayTitle;
-        });
-
-        if (matchedActs.length > 0) {
-          results.push({
-            day,
-            stageName: stage.name,
-            matchedActivities: matchedActs
-          });
-        }
-      });
-    });
-
-    return results;
-  }, [isSearching, searchQuery, completed, filterState]);
-
   const currentAccommodation = ACCOMMODATIONS_MAP[currentDay.accommodationId];
 
-  const currentDayFilteredActivities = useMemo(() => {
-    return currentDay.activities.filter((act) => {
-      const isDone = isActivityCompleted(act.id);
-      if (filterState === 'pending' && isDone) return false;
-      if (filterState === 'completed' && !isDone) return false;
-      return true;
-    });
-  }, [currentDay, filterState, isActivityCompleted]);
+  const routeLegs = useMemo(() => buildRouteLegs(currentDay.activities), [currentDay]);
+
 
   return (
     <div className="max-w-3xl mx-auto px-4 pt-4 pb-28 font-sans text-slate-800 dark:text-slate-100">
@@ -390,179 +454,12 @@ export const ItineraryModule: React.FC = () => {
         </div>
       </section>
 
-      {/* Global Search & Filter Controls */}
-      <section className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-3 mb-6 shadow-xs space-y-3">
-        <div className="relative">
-          <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
-          <input
-            type="text"
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            placeholder="Buscar templo, restaurante, ciudad o actividad en todo el itinerario..."
-            className="w-full pl-9 pr-4 py-2.5 bg-slate-100 dark:bg-slate-900 border border-transparent focus:border-rose-500 rounded-xl text-xs font-medium focus:outline-hidden transition-all"
-          />
-          {searchQuery && (
-            <button
-              onClick={() => setSearchQuery('')}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold text-slate-400 hover:text-slate-600 dark:hover:text-slate-200"
-            >
-              Limpiar
-            </button>
-          )}
-        </div>
-
-        {/* State Filter Pills */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-1">
-          <span className="text-[11px] font-bold text-slate-400 flex items-center gap-1 shrink-0">
-            <Filter className="w-3.5 h-3.5" />
-            Estado:
-          </span>
-          <button
-            onClick={() => setFilterState('all')}
-            className={`px-3 py-1 rounded-xl text-[11px] font-black shrink-0 min-h-[36px] transition-all ${
-              filterState === 'all'
-                ? 'bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900 shadow-xs'
-                : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400'
-            }`}
-          >
-            Todas ({totalTripActivities})
-          </button>
-          <button
-            onClick={() => setFilterState('pending')}
-            className={`px-3 py-1 rounded-xl text-[11px] font-black shrink-0 min-h-[36px] transition-all ${
-              filterState === 'pending'
-                ? 'bg-amber-500 text-white shadow-xs'
-                : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400'
-            }`}
-          >
-            Pendientes ({totalTripActivities - completedTripActivities})
-          </button>
-          <button
-            onClick={() => setFilterState('completed')}
-            className={`px-3 py-1 rounded-xl text-[11px] font-black shrink-0 min-h-[36px] transition-all ${
-              filterState === 'completed'
-                ? 'bg-emerald-600 text-white shadow-xs'
-                : 'bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-400'
-            }`}
-          >
-            Completadas ({completedTripActivities})
-          </button>
-        </div>
-      </section>
-
       {/* Contextual Weather Widget */}
-      {!isSearching && currentDay.location && currentDay.location !== 'Málaga / Vuelo' && (
+      {currentDay.location && currentDay.location !== 'Málaga / Vuelo' && (
         <WeatherWidget day={currentDay} accommodation={currentAccommodation} />
       )}
 
-      {/* Main Content Area: Search Mode vs. Normal Stage & Day View */}
-      {isSearching ? (
-        /* Search Mode View */
-        <main className="space-y-4">
-          <div className="flex items-center justify-between pb-2 border-b border-slate-200 dark:border-slate-700">
-            <h2 className="text-sm font-black text-rose-600 dark:text-rose-400 uppercase tracking-wider">
-              Resultados de Búsqueda ({searchResults.reduce((acc, r) => acc + r.matchedActivities.length, 0)})
-            </h2>
-            <button
-              onClick={() => setSearchQuery('')}
-              className="text-xs font-bold text-slate-500 hover:text-slate-800 dark:hover:text-white"
-            >
-              Volver al itinerario
-            </button>
-          </div>
-
-          {searchResults.length === 0 ? (
-            <div className="bg-slate-100 dark:bg-slate-800 p-8 rounded-3xl text-center">
-              <span className="text-4xl block mb-2">🔍</span>
-              <p className="text-xs font-bold text-slate-500 dark:text-slate-400">
-                No se encontraron actividades que coincidan con &quot;{searchQuery}&quot;.
-              </p>
-            </div>
-          ) : (
-            searchResults.map(({ day, stageName, matchedActivities }) => (
-              <div
-                key={day.date}
-                className="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-4 shadow-xs"
-              >
-                <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-700 pb-2 mb-3">
-                  <div>
-                    <span className="text-[10px] font-black uppercase text-slate-400 block">{stageName}</span>
-                    <h3 className="text-sm font-black text-slate-900 dark:text-white">{day.title}</h3>
-                  </div>
-                  <button
-                    onClick={() => {
-                      setSearchQuery('');
-                      setActiveDayDate(day.date);
-                      const pStage = TRIP_DATA.stages.find((s) => s.days.some((d) => d.date === day.date));
-                      if (pStage) setActiveStageId(pStage.stage_id);
-                    }}
-                    className="text-[11px] font-black text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-900 px-2.5 py-1 rounded-xl hover:bg-rose-100 transition-all"
-                  >
-                    Ver Día {day.dayIndex} ({day.shortDate})
-                  </button>
-                </div>
-
-                <div className="space-y-2">
-                  {matchedActivities.map((act) => {
-                    const isDone = isActivityCompleted(act.id);
-                    const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-                      act.locationQuery
-                    )}`;
-
-                    return (
-                      <div
-                        key={act.id}
-                        className="flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-900/60"
-                      >
-                        <button
-                          onClick={() => handleToggleActivity(act.id)}
-                          className="flex items-center gap-3 text-left min-h-[44px] flex-grow active:scale-98 transition-all"
-                        >
-                          {isDone ? (
-                            <CheckCircle2 className="w-5 h-5 text-emerald-500 shrink-0" />
-                          ) : (
-                            <Circle className="w-5 h-5 text-slate-400 shrink-0" />
-                          )}
-                          <span
-                            className={`text-xs font-bold ${
-                              isDone
-                                ? 'line-through text-slate-400 dark:text-slate-500'
-                                : 'text-slate-800 dark:text-slate-100'
-                            }`}
-                          >
-                            {act.title}
-                          </span>
-                        </button>
-
-                        <div className="flex items-center gap-1.5 shrink-0">
-                          <button
-                            onClick={() => handleOpenLearnModal(getActivityLearnInfo(act, day.title), stageName)}
-                            className="px-2.5 py-1.5 rounded-xl bg-amber-100 dark:bg-amber-950/80 text-amber-800 dark:text-amber-300 hover:bg-amber-200 font-extrabold text-[10px] flex items-center gap-1 border border-amber-200 dark:border-amber-900 active:scale-95 transition-all"
-                          >
-                            <Lightbulb className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
-                            <span>Aprender</span>
-                          </button>
-
-                          <a
-                            href={mapsUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="w-8 h-8 flex items-center justify-center rounded-xl bg-rose-100 dark:bg-rose-950/80 text-rose-600 dark:text-rose-300 hover:scale-105 transition-all"
-                            title="Abrir en Google Maps"
-                          >
-                            <MapPin className="w-4 h-4" />
-                          </a>
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-            ))
-          )}
-        </main>
-      ) : (
-        /* Normal Itinerary View */
+      {/* Main Content Area */}
         <main className="space-y-5">
           {/* Stage Selector Horizontal Scrollable Bar */}
           <nav className="flex space-x-2 overflow-x-auto pb-2 scrollbar-thin">
@@ -607,6 +504,11 @@ export const ItineraryModule: React.FC = () => {
                     {day.dayIndex === 0 ? 'Día 0' : `Día ${day.dayIndex}`}
                   </span>
                   <span>{day.shortDate}</span>
+                  {day.date === todayISO && (
+                    <span className="text-[9px] px-1.5 py-0.5 rounded-md bg-emerald-100 text-emerald-700 dark:bg-emerald-950 dark:text-emerald-300 font-black border border-emerald-200 dark:border-emerald-800">
+                      HOY
+                    </span>
+                  )}
                   {isShogatsuDate && (
                     <span
                       title="Período de Año Nuevo (Shōgatsu) con horarios especiales"
@@ -681,19 +583,34 @@ export const ItineraryModule: React.FC = () => {
             {/* Listado de Actividades / Puntos de Interés */}
             <div>
               <h3 className="text-xs uppercase font-black tracking-wider text-slate-400 mb-3 flex items-center justify-between">
-                <span>Ruta y Paradas ({currentDayFilteredActivities.length})</span>
+                <span>Ruta y Paradas ({currentDay.activities.length})</span>
                 <span className="text-[10px] font-normal lowercase">Toque para marcar o aprender</span>
               </h3>
 
-              {currentDayFilteredActivities.length === 0 ? (
-                <div className="text-center py-6 bg-slate-50 dark:bg-slate-900/40 rounded-2xl border border-dashed border-slate-200 dark:border-slate-700">
-                  <p className="text-xs font-bold text-slate-400">
-                    No hay actividades con el filtro actual ({filterState}).
-                  </p>
+              {routeLegs.length > 0 && (
+                <div className="mb-3 flex flex-wrap gap-2">
+                  {routeLegs.map((leg, idx) => (
+                    <a
+                      key={leg.url}
+                      href={leg.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="min-h-[44px] px-3.5 py-2 rounded-xl bg-sky-50 dark:bg-sky-950/60 hover:bg-sky-100 text-sky-800 dark:text-sky-200 border border-sky-200 dark:border-sky-900 font-black text-xs flex items-center gap-1.5 active:scale-95 transition-all"
+                      title="Abre la ruta en Google Maps; allí puedes cambiar el modo de transporte"
+                    >
+                      <MapPin className="w-4 h-4 shrink-0" />
+                      <span>
+                        {routeLegs.length === 1
+                          ? `Ruta del día en Google Maps (${leg.to} paradas)`
+                          : `Ruta Tramo ${idx + 1}: paradas ${leg.from}–${leg.to}`}
+                      </span>
+                    </a>
+                  ))}
                 </div>
-              ) : (
+              )}
+
                 <div className="divide-y divide-slate-100 dark:divide-slate-700/60">
-                  {currentDayFilteredActivities.map((act) => {
+                  {currentDay.activities.map((act) => {
                     const isDone = isActivityCompleted(act.id);
                     const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
                       act.locationQuery
@@ -721,9 +638,10 @@ export const ItineraryModule: React.FC = () => {
                             )}
                           </button>
 
+                          <div className="flex-grow min-w-0">
                           <button
                             onClick={() => handleOpenLearnModal(getActivityLearnInfo(act, currentDay.title), currentStage.name)}
-                            className="text-left flex-grow active:scale-98 transition-all"
+                            className="text-left w-full active:scale-98 transition-all"
                           >
                             <span
                               className={`text-sm font-black leading-snug cursor-pointer ${
@@ -735,6 +653,8 @@ export const ItineraryModule: React.FC = () => {
                               {act.title}
                             </span>
                           </button>
+                          <PracticalInfo practical={act.practical} />
+                          </div>
                         </div>
 
                         {/* Actions: Learn Modal + Google Maps */}
@@ -763,7 +683,6 @@ export const ItineraryModule: React.FC = () => {
                     );
                   })}
                 </div>
-              )}
             </div>
           </article>
 
@@ -915,7 +834,6 @@ export const ItineraryModule: React.FC = () => {
             </section>
           )}
         </main>
-      )}
 
       {/* Sticky Bottom Day Paginator Bar */}
       <nav className="fixed bottom-16 left-0 right-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-4 py-2.5 shadow-lg">

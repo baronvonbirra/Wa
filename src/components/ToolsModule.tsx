@@ -1155,9 +1155,6 @@ export const ToolsModule: React.FC = () => {
                 <strong>Corte japonés:</strong> Los patrones de manga y tiro de pantalón son más cortos que en Europa. Ante la duda entre dos tallas, optad por la mayor.
               </li>
               <li>
-                <strong>Tax-Free:</strong> Llevad el pasaporte físico a mano. En compras superiores a 5.000 ¥ (sin impuestos) os descontarán el 10% directo en caja.
-              </li>
-              <li>
                 <strong>Heattech:</strong> La ropa térmica en Uniqlo viene empaquetada; si tenéis dudas de talla, preguntad al personal antes de abrir el precinto.
               </li>
             </ul>

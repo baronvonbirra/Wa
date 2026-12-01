@@ -25,6 +25,8 @@ export const TodoModule: React.FC = () => {
         return Bus;
       case 'documentacion-logistica':
         return ShieldCheck;
+      case 'reservas-visitas':
+        return Sparkles;
       default:
         return FileText;
     }
@@ -92,7 +94,7 @@ export const TodoModule: React.FC = () => {
       </section>
 
       {/* Category Tabs */}
-      <nav className="grid grid-cols-1 sm:grid-cols-3 gap-2 mb-6">
+      <nav className="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-6">
         {TODO_CATEGORIES.map((cat) => {
           const Icon = getCategoryIcon(cat.id);
           const isSelected = cat.id === activeCategoryId;

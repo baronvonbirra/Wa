@@ -25,6 +25,15 @@ export interface LearnInfo {
   pills: LearnPill[];
 }
 
+export interface ActivityPractical {
+  hours?: string; // e.g., "10:00–22:30 (última entrada 21:20)"
+  closed?: string; // e.g., "Cierra el 1 de enero"
+  reservation?: 'required' | 'recommended' | 'none';
+  note?: string;
+  bookingUrl?: string;
+  warning?: string; // conflict between the planned date and the place's schedule
+}
+
 export interface Activity {
   id: string;
   title: string;
@@ -32,6 +41,7 @@ export interface Activity {
   type?: 'transit' | 'hotel' | 'sights' | 'shopping' | 'food' | 'theme_park' | 'culture' | 'checkin' | 'tech_hub';
   coordinates?: [number, number];
   learnInfo?: LearnInfo;
+  practical?: ActivityPractical;
 }
 
 export interface ShopItem {

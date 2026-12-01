@@ -294,6 +294,10 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Día completo en Tokyo Disneyland",
               "locationQuery": "Tokyo Disneyland",
               "type": "theme_park",
+              "practical": {
+                "reservation": "required",
+                "note": "Entrada con fecha obligatoria. Se compra con antelación (ver Reservas en Pre-Viaje)."
+              },
               "learnInfo": {
                 "title": "Tokyo Disneyland",
                 "subtitle": "22 de Diciembre • Parque Temático",
@@ -346,6 +350,10 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Día completo en Tokyo DisneySea",
               "locationQuery": "Tokyo DisneySea",
               "type": "theme_park",
+              "practical": {
+                "reservation": "required",
+                "note": "Entrada con fecha obligatoria. Se compra con antelación (ver Reservas en Pre-Viaje)."
+              },
               "learnInfo": {
                 "title": "Tokyo DisneySea",
                 "subtitle": "23 de Diciembre • Parque Temático",
@@ -411,6 +419,13 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Mirador Shibuya SKY",
               "locationQuery": "Shibuya Sky Tokyo",
               "type": "sights",
+              "practical": {
+                "hours": "10:00–22:30 (última entrada 21:20)",
+                "closed": "Cierra el 1 de enero",
+                "reservation": "recommended",
+                "note": "Entrada con hora fija. Online, adultos: 2.700 ¥ antes de las 15:00 y 3.400 ¥ desde las 15:00. Las entradas infantiles solo se venden en taquilla el mismo día; menores de 5 años gratis. El tramo del atardecer (sobre las 16:30 en diciembre) se agota primero.",
+                "bookingUrl": "https://www.shibuya-scramble-square.com/sky/en/"
+              },
               "learnInfo": {
                 "title": "Shibuya SKY",
                 "subtitle": "24 de Diciembre • Shibuya",
@@ -544,6 +559,9 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Harry Potter Shop Harajuku",
               "locationQuery": "Harry Potter Shop Harajuku",
               "type": "shopping",
+              "practical": {
+                "hours": "11:00–21:00"
+              },
               "learnInfo": {
                 "title": "Harry Potter Shop Harajuku",
                 "subtitle": "24 de Diciembre • Harajuku",
@@ -695,6 +713,10 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Torre de Tokio",
               "locationQuery": "Tokyo Tower",
               "type": "sights",
+              "practical": {
+                "hours": "9:00–23:00 (última entrada 30 min antes)",
+                "note": "Abre todos los días. Main Deck (150 m) desde 1.500 ¥ adultos. Entradas online en en.tokyotower.co.jp/fee/"
+              },
               "learnInfo": {
                 "title": "Torre de Tokio",
                 "subtitle": "24 de Diciembre • Shiba / Roppongi",
@@ -741,6 +763,9 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Jump Shop (Shibuya PARCO)",
               "locationQuery": "JUMP SHOP Shibuya PARCO",
               "type": "shopping",
+              "practical": {
+                "hours": "10:00–21:00"
+              },
               "learnInfo": {
                 "title": "Jump Shop Shibuya PARCO",
                 "subtitle": "24 de Diciembre • Shibuya PARCO (6F)",
@@ -1642,6 +1667,11 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Shinobi No Sato Ninja Village",
               "locationQuery": "Oshino Ninja Village Shinobi no Sato",
               "type": "sights",
+              "practical": {
+                "hours": "9:00–17:00",
+                "closed": "Días de cierre según temporada",
+                "note": "1.900 ¥ adultos, 1.400 ¥ primaria y 1.100 ¥ niños desde 3 años. El 29 de diciembre es martes: confirmad en la web oficial que abre ese día."
+              },
               "learnInfo": {
                             "title": "Shinobi No Sato Ninja Village",
                             "subtitle": "29 de Diciembre • Oshino 🗡️",
@@ -1892,7 +1922,13 @@ export const TRIP_DATA: TripItinerary = {
               "id": "act-11-2",
               "title": "Takayama Jinya (Takayama)",
               "locationQuery": "Takayama Jinya",
-              "type": "sights"
+              "type": "sights",
+              "practical": {
+                "hours": "8:45–16:30 (taquilla hasta 16:00)",
+                "closed": "Cerrado del 29 dic al 3 ene",
+                "note": "Gratis hasta 18 años; adultos 500 ¥.",
+                "warning": "Está en la ruta del 31 de diciembre, pero ese día cierra (cierre de fin de año, del 29 dic al 3 ene). Conviene sustituirlo por otra parada o verlo solo por fuera."
+              }
             },
             {
               "id": "act-11-3",
@@ -1928,6 +1964,11 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Casa Wada (Shirakawa-go)",
               "locationQuery": "Wada House Shirakawago",
               "type": "sights",
+              "practical": {
+                "hours": "9:00–17:00",
+                "closed": "Cierres irregulares",
+                "note": "400 ¥ adultos y 200 ¥ niños. Confirmad el calendario en shirakawa-go.gr.jp/en antes de ir."
+              },
               "learnInfo": {
                             "title": "Casa Wada y Casa Nagase",
                             "subtitle": "31 de Diciembre • Shirakawa-go ❄️",
@@ -2781,6 +2822,11 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Castillo Nijō (Kioto - Tarde)",
               "locationQuery": "Nijo Castle Kyoto",
               "type": "sights",
+              "practical": {
+                "hours": "8:45–16:00 (el castillo cierra a las 17:00)",
+                "closed": "Palacio Ninomaru: martes de enero",
+                "warning": "El 5 de enero es martes: el palacio Ninomaru, el interior más famoso del castillo, está cerrado todos los martes de enero. Los jardines y los muros sí se pueden recorrer. Valorad pasar Nijo a otro día."
+              },
               "learnInfo": {
                             "title": "Castillo Nijō (Kioto - Visita de Tarde)",
                             "subtitle": "05 de Enero • Kioto 🗡️",
@@ -3284,6 +3330,11 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Universal Studios Japan",
               "locationQuery": "Universal Studios Japan",
               "type": "theme_park",
+              "practical": {
+                "reservation": "required",
+                "note": "Entrada con fecha y Express Pass (ver Reservas en Pre-Viaje). El horario cambia cada día: consultad el calendario oficial.",
+                "bookingUrl": "https://www.usj.co.jp/web/en/us"
+              },
               "learnInfo": {
                 "title": "Universal Studios Japan: Super Nintendo World & Harry Potter",
                 "subtitle": "08 de Enero • Osaka 🍄",
@@ -4101,6 +4152,11 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Fish Market Tsukiji Outer Market",
               "locationQuery": "Tsukiji Outer Market Tokyo",
               "type": "food",
+              "practical": {
+                "hours": "Mejor entre 9:00 y 13:00",
+                "closed": "Miércoles, domingos y festivos (buena parte de las tiendas)",
+                "warning": "El 13 de enero es miércoles: gran parte del mercado exterior está cerrado. Conviene ir otro día o comprobar qué puestos abren."
+              },
               "learnInfo": {
                 "title": "Mercado Exterior de Tsukiji (Tsukiji Outer Market)",
                 "subtitle": "13 de Enero • Tsukiji 🐟",

@@ -1,5 +1,5 @@
 import React, { Component, ErrorInfo, ReactNode } from 'react';
-import { AlertTriangle, RefreshCw, Trash2 } from 'lucide-react';
+import { AlertTriangle, RefreshCw } from 'lucide-react';
 
 interface Props {
   children: ReactNode;
@@ -28,20 +28,6 @@ export class ErrorBoundary extends Component<Props, State> {
     window.location.reload();
   };
 
-  private handleResetStorage = () => {
-    try {
-      localStorage.clear();
-      if ('caches' in window) {
-        caches.keys().then((names) => {
-          names.forEach((name) => caches.delete(name));
-        });
-      }
-    } catch (e) {
-      console.error('Error clearing storage:', e);
-    }
-    window.location.reload();
-  };
-
   public render() {
     if (this.state.hasError) {
       return (
@@ -56,7 +42,7 @@ export class ErrorBoundary extends Component<Props, State> {
             </h1>
 
             <p className="text-sm font-medium text-slate-600 mb-6 leading-relaxed">
-              La aplicación ha encontrado un problema inesperado. Puedes intentar recargar la página o restablecer la caché si el problema persiste.
+              La aplicación ha encontrado un problema inesperado. Puedes intentar recargar la página. Tus sellos y tu progreso se conservan.
             </p>
 
             {this.state.error && (
@@ -74,13 +60,6 @@ export class ErrorBoundary extends Component<Props, State> {
                 <span>Recargar Aplicación</span>
               </button>
 
-              <button
-                onClick={this.handleResetStorage}
-                className="w-full bg-slate-100 hover:bg-slate-200 active:scale-95 text-slate-700 font-extrabold text-xs py-2.5 px-4 rounded-xl transition-all flex items-center justify-center gap-2 border border-slate-200"
-              >
-                <Trash2 className="w-3.5 h-3.5 text-slate-500" />
-                <span>Restablecer Datos y Caché</span>
-              </button>
             </div>
           </div>
         </div>

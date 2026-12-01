@@ -81,5 +81,47 @@ export const TODO_CATEGORIES: TodoCategory[] = [
         text: 'Diciembre de 2026 (días previos al vuelo): Activación de eSIM (Ubigi) y guardado de capturas/PDF de los códigos QR de Visit Japan Web.'
       }
     ]
+  },
+  {
+    id: 'reservas-visitas',
+    name: 'Reservas y Visitas',
+    description: 'Entradas con hora fija y cierres que afectan a la ruta. Los horarios completos están en cada parada del itinerario.',
+    items: [
+      {
+        id: 'task-res-shibuya-sky',
+        categoryId: 'reservas-visitas',
+        text: 'Antes del 24 de diciembre: Reservar online Shibuya SKY para los adultos (entrada con hora fija; el tramo del atardecer, sobre las 16:30, se agota primero). Las entradas infantiles solo se compran en taquilla el mismo día y los menores de 5 años entran gratis.'
+      },
+      {
+        id: 'task-res-tokyo-tower',
+        categoryId: 'reservas-visitas',
+        text: 'Opcional, antes del 24 de diciembre: Comprar online las entradas de la Torre de Tokio (en.tokyotower.co.jp/fee/). Abre todos los días de 9:00 a 23:00.'
+      },
+      {
+        id: 'task-res-takayama-jinya',
+        categoryId: 'reservas-visitas',
+        text: 'Replantear el 31 de diciembre: Takayama Jinya cierra del 29 de diciembre al 3 de enero. Sustituirlo por otra parada o verlo solo por fuera.'
+      },
+      {
+        id: 'task-res-wada',
+        categoryId: 'reservas-visitas',
+        text: 'Antes del 31 de diciembre: Consultar el calendario de la Casa Wada (Shirakawa-go), que tiene cierres irregulares (shirakawa-go.gr.jp/en).'
+      },
+      {
+        id: 'task-res-shinobi',
+        categoryId: 'reservas-visitas',
+        text: 'Antes del 29 de diciembre (martes): Confirmar en la web oficial que Shinobi no Sato (Oshino) abre ese día.'
+      },
+      {
+        id: 'task-res-nijo',
+        categoryId: 'reservas-visitas',
+        text: 'Replantear el 5 de enero (martes): el palacio Ninomaru del Castillo Nijō cierra todos los martes de enero. Los jardines sí abren; valorar pasar la visita a otro día.'
+      },
+      {
+        id: 'task-res-tsukiji',
+        categoryId: 'reservas-visitas',
+        text: 'Replantear el 13 de enero (miércoles): gran parte del mercado exterior de Tsukiji cierra los miércoles. Ir otro día o comprobar qué puestos abren.'
+      }
+    ]
   }
 ];

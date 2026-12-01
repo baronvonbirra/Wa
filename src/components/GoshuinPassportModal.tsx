@@ -27,6 +27,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
   },
   // Etapa 1: Tokio (Primera Parte), Disney y Nikko
   {
+    id: 'haneda-badge',
+    name: 'Sello Konnichiwa Japón',
+    achievementName: '¡Aterrizaje Perfecto!',
+    icon: '🛬',
+    stage: 'Etapa 1 • Haneda',
+    stageGroup: 'Etapa 1',
+    description: 'Llegada al Aeropuerto de Haneda.',
+    isUnlocked: (ids) => ids.includes('act-1-1')
+  },
+  {
     id: 'disney-magic-badge',
     name: 'Sello Reino Mágico',
     achievementName: 'Magia Disney en Tokio',
@@ -47,6 +57,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-3-1')
   },
   {
+    id: 'shibuya-sky-badge',
+    name: 'Sello Cielo de Shibuya',
+    achievementName: 'Tokio a Tus Pies',
+    icon: '🌆',
+    stage: 'Etapa 1 • Shibuya SKY',
+    stageGroup: 'Etapa 1',
+    description: 'Mirador Shibuya SKY.',
+    isUnlocked: (ids) => ids.includes('act-4-5')
+  },
+  {
     id: 'hachiko-badge',
     name: 'Sello Amigo de Hachiko',
     achievementName: 'Fidelidad Inquebrantable',
@@ -55,6 +75,36 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stageGroup: 'Etapa 1',
     description: 'Cruce de Shibuya / Hachiko Statue.',
     isUnlocked: (ids) => ids.includes('act-4-4') || ids.includes('act-4-7')
+  },
+  {
+    id: 'nintendo-pokemon-badge',
+    name: 'Sello Maestro Entrenador',
+    achievementName: '¡Hazte con Todos!',
+    icon: '🎮',
+    stage: 'Etapa 1 • Shibuya PARCO',
+    stageGroup: 'Etapa 1',
+    description: 'Nintendo TOKYO / Pokémon Center Shibuya.',
+    isUnlocked: (ids) => ids.includes('act-4-8') || ids.includes('act-4-9')
+  },
+  {
+    id: 'meiji-badge',
+    name: 'Sello Bosque Sagrado',
+    achievementName: 'Silencio en la Gran Ciudad',
+    icon: '⛩️',
+    stage: 'Etapa 1 • Meiji Jingu',
+    stageGroup: 'Etapa 1',
+    description: 'Santuario Meiji Jingu.',
+    isUnlocked: (ids) => ids.includes('act-4-1')
+  },
+  {
+    id: 'harry-potter-badge',
+    name: 'Sello Bosque Prohibido',
+    achievementName: 'Magia en Harajuku',
+    icon: '🪄',
+    stage: 'Etapa 1 • Harajuku',
+    stageGroup: 'Etapa 1',
+    description: 'Harry Potter Shop Harajuku.',
+    isUnlocked: (ids) => ids.includes('act-4-10')
   },
   {
     id: 'crepe-badge',
@@ -67,6 +117,26 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-4-2')
   },
   {
+    id: 'tokyo-tower-badge',
+    name: 'Sello Torre Roja',
+    achievementName: 'Luces de Navidad en Tokio',
+    icon: '🗼',
+    stage: 'Etapa 1 • Torre de Tokio',
+    stageGroup: 'Etapa 1',
+    description: 'Torre de Tokio.',
+    isUnlocked: (ids) => ids.includes('act-4-14')
+  },
+  {
+    id: 'onepiece-badge',
+    name: 'Sello Nakama',
+    achievementName: 'Rumbo a la Gran Línea',
+    icon: '🏴‍☠️',
+    stage: 'Etapa 1 • Shibuya',
+    stageGroup: 'Etapa 1',
+    description: 'ONE PIECE Mugiwara Store / Jump Shop.',
+    isUnlocked: (ids) => ids.includes('act-4-15') || ids.includes('act-4-16')
+  },
+  {
     id: 'monkeys-badge',
     name: 'Sello Sabiduría Ancestral',
     achievementName: 'Los Tres Monos de Nikko',
@@ -75,6 +145,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stageGroup: 'Etapa 1',
     description: 'Santuario Tōshō-gū (Nikko).',
     isUnlocked: (ids) => ids.includes('act-5-1')
+  },
+  {
+    id: 'kegon-badge',
+    name: 'Sello Cascada Kegon',
+    achievementName: 'El Rugido del Agua',
+    icon: '💦',
+    stage: 'Etapa 1 • Nikko',
+    stageGroup: 'Etapa 1',
+    description: 'Cascada Kegon y Lago Chuzenji (Nikko).',
+    isUnlocked: (ids) => ids.includes('act-5-3')
   },
   {
     id: 'lantern-badge',
@@ -97,6 +177,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-6-5') || ids.includes('act-6-7')
   },
   {
+    id: 'godzilla-badge',
+    name: 'Sello Rey de los Monstruos',
+    achievementName: '¡Godzilla en Shinjuku!',
+    icon: '🦖',
+    stage: 'Etapa 1 • Shinjuku',
+    stageGroup: 'Etapa 1',
+    description: 'Godzilla Head (Hotel Gracery Shinjuku).',
+    isUnlocked: (ids) => ids.includes('act-7-8')
+  },
+  {
     id: 'stairs-badge',
     name: 'Sello Encuentro en las Escaleras',
     achievementName: 'Escena de Cine',
@@ -116,6 +206,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stageGroup: 'Etapa 2',
     description: 'Mirador Tenku no Torii / Santuario Kawaguchi Asama.',
     isUnlocked: (ids) => ids.includes('act-8-1') || ids.includes('act-8-4')
+  },
+  {
+    id: 'ropeway-badge',
+    name: 'Sello Fuji a Vista de Pájaro',
+    achievementName: 'Al Cielo en Teleférico',
+    icon: '🚠',
+    stage: 'Etapa 2 • Kawaguchiko',
+    stageGroup: 'Etapa 2',
+    description: 'Teleférico Panorámico del Monte Fuji.',
+    isUnlocked: (ids) => ids.includes('act-9-3')
   },
   {
     id: 'pagoda-badge',
@@ -207,6 +307,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stageGroup: 'Etapa 3',
     description: 'Templo Otagi Nenbutsu-ji.',
     isUnlocked: (ids) => ids.includes('act-14-11')
+  },
+  {
+    id: 'ginkakuji-badge',
+    name: 'Sello Pabellón de Plata',
+    achievementName: 'Paseo del Filósofo',
+    icon: '🍃',
+    stage: 'Etapa 3 • Kioto Este',
+    stageGroup: 'Etapa 3',
+    description: 'Ginkaku-ji / Paseo del Filósofo.',
+    isUnlocked: (ids) => ids.includes('act-15-1') || ids.includes('act-15-2')
   },
   {
     id: 'nara-deer-badge',
@@ -320,6 +430,26 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     description: 'Templo Kotoku-in (Gran Buda de Kamakura).',
     isUnlocked: (ids) => ids.includes('act-23-12')
   },
+  {
+    id: 'kabuki-badge',
+    name: 'Sello Telón de Kabuki',
+    achievementName: 'Teatro con Siglos de Historia',
+    icon: '🎭',
+    stage: 'Etapa 5 • Ginza',
+    stageGroup: 'Etapa 5',
+    description: 'Kabuki-za (Ginza).',
+    isUnlocked: (ids) => ids.includes('act-21-1')
+  },
+  {
+    id: 'tsukiji-badge',
+    name: 'Sello Sushi Final',
+    achievementName: 'Sayonara con Sabor',
+    icon: '🍣',
+    stage: 'Etapa 5 • Tsukiji',
+    stageGroup: 'Etapa 5',
+    description: 'Mercado Exterior de Tsukiji.',
+    isUnlocked: (ids) => ids.includes('act-24-1')
+  },
   // Sello Especial Final
   {
     id: 'legend-sun-badge',
@@ -328,8 +458,8 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     icon: '🏆',
     stage: 'Especial • Gran Logro Final',
     stageGroup: 'Especial',
-    description: 'Se activa automáticamente al conseguir al menos 20 sellos de la lista.',
-    isUnlocked: (ids, unlockedCount = 0) => unlockedCount >= 20
+    description: 'Se activa automáticamente al conseguir al menos 30 sellos de la lista.',
+    isUnlocked: (ids, unlockedCount = 0) => unlockedCount >= 30
   }
 ];
 
@@ -393,7 +523,7 @@ export const GoshuinPassportModal: React.FC<GoshuinPassportModalProps> = ({
 
   if (!isOpen) return null;
 
-  const totalProgressPercent = Math.round((unlockedBadgesCount / 31) * 100);
+  const totalProgressPercent = Math.round((unlockedBadgesCount / FEATURED_BADGES.length) * 100);
 
   return (
     <div
@@ -440,7 +570,7 @@ export const GoshuinPassportModal: React.FC<GoshuinPassportModalProps> = ({
               </span>
             </div>
             <span className="bg-white text-rose-700 font-black text-xs sm:text-sm px-3 py-0.5 rounded-full shadow-xs">
-              [{unlockedBadgesCount} / 31 Sellos Conseguidos] 💮
+              [{unlockedBadgesCount} / {FEATURED_BADGES.length} Sellos Conseguidos] 💮
             </span>
           </div>
 
