@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import {
   resolveCoordinates,
+  clearWeatherCache,
   fetchCurrentWeather,
   fetchEstimatedWeather,
   CurrentWeatherInfo,
@@ -23,6 +24,14 @@ import {
   Radio
 } from 'lucide-react';
 
+// Day trips (Nikko, Nara, Kamakura) use the weather of the destination, not of the hotel
+const coordsForDay = (day: DayItinerary, accommodation?: Accommodation | null): WeatherCoordinates =>
+  day.weatherLocation ? resolveCoordinates(day.weatherLocation) : resolveCoordinates(day.location, accommodation?.id);
+
+// "2026-12-05" -> "5 dic"
+const formatShortDate = (date: string): string =>
+  new Date(`${date}T12:00:00Z`).toLocaleDateString('es-ES', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+
 interface WeatherWidgetProps {
   day: DayItinerary;
   accommodation?: Accommodation | null;
@@ -32,9 +41,7 @@ export const WeatherWidget: React.FC<WeatherWidgetProps> = ({ day, accommodation
   const [currentWeather, setCurrentWeather] = useState<CurrentWeatherInfo | null>(null);
   const [estimatedWeather, setEstimatedWeather] = useState<EstimatedWeatherInfo | null>(null);
   const [loading, setLoading] = useState<boolean>(true);
-  const [coords, setCoords] = useState<WeatherCoordinates>(() =>
-    resolveCoordinates(day.location, accommodation?.id)
-  );
+  const [coords, setCoords] = useState<WeatherCoordinates>(() => coordsForDay(day, accommodation));
 
   const getWeatherIcon = (iconName?: string) => {
     switch (iconName) {
@@ -55,20 +62,12 @@ export const WeatherWidget: React.FC<WeatherWidgetProps> = ({ day, accommodation
 
   const loadWeather = async (forceRefresh = false) => {
     setLoading(true);
-    const resolvedCoords = resolveCoordinates(day.location, accommodation?.id);
+    const resolvedCoords = coordsForDay(day, accommodation);
     setCoords(resolvedCoords);
 
     try {
       if (forceRefresh) {
-        // Clear cache keys for this coordinate/day
-        try {
-          const currKey = `wa_weather_cache_v1_curr_${resolvedCoords.latitude.toFixed(3)}_${resolvedCoords.longitude.toFixed(3)}`;
-          const estKey = `wa_weather_cache_v1_est_${day.date}_${resolvedCoords.latitude.toFixed(3)}_${resolvedCoords.longitude.toFixed(3)}`;
-          localStorage.removeItem(currKey);
-          localStorage.removeItem(estKey);
-        } catch {
-          // ignore
-        }
+        clearWeatherCache(resolvedCoords, day.date);
       }
 
       const [curr, est] = await Promise.all([
@@ -85,7 +84,7 @@ export const WeatherWidget: React.FC<WeatherWidgetProps> = ({ day, accommodation
 
   useEffect(() => {
     loadWeather();
-  }, [day.date, day.location, accommodation?.id]);
+  }, [day.date, day.location, day.weatherLocation, accommodation?.id]);
 
   const CurrentIcon = getWeatherIcon(currentWeather?.iconName);
   const EstimatedIcon = getWeatherIcon(estimatedWeather?.iconName);
@@ -181,8 +180,10 @@ export const WeatherWidget: React.FC<WeatherWidgetProps> = ({ day, accommodation
             </div>
             <span className="text-[9px] bg-amber-400/20 text-amber-200 border border-amber-400/30 px-1.5 py-0.5 rounded-md font-bold">
               {estimatedWeather?.source === 'forecast'
-                ? 'Pronóstico directo'
-                : 'Histórico meteorológico real'}
+                ? 'Pronóstico real'
+                : estimatedWeather?.source === 'fallback'
+                ? 'Estimación estacional'
+                : 'Media de años anteriores'}
             </span>
           </div>
 
@@ -212,6 +213,46 @@ export const WeatherWidget: React.FC<WeatherWidgetProps> = ({ day, accommodation
               </div>
             )}
           </div>
+
+          {estimatedWeather && (
+            <div className="flex flex-wrap gap-1.5 pt-1 text-[10px] font-bold text-sky-100">
+              {estimatedWeather.apparentTempMin != null && estimatedWeather.apparentTempMax != null && (
+                <span className="bg-sky-900/60 border border-sky-700/50 px-2 py-0.5 rounded-lg">
+                  Sensación {estimatedWeather.apparentTempMin}° / {estimatedWeather.apparentTempMax}°C
+                </span>
+              )}
+              {estimatedWeather.snowfallCm != null && estimatedWeather.snowfallCm > 0 && (
+                <span className="bg-sky-900/60 border border-sky-700/50 px-2 py-0.5 rounded-lg flex items-center gap-1">
+                  <Snowflake className="w-3 h-3 text-sky-300" />
+                  {estimatedWeather.snowfallCm} cm de nieve
+                </span>
+              )}
+              {estimatedWeather.precipitationMm != null && estimatedWeather.precipitationMm > 0 && (
+                <span className="bg-sky-900/60 border border-sky-700/50 px-2 py-0.5 rounded-lg flex items-center gap-1">
+                  <Droplets className="w-3 h-3 text-sky-300" />
+                  {estimatedWeather.precipitationMm} mm
+                </span>
+              )}
+              {estimatedWeather.windMaxKmh != null && (
+                <span className="bg-sky-900/60 border border-sky-700/50 px-2 py-0.5 rounded-lg flex items-center gap-1">
+                  <Wind className="w-3 h-3 text-sky-300" />
+                  Viento hasta {estimatedWeather.windMaxKmh} km/h
+                </span>
+              )}
+              {estimatedWeather.sunset && (
+                <span className="bg-amber-900/40 border border-amber-700/40 px-2 py-0.5 rounded-lg">
+                  🌅 Anochece a las {estimatedWeather.sunset}
+                </span>
+              )}
+            </div>
+          )}
+
+          {estimatedWeather && estimatedWeather.source !== 'forecast' && estimatedWeather.forecastAvailableFrom && (
+            <p className="text-[10px] text-slate-400 font-medium">
+              Es una media de años anteriores. El pronóstico real de este día estará disponible desde el{' '}
+              {formatShortDate(estimatedWeather.forecastAvailableFrom)}.
+            </p>
+          )}
         </div>
       </div>
 

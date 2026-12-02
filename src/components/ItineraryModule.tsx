@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { TRIP_DATA, ACCOMMODATIONS_MAP } from '../data/tripData';
+import { TransportCard } from './TransportCard';
 import { useTripState } from '../hooks/useTripState';
 import { useGoshuinPassport } from '../hooks/useGoshuinPassport';
 import { JapaneseAddressModal } from './JapaneseAddressModal';
@@ -553,6 +554,9 @@ export const ItineraryModule: React.FC = () => {
                 {currentDay.title}
               </h2>
             </div>
+
+            {/* Transport Card (days that change city) */}
+            {currentDay.transport && <TransportCard transport={currentDay.transport} />}
 
             {/* Accommodation Card */}
             {currentAccommodation && (

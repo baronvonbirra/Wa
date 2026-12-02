@@ -27,6 +27,14 @@ export interface EstimatedWeatherInfo {
   condition: string;
   iconName: 'Sun' | 'Cloud' | 'CloudSun' | 'CloudRain' | 'Snowflake' | 'Wind';
   precipitationProbability?: number; // %
+  apparentTempMin?: number; // felt temperature, °C
+  apparentTempMax?: number;
+  snowfallCm?: number; // expected snowfall for the day
+  precipitationMm?: number;
+  windMaxKmh?: number;
+  sunrise?: string; // "06:48" (Japan time)
+  sunset?: string; // "16:41" (Japan time)
+  forecastAvailableFrom?: string; // YYYY-MM-DD: first day the real forecast covers this date
   source: 'forecast' | 'historical_climate' | 'fallback';
   clothingRecommendation: string;
 }
@@ -132,6 +140,19 @@ export const LOCATION_COORDINATES: Record<string, WeatherCoordinates> = {
     longitude: 139.5467,
     locationName: 'Kamakura',
     areaDescription: 'Costa de Shonan / Prefectura de Kanagawa'
+  },
+  // Day-trip destinations (used through DayItinerary.weatherLocation)
+  Nikko: {
+    latitude: 36.758,
+    longitude: 139.5989,
+    locationName: 'Nikko',
+    areaDescription: 'Santuarios de Nikko / Prefectura de Tochigi (el lago Chuzenji está más alto y más frío)'
+  },
+  Nara: {
+    latitude: 34.6851,
+    longitude: 135.8048,
+    locationName: 'Nara',
+    areaDescription: 'Parque de Nara / Prefectura de Nara'
   }
 };
 
@@ -193,38 +214,60 @@ export function interpretWeatherCode(code: number): {
 }
 
 // Generate practical clothing recommendations based on temperature and condition
+export interface ClothingExtras {
+  snowfallCm?: number;
+  precipitationProbability?: number;
+  windMaxKmh?: number;
+}
+
 export function generateClothingRecommendation(
   tempMin: number,
   tempMax: number,
   conditionText: string,
-  isSnowOrRain: boolean
+  isSnowOrRain: boolean,
+  extras: ClothingExtras = {}
 ): string {
-  if (tempMin < -2 || conditionText.toLowerCase().includes('nieve') || isSnowOrRain && tempMax < 5) {
-    return 'Frío invernal riguroso / nieve: Chaquetón térmico impermeable, capas interiores Heattech, gorro de lana, guantes térmicos y calzado antideslizante con suela de agarre.';
+  let base: string;
+  if (tempMin < -2 || conditionText.toLowerCase().includes('nieve') || (isSnowOrRain && tempMax < 5)) {
+    base =
+      'Frío invernal riguroso / nieve: Chaquetón térmico impermeable, capas interiores Heattech, gorro de lana, guantes térmicos y calzado antideslizante con suela de agarre.';
+  } else if (tempMax <= 8) {
+    base =
+      'Frío notable de invierno: Abrigo grueso acolchado o plumífero, bufanda, camiseta térmica interior y calzado cálido y cómodo.';
+  } else if (tempMax <= 13) {
+    base =
+      'Frío moderado: Chaqueta o abrigo de invierno, capas intermedias (polar o jersey) y bufanda ligera si refresca al anochecer.';
+  } else if (tempMax <= 18) {
+    base = 'Fresco y templado: Chaqueta ligera o cortavientos sobre jersey fino, ideal para caminar al aire libre.';
+  } else {
+    base = 'Agradable: Ropa de entretiempo en capas, fácil de quitar al entrar a tiendas o trenes climatizados.';
   }
-  if (tempMax <= 8) {
-    return 'Frío notable de invierno: Abrigo grueso acolchado o plumífero, bufanda, camiseta térmica interior y calzado cálido y cómodo.';
+
+  const extra: string[] = [];
+  if (extras.snowfallCm != null && extras.snowfallCm >= 1) {
+    extra.push(`Se esperan unos ${extras.snowfallCm} cm de nieve: botas impermeables con suela antideslizante.`);
+  } else if (extras.precipitationProbability != null && extras.precipitationProbability >= 50) {
+    extra.push(`Probabilidad de lluvia o nieve del ${extras.precipitationProbability} %: llevad paraguas o chubasquero.`);
   }
-  if (tempMax <= 13) {
-    return 'Frío moderado: Chaqueta o abrigo de invierno, capas intermedias (polar o jersey) y bufanda ligera si refresca al anochecer.';
+  if (extras.windMaxKmh != null && extras.windMaxKmh >= 35) {
+    extra.push(`Viento fuerte (hasta ${extras.windMaxKmh} km/h): una capa cortavientos exterior.`);
   }
-  if (tempMax <= 18) {
-    return 'Fresco y templado: Chaqueta ligera o cortavientos sobre jersey fino, ideal para caminar al aire libre.';
-  }
-  return 'Agradable: Ropa de entretiempo en capas, fácil de quitar al entrar a tiendas o trenes climatizados.';
+  return extra.length > 0 ? `${base} ${extra.join(' ')}` : base;
 }
 
-// In-memory + LocalStorage cache
-const CACHE_PREFIX = 'wa_weather_cache_v1_';
+// LocalStorage cache (v2: includes snow, wind and sun times)
+export const CACHE_PREFIX = 'wa_weather_cache_v2_';
 const CACHE_TTL_CURRENT_MS = 30 * 60 * 1000; // 30 minutes for live current weather
-const CACHE_TTL_ESTIMATION_MS = 12 * 60 * 60 * 1000; // 12 hours for date estimations
+const CACHE_TTL_FORECAST_MS = 3 * 60 * 60 * 1000; // 3 hours: forecasts get updated
+const CACHE_TTL_HISTORICAL_MS = 24 * 60 * 60 * 1000; // 24 hours: past observations do not change
 
-function getCacheItem<T>(key: string, ttl: number): T | null {
+function getCacheItem<T>(key: string, ttl: number | ((data: T) => number)): T | null {
   try {
     const raw = localStorage.getItem(CACHE_PREFIX + key);
     if (!raw) return null;
     const parsed = JSON.parse(raw);
-    if (Date.now() - parsed.timestamp > ttl) {
+    const maxAge = typeof ttl === 'function' ? ttl(parsed.data as T) : ttl;
+    if (Date.now() - parsed.timestamp > maxAge) {
       localStorage.removeItem(CACHE_PREFIX + key);
       return null;
     }
@@ -296,72 +339,209 @@ export async function fetchCurrentWeather(coords: WeatherCoordinates): Promise<C
   return result;
 }
 
-// Fetch real date estimation
-// If date is within next 14 days, uses forecast.
-// Otherwise, queries real historical meteorological records for that exact calendar date (multi-year) to estimate real historical climate normal.
+// ---------------------------------------------------------------------------
+// Date-specific weather
+//
+// Open-Meteo serves a real forecast for today + the next 15 days (forecast_days=16).
+// One request per place returns the whole range, so it is cached once per coordinate
+// and every day of the trip reads from it. Dates beyond that window use the real
+// observations of the same calendar day in previous years, and say when the real
+// forecast will become available.
+// ---------------------------------------------------------------------------
+
+export const FORECAST_WINDOW_DAYS = 16;
+
+const DAY_MS = 24 * 60 * 60 * 1000;
+
+// "YYYY-MM-DD" + n days (UTC arithmetic, no DST issues)
+export function addDaysToDate(date: string, days: number): string {
+  const d = new Date(`${date}T12:00:00Z`);
+  return new Date(d.getTime() + days * DAY_MS).toISOString().slice(0, 10);
+}
+
+// Today's date in Japan as "YYYY-MM-DD"
+export function todayInJapan(now: Date = new Date()): string {
+  return new Date(now.getTime() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+}
+
+export function daysFromToday(targetDate: string, now: Date = new Date()): number {
+  return Math.round((Date.parse(`${targetDate}T12:00:00Z`) - Date.parse(`${todayInJapan(now)}T12:00:00Z`)) / DAY_MS);
+}
+
+function hhmm(iso?: string | null): string | undefined {
+  // Open-Meteo returns "2026-12-25T16:32" when a timezone is requested
+  return iso && iso.length >= 16 ? iso.slice(11, 16) : undefined;
+}
+
+function round1(n: number): number {
+  return Math.round(n * 10) / 10;
+}
+
+interface DailyForecast {
+  time: string[];
+  weather_code: number[];
+  temperature_2m_max: number[];
+  temperature_2m_min: number[];
+  apparent_temperature_max?: number[];
+  apparent_temperature_min?: number[];
+  precipitation_probability_max?: (number | null)[];
+  precipitation_sum?: (number | null)[];
+  snowfall_sum?: (number | null)[];
+  wind_speed_10m_max?: (number | null)[];
+  sunrise?: string[];
+  sunset?: string[];
+}
+
+const FORECAST_DAILY_VARS = [
+  'weather_code',
+  'temperature_2m_max',
+  'temperature_2m_min',
+  'apparent_temperature_max',
+  'apparent_temperature_min',
+  'precipitation_probability_max',
+  'precipitation_sum',
+  'snowfall_sum',
+  'wind_speed_10m_max',
+  'sunrise',
+  'sunset'
+].join(',');
+
+async function fetchForecastRange(coords: WeatherCoordinates): Promise<DailyForecast | null> {
+  const cacheKey = `fc_${coords.latitude.toFixed(3)}_${coords.longitude.toFixed(3)}`;
+  const cached = getCacheItem<DailyForecast>(cacheKey, CACHE_TTL_FORECAST_MS);
+  if (cached) return cached;
+
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=${coords.latitude}&longitude=${coords.longitude}&daily=${FORECAST_DAILY_VARS}&forecast_days=${FORECAST_WINDOW_DAYS}&timezone=Asia%2FTokyo`;
+  const res = await fetch(url);
+  if (!res.ok) return null;
+  const json = await res.json();
+  if (!json?.daily?.time) return null;
+  setCacheItem(cacheKey, json.daily as DailyForecast);
+  return json.daily as DailyForecast;
+}
+
+export function buildEstimateFromForecast(daily: DailyForecast, targetDate: string): EstimatedWeatherInfo | null {
+  const i = daily.time.indexOf(targetDate);
+  if (i < 0) return null;
+
+  const wCode = daily.weather_code[i];
+  const min = Math.round(daily.temperature_2m_min[i]);
+  const max = Math.round(daily.temperature_2m_max[i]);
+  const precipProb = daily.precipitation_probability_max?.[i] ?? undefined;
+  const snow = daily.snowfall_sum?.[i];
+  const precip = daily.precipitation_sum?.[i];
+  const wind = daily.wind_speed_10m_max?.[i];
+  const appMin = daily.apparent_temperature_min?.[i];
+  const appMax = daily.apparent_temperature_max?.[i];
+  const { condition, iconName } = interpretWeatherCode(wCode);
+
+  const snowfallCm = snow != null ? round1(snow) : undefined;
+  const windMaxKmh = wind != null ? Math.round(wind) : undefined;
+
+  return {
+    date: targetDate,
+    tempMin: min,
+    tempMax: max,
+    weatherCode: wCode,
+    condition,
+    iconName,
+    precipitationProbability: precipProb != null ? Math.round(precipProb) : undefined,
+    apparentTempMin: appMin != null ? Math.round(appMin) : undefined,
+    apparentTempMax: appMax != null ? Math.round(appMax) : undefined,
+    snowfallCm,
+    precipitationMm: precip != null ? round1(precip) : undefined,
+    windMaxKmh,
+    sunrise: hhmm(daily.sunrise?.[i]),
+    sunset: hhmm(daily.sunset?.[i]),
+    source: 'forecast',
+    clothingRecommendation: generateClothingRecommendation(
+      appMin != null ? Math.min(min, Math.round(appMin)) : min,
+      max,
+      condition,
+      iconName === 'CloudRain' || iconName === 'Snowflake' || (snowfallCm ?? 0) > 0,
+      { snowfallCm, precipitationProbability: precipProb != null ? Math.round(precipProb) : undefined, windMaxKmh }
+    )
+  };
+}
+
+interface HistoricalRecord {
+  max: number;
+  min: number;
+  wCode: number;
+  precip: number;
+  snow: number;
+  sunset?: string;
+  sunrise?: string;
+}
+
+export function buildEstimateFromHistory(
+  records: HistoricalRecord[],
+  targetDate: string
+): EstimatedWeatherInfo {
+  const avgMax = Math.round(records.reduce((acc, r) => acc + r.max, 0) / records.length);
+  const avgMin = Math.round(records.reduce((acc, r) => acc + r.min, 0) / records.length);
+  // Representative weather code: the most recent record (records are ordered newest first)
+  const representativeCode = records[0].wCode;
+  const hadRainOrSnow = records.some((r) => r.precip > 0.5);
+  const precipProbability = Math.round((records.filter((r) => r.precip > 0.2).length / records.length) * 100);
+  const avgSnow = round1(records.reduce((acc, r) => acc + r.snow, 0) / records.length);
+  const { condition, iconName } = interpretWeatherCode(representativeCode);
+
+  return {
+    date: targetDate,
+    tempMin: avgMin,
+    tempMax: avgMax,
+    weatherCode: representativeCode,
+    condition: `${condition} (Media climática real)`,
+    iconName,
+    precipitationProbability: precipProbability,
+    snowfallCm: avgSnow > 0 ? avgSnow : undefined,
+    sunrise: records.find((r) => r.sunrise)?.sunrise,
+    sunset: records.find((r) => r.sunset)?.sunset,
+    forecastAvailableFrom: addDaysToDate(targetDate, -(FORECAST_WINDOW_DAYS - 1)),
+    source: 'historical_climate',
+    clothingRecommendation: generateClothingRecommendation(avgMin, avgMax, condition, hadRainOrSnow, {
+      snowfallCm: avgSnow,
+      precipitationProbability: precipProbability
+    })
+  };
+}
+
 export async function fetchEstimatedWeather(
   coords: WeatherCoordinates,
   targetDate: string // YYYY-MM-DD
 ): Promise<EstimatedWeatherInfo> {
   const cacheKey = `est_${targetDate}_${coords.latitude.toFixed(3)}_${coords.longitude.toFixed(3)}`;
-  const cached = getCacheItem<EstimatedWeatherInfo>(cacheKey, CACHE_TTL_ESTIMATION_MS);
+  const cached = getCacheItem<EstimatedWeatherInfo>(cacheKey, (d) =>
+    d.source === 'forecast' ? CACHE_TTL_FORECAST_MS : d.source === 'historical_climate' ? CACHE_TTL_HISTORICAL_MS : 0
+  );
   if (cached) {
     return cached;
   }
 
-  const now = new Date();
-  const target = new Date(targetDate + 'T12:00:00Z');
-  const diffDays = Math.round((target.getTime() - now.getTime()) / (1000 * 60 * 60 * 24));
-
-  // If within the standard 14-day forecast window
-  if (diffDays >= 0 && diffDays <= 14) {
+  // 1) Real forecast when the date is inside the 16-day window
+  const diffDays = daysFromToday(targetDate);
+  if (diffDays >= 0 && diffDays < FORECAST_WINDOW_DAYS) {
     try {
-      const forecastUrl = `https://api.open-meteo.com/v1/forecast?latitude=${coords.latitude}&longitude=${coords.longitude}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Asia%2FTokyo`;
-      const res = await fetch(forecastUrl);
-      if (res.ok) {
-        const json = await res.json();
-        const dateIdx = json.daily?.time?.indexOf(targetDate);
-        if (dateIdx !== undefined && dateIdx >= 0) {
-          const wCode = json.daily.weather_code[dateIdx];
-          const min = Math.round(json.daily.temperature_2m_min[dateIdx]);
-          const max = Math.round(json.daily.temperature_2m_max[dateIdx]);
-          const precipProb = json.daily.precipitation_probability_max?.[dateIdx] ?? 15;
-          const { condition, iconName } = interpretWeatherCode(wCode);
-
-          const result: EstimatedWeatherInfo = {
-            date: targetDate,
-            tempMin: min,
-            tempMax: max,
-            weatherCode: wCode,
-            condition,
-            iconName,
-            precipitationProbability: precipProb,
-            source: 'forecast',
-            clothingRecommendation: generateClothingRecommendation(
-              min,
-              max,
-              condition,
-              iconName === 'CloudRain' || iconName === 'Snowflake'
-            )
-          };
-          setCacheItem(cacheKey, result);
-          return result;
-        }
+      const daily = await fetchForecastRange(coords);
+      const result = daily ? buildEstimateFromForecast(daily, targetDate) : null;
+      if (result) {
+        setCacheItem(cacheKey, result);
+        return result;
       }
     } catch {
       // Fall through to historical climate
     }
   }
 
-  // Real Multi-Year Climate Estimation for target calendar day (e.g. Dec 22 or Jan 5)
-  // We query historical observations for this specific month & day across recent representative years (2022, 2023, 2024)
-  const [targetYear, targetMonth, targetDay] = targetDate.split('-');
+  // 2) Real observations of the same calendar day in recent years (2024, 2023, 2022)
+  const [, targetMonth, targetDay] = targetDate.split('-');
   const recentYears = [2024, 2023, 2022];
 
   try {
     const historicalPromises = recentYears.map(async (year) => {
       const hDate = `${year}-${targetMonth}-${targetDay}`;
-      const hUrl = `https://archive-api.open-meteo.com/v1/archive?latitude=${coords.latitude}&longitude=${coords.longitude}&start_date=${hDate}&end_date=${hDate}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Asia%2FTokyo`;
+      const hUrl = `https://archive-api.open-meteo.com/v1/archive?latitude=${coords.latitude}&longitude=${coords.longitude}&start_date=${hDate}&end_date=${hDate}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum,snowfall_sum,sunrise,sunset&timezone=Asia%2FTokyo`;
       const hRes = await fetch(hUrl);
       if (!hRes.ok) return null;
       const hJson = await hRes.json();
@@ -370,45 +550,19 @@ export async function fetchEstimatedWeather(
           max: hJson.daily.temperature_2m_max[0] as number,
           min: hJson.daily.temperature_2m_min[0] as number,
           wCode: hJson.daily.weather_code[0] as number,
-          precip: (hJson.daily.precipitation_sum?.[0] as number) || 0
-        };
+          precip: (hJson.daily.precipitation_sum?.[0] as number) || 0,
+          snow: (hJson.daily.snowfall_sum?.[0] as number) || 0,
+          sunrise: hhmm(hJson.daily.sunrise?.[0]),
+          sunset: hhmm(hJson.daily.sunset?.[0])
+        } as HistoricalRecord;
       }
       return null;
     });
 
-    const records = (await Promise.all(historicalPromises)).filter(
-      (r): r is NonNullable<typeof r> => r !== null
-    );
+    const records = (await Promise.all(historicalPromises)).filter((r): r is HistoricalRecord => r !== null);
 
     if (records.length > 0) {
-      const avgMax = Math.round(records.reduce((acc, r) => acc + r.max, 0) / records.length);
-      const avgMin = Math.round(records.reduce((acc, r) => acc + r.min, 0) / records.length);
-      // Pick representative weather code (most common or latest)
-      const representativeCode = records[0].wCode;
-      const hadRainOrSnow = records.some((r) => r.precip > 0.5);
-      const precipProbability = Math.round(
-        (records.filter((r) => r.precip > 0.2).length / records.length) * 100
-      );
-
-      const { condition, iconName } = interpretWeatherCode(representativeCode);
-
-      const result: EstimatedWeatherInfo = {
-        date: targetDate,
-        tempMin: avgMin,
-        tempMax: avgMax,
-        weatherCode: representativeCode,
-        condition: `${condition} (Media climática real)`,
-        iconName,
-        precipitationProbability: precipProbability,
-        source: 'historical_climate',
-        clothingRecommendation: generateClothingRecommendation(
-          avgMin,
-          avgMax,
-          condition,
-          hadRainOrSnow
-        )
-      };
-
+      const result = buildEstimateFromHistory(records, targetDate);
       setCacheItem(cacheKey, result);
       return result;
     }
@@ -416,14 +570,14 @@ export async function fetchEstimatedWeather(
     // Use realistic seasonal fallback
   }
 
-  // Realistic fallback based on location seasonal averages for winter (Late Dec / Early Jan)
+  // 3) Seasonal fallback when offline (not cached, so the next visit tries again)
   const isHighCold = coords.locationName.includes('Takayama') || coords.locationName.includes('Kawaguchiko');
   const tempMin = isHighCold ? -3 : 2;
   const tempMax = isHighCold ? 4 : 11;
   const condition = isHighCold ? 'Frío invernal con posibles nevadas' : 'Soleado / Frío moderado de invierno';
   const iconName = isHighCold ? 'Snowflake' : 'Sun';
 
-  const fallbackResult: EstimatedWeatherInfo = {
+  return {
     date: targetDate,
     tempMin,
     tempMax,
@@ -434,6 +588,16 @@ export async function fetchEstimatedWeather(
     source: 'fallback',
     clothingRecommendation: generateClothingRecommendation(tempMin, tempMax, condition, isHighCold)
   };
+}
 
-  return fallbackResult;
+// Used by the "Actualizar" button
+export function clearWeatherCache(coords: WeatherCoordinates, targetDate: string): void {
+  const c = `${coords.latitude.toFixed(3)}_${coords.longitude.toFixed(3)}`;
+  try {
+    localStorage.removeItem(`${CACHE_PREFIX}curr_${c}`);
+    localStorage.removeItem(`${CACHE_PREFIX}fc_${c}`);
+    localStorage.removeItem(`${CACHE_PREFIX}est_${targetDate}_${c}`);
+  } catch {
+    // ignore
+  }
 }

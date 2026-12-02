@@ -223,6 +223,26 @@ export const TRIP_DATA: TripItinerary = {
           "title": "Llegada y Disney Resort",
           "location": "Tokyo",
           "accommodationId": "hotel-1",
+          "transport": {
+            "id": "transport-1",
+            "title": "Haneda → Tokyo Disney Resort",
+            "status": "pending",
+            "passengers": "2 adultos y 2 niños",
+            "note": "Limousine Bus directo al hotel. Falta la hora de llegada del vuelo para fijar el horario. Las tarjetas Suica Child se tramitan en Haneda (ver Pre-Viaje).",
+            "segments": [
+              {
+                "id": "transport-1-1",
+                "mode": "bus",
+                "label": "Limousine Bus a Tokyo Disney Resort",
+                "from": "Aeropuerto de Haneda (HND)",
+                "fromKanji": "羽田空港",
+                "fromQuery": "Haneda Airport Terminal 3",
+                "to": "Toy Story Hotel (Tokyo Disney Resort)",
+                "toKanji": "トイ・ストーリーホテル",
+                "toQuery": "Tokyo Disney Resort Toy Story Hotel"
+              }
+            ]
+          },
           "activities": [
             {
               "id": "act-1-1",
@@ -868,6 +888,7 @@ export const TRIP_DATA: TripItinerary = {
           "title": "Excursión a Nikko y Utsunomiya",
           "location": "Tokyo",
           "accommodationId": "hotel-2",
+          "weatherLocation": "Nikko",
           "activities": [
             {
               "id": "act-5-1",
@@ -1393,6 +1414,40 @@ export const TRIP_DATA: TripItinerary = {
           "title": "Kawaguchiko",
           "location": "Fujikawaguchiko",
           "accommodationId": "hotel-3",
+          "transport": {
+            "id": "transport-8",
+            "title": "Tokio → Kawaguchiko",
+            "status": "confirmed",
+            "passengers": "2 adultos y 1 niño (según la reserva)",
+            "segments": [
+              {
+                "id": "transport-8-1",
+                "mode": "train",
+                "label": "Tren Shinjuku → Ōtsuki",
+                "from": "Shinjuku",
+                "fromKanji": "新宿駅",
+                "fromQuery": "Shinjuku Station",
+                "to": "Ōtsuki",
+                "toKanji": "大月駅",
+                "toQuery": "Otsuki Station Yamanashi",
+                "depart": "08:30",
+                "arrive": "09:35",
+                "detail": "Reserva confirmada."
+              },
+              {
+                "id": "transport-8-2",
+                "mode": "train",
+                "label": "Tren Fujikyuko hasta la terminal de Kawaguchiko",
+                "from": "Ōtsuki",
+                "fromKanji": "大月駅",
+                "fromQuery": "Otsuki Station Yamanashi",
+                "to": "Kawaguchiko",
+                "toKanji": "河口湖駅",
+                "toQuery": "Kawaguchiko Station",
+                "note": "Sin hora reservada: se coge el siguiente tren al llegar a Ōtsuki (unos 50 min)."
+              }
+            ]
+          },
           "activities": [
             {
               "id": "act-8-1",
@@ -1732,6 +1787,57 @@ export const TRIP_DATA: TripItinerary = {
           "title": "Takayama (Centro y Templos)",
           "location": "Takayama",
           "accommodationId": "hotel-4",
+          "transport": {
+            "id": "transport-10",
+            "title": "Kawaguchiko → Takayama",
+            "status": "confirmed",
+            "passengers": "2 adultos y 2 niños",
+            "note": "Esperas: 1 h 30 min en Mishima y solo 11 min de transbordo en Nagoya. En Nagoya id directos al andén del Hida.",
+            "segments": [
+              {
+                "id": "transport-10-1",
+                "mode": "bus",
+                "label": "Autobús Kawaguchiko → Mishima (Fuji Kyuko)",
+                "from": "Estación de Kawaguchiko",
+                "fromKanji": "河口湖駅",
+                "fromQuery": "Kawaguchiko Station",
+                "to": "Estación de Mishima (salida norte)",
+                "toKanji": "三島駅北口",
+                "toQuery": "Mishima Station North Exit",
+                "depart": "09:55",
+                "arrive": "11:25",
+                "detail": "Bus 0172, coche 1, asientos 9A, 9B, 10A y 10B."
+              },
+              {
+                "id": "transport-10-2",
+                "mode": "shinkansen",
+                "label": "Shinkansen Kodama 823",
+                "from": "Mishima",
+                "fromKanji": "三島駅",
+                "fromQuery": "Mishima Station",
+                "to": "Nagoya",
+                "toKanji": "名古屋駅",
+                "toQuery": "Nagoya Station",
+                "depart": "12:55",
+                "arrive": "14:37",
+                "detail": "Coche 12, asientos 4A, 4B, 4C y 4D (reservados, vagón no fumadores)."
+              },
+              {
+                "id": "transport-10-3",
+                "mode": "limited-express",
+                "label": "Limited Express Hida 13",
+                "from": "Nagoya",
+                "fromKanji": "名古屋駅",
+                "fromQuery": "Nagoya Station",
+                "to": "Takayama",
+                "toKanji": "高山駅",
+                "toQuery": "Takayama Station Gifu",
+                "depart": "14:48",
+                "arrive": "17:13",
+                "detail": "Coche 2, asientos 3C, 3D, 4C y 4D (reservados, vagón no fumadores)."
+              }
+            ]
+          },
           "activities": [
             {
               "id": "act-10-1",
@@ -2221,6 +2327,39 @@ export const TRIP_DATA: TripItinerary = {
           "title": "Kioto (Zona Sur y Centro)",
           "location": "Kyoto",
           "accommodationId": "hotel-5",
+          "transport": {
+            "id": "transport-13",
+            "title": "Takayama → Kioto",
+            "status": "pending",
+            "passengers": "2 adultos y 2 niños",
+            "note": "Pendiente de reservar: la venta abre el 2 de diciembre (ver Pre-Viaje). Suma unas 4 horas de viaje en total.",
+            "segments": [
+              {
+                "id": "transport-13-1",
+                "mode": "limited-express",
+                "label": "Limited Express Hida",
+                "from": "Takayama",
+                "fromKanji": "高山駅",
+                "fromQuery": "Takayama Station Gifu",
+                "to": "Nagoya",
+                "toKanji": "名古屋駅",
+                "toQuery": "Nagoya Station",
+                "note": "Unos 2 h 30 min. Hay unos 10 trenes al día: elegid uno de mañana para llegar a Kioto a mediodía."
+              },
+              {
+                "id": "transport-13-2",
+                "mode": "shinkansen",
+                "label": "Shinkansen Nagoya → Kioto",
+                "from": "Nagoya",
+                "fromKanji": "名古屋駅",
+                "fromQuery": "Nagoya Station",
+                "to": "Kioto",
+                "toKanji": "京都駅",
+                "toQuery": "Kyoto Station",
+                "note": "Unos 35-40 min. Se reserva junto con el Hida para tener el transbordo asegurado."
+              }
+            ]
+          },
           "activities": [
             {
               "id": "act-13-1",
@@ -2687,6 +2826,7 @@ export const TRIP_DATA: TripItinerary = {
           "title": "Excursión a Nara y Kioto (Castillo Nijō)",
           "location": "Kyoto",
           "accommodationId": "hotel-5",
+          "weatherLocation": "Nara",
           "activities": [
             {
               "id": "act-16-1",
@@ -3119,6 +3259,38 @@ export const TRIP_DATA: TripItinerary = {
           "title": "Osaka (Castillo, Templos y Dōtonbori)",
           "location": "Osaka",
           "accommodationId": "hotel-6",
+          "transport": {
+            "id": "transport-18",
+            "title": "Kioto → Osaka",
+            "status": "pending",
+            "passengers": "2 adultos y 2 niños",
+            "note": "Reserva opcional en smartEX (7 dic). Sin reserva podéis ir en JR Special Rapid, unos 30 min.",
+            "segments": [
+              {
+                "id": "transport-18-1",
+                "mode": "train",
+                "label": "JR Special Rapid (o Shinkansen)",
+                "from": "Kioto",
+                "fromKanji": "京都駅",
+                "fromQuery": "Kyoto Station",
+                "to": "Osaka",
+                "toKanji": "大阪駅",
+                "toQuery": "Osaka Station"
+              },
+              {
+                "id": "transport-18-2",
+                "mode": "metro",
+                "label": "Metro línea Midōsuji hasta Shinsaibashi",
+                "from": "Umeda (Osaka)",
+                "fromKanji": "梅田駅",
+                "fromQuery": "Umeda Station Osaka Metro Midosuji Line",
+                "to": "Shinsaibashi",
+                "toKanji": "心斎橋駅",
+                "toQuery": "Shinsaibashi Station",
+                "note": "El hotel Henn na queda a un paso de la estación."
+              }
+            ]
+          },
           "activities": [
             {
               "id": "act-18-1",
@@ -3630,6 +3802,51 @@ export const TRIP_DATA: TripItinerary = {
           "title": "Tokio (Ginza, Tsukishima y Tsukuda)",
           "location": "Tokyo",
           "accommodationId": "hotel-7",
+          "transport": {
+            "id": "transport-21",
+            "title": "Osaka → Tokio",
+            "status": "pending",
+            "passengers": "2 adultos y 2 niños",
+            "note": "Pendiente de reservar en smartEX (10 dic). El hotel de Tsukiji está en la misma ciudad: dejad maletas antes de empezar el día.",
+            "segments": [
+              {
+                "id": "transport-21-1",
+                "mode": "metro",
+                "label": "Metro línea Midōsuji hasta Shin-Osaka",
+                "from": "Shinsaibashi",
+                "fromKanji": "心斎橋駅",
+                "fromQuery": "Shinsaibashi Station",
+                "to": "Shin-Osaka",
+                "toKanji": "新大阪駅",
+                "toQuery": "Shin-Osaka Station",
+                "note": "Línea directa, sin transbordos."
+              },
+              {
+                "id": "transport-21-2",
+                "mode": "shinkansen",
+                "label": "Shinkansen Shin-Osaka → Tokio",
+                "from": "Shin-Osaka",
+                "fromKanji": "新大阪駅",
+                "fromQuery": "Shin-Osaka Station",
+                "to": "Tokio",
+                "toKanji": "東京駅",
+                "toQuery": "Tokyo Station",
+                "note": "Unas 2 h 30 min con el Nozomi."
+              },
+              {
+                "id": "transport-21-3",
+                "mode": "metro",
+                "label": "Estación de Tokio → Hotel Vista Tokyo Tsukiji",
+                "from": "Estación de Tokio",
+                "fromKanji": "東京駅",
+                "fromQuery": "Tokyo Station",
+                "to": "Tsukiji",
+                "toKanji": "築地",
+                "toQuery": "Hotel Vista Tokyo Tsukiji",
+                "note": "Metro o taxi; abrid la ruta en Google Maps para ver las opciones del momento."
+              }
+            ]
+          },
           "activities": [
             {
               "id": "act-21-1",
@@ -3957,6 +4174,7 @@ export const TRIP_DATA: TripItinerary = {
           "title": "Kamakura (Excursión)",
           "location": "Kamakura",
           "accommodationId": "hotel-7",
+          "weatherLocation": "Kamakura",
           "activities": [
             {
               "id": "act-23-1",

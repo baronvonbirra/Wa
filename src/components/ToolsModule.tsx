@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
-import { Calculator, ShoppingBag, Languages, Shirt, Volume2, VolumeX, Sparkles, Search, Check, Footprints, Baby, Info, Clock, Sun, Moon } from 'lucide-react';
+import { Calculator, ShoppingBag, Languages, Shirt, Volume2, VolumeX, Sparkles, Search, Check, Footprints, Baby, Info, Clock, Sun, Moon, PiggyBank } from 'lucide-react';
 import { DualTimeWidget } from './DualTimeWidget';
+import { KidsExpensesModule } from './KidsExpensesModule';
 import { getDualTimeData, DualTimeState } from '../services/timeService';
 
 export interface Phrase {
@@ -441,7 +442,7 @@ export const JAPANESE_PHRASES: Phrase[] = [
 export const ToolsModule: React.FC = () => {
   const [jpyAmount, setJpyAmount] = useState<string>('1000');
   const [exchangeRate, setExchangeRate] = useState<number>(160); // 1 EUR = 160 JPY
-  const [activeTab, setActiveTab] = useState<'time' | 'phrases' | 'currency' | 'sizes'>('time');
+  const [activeTab, setActiveTab] = useState<'time' | 'phrases' | 'currency' | 'sizes' | 'kids'>('time');
   const [quickTime, setQuickTime] = useState<DualTimeState>(() => getDualTimeData());
 
   useEffect(() => {
@@ -650,7 +651,7 @@ export const ToolsModule: React.FC = () => {
           Herramientas de Viaje Japón 2026/2027
         </h1>
         <p className="text-xs font-bold text-slate-400 mt-1">
-          Hora dual España-Japón en vivo, frases con pronunciación en voz nativa, conversor de divisas y equivalencias de tallas.
+          Hora dual España-Japón en vivo, frases con pronunciación en voz nativa, conversor de divisas, equivalencias de tallas y gastos de los niños.
         </p>
 
         {/* Persistent Quick Dual Time Bar across all tabs */}
@@ -690,7 +691,7 @@ export const ToolsModule: React.FC = () => {
       </section>
 
       {/* Navigation Sub-Tabs */}
-      <nav className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-6">
+      <nav className="grid grid-cols-2 sm:grid-cols-5 gap-2 mb-6">
         <button
           onClick={() => setActiveTab('time')}
           className={`p-3 rounded-2xl flex flex-col items-center justify-center min-h-[52px] font-black text-xs transition-all active:scale-95 ${
@@ -738,10 +739,25 @@ export const ToolsModule: React.FC = () => {
           <Shirt className="w-4 h-4 mb-1" />
           <span>Guía de Tallas</span>
         </button>
+
+        <button
+          onClick={() => setActiveTab('kids')}
+          className={`col-span-2 sm:col-span-1 p-3 rounded-2xl flex flex-col items-center justify-center min-h-[52px] font-black text-xs transition-all active:scale-95 ${
+            activeTab === 'kids'
+              ? 'bg-rose-600 text-white shadow-lg shadow-rose-900/30'
+              : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-100'
+          }`}
+        >
+          <PiggyBank className="w-4 h-4 mb-1" />
+          <span>Gastos Niños</span>
+        </button>
       </nav>
 
       {/* Dual Time Tab */}
       {activeTab === 'time' && <DualTimeWidget />}
+
+      {/* Kids Expenses Tab */}
+      {activeTab === 'kids' && <KidsExpensesModule exchangeRate={exchangeRate} />}
 
       {/* Phrases & Audio Tab */}
       {activeTab === 'phrases' && (

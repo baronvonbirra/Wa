@@ -34,6 +34,31 @@ export interface ActivityPractical {
   warning?: string; // conflict between the planned date and the place's schedule
 }
 
+export interface TransportSegment {
+  id: string;
+  mode: 'train' | 'limited-express' | 'shinkansen' | 'bus' | 'metro';
+  label: string; // e.g., "Shinkansen Kodama 823"
+  from: string;
+  fromKanji?: string;
+  fromQuery: string; // Google Maps query for the departure point
+  to: string;
+  toKanji?: string;
+  toQuery: string; // Google Maps query for the arrival point
+  depart?: string; // "08:30"
+  arrive?: string; // "09:35"
+  detail?: string; // car, seats, bus number...
+  note?: string;
+}
+
+export interface TransportInfo {
+  id: string;
+  title: string; // e.g., "Takayama → Kioto"
+  status: 'confirmed' | 'pending';
+  passengers?: string;
+  segments: TransportSegment[];
+  note?: string;
+}
+
 export interface Activity {
   id: string;
   title: string;
@@ -69,6 +94,8 @@ export interface DayItinerary {
   title: string;
   location: string;
   accommodationId: string;
+  weatherLocation?: string; // key of LOCATION_COORDINATES when the day is spent away from the hotel city (e.g., day trips)
+  transport?: TransportInfo; // inter-city journey shown as a card at the top of the day
   activities: Activity[];
   shops?: ShopItem[];
   restaurants?: RestaurantItem[];
