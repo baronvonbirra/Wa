@@ -334,7 +334,7 @@ export const RestaurantFinderModule: React.FC = () => {
         <div className="relative z-10 space-y-3">
           <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-black tracking-wider uppercase text-rose-100">
             <Compass className="w-3.5 h-3.5 animate-spin-slow" />
-            <span>Sprint 10 • Radar Gastronómico</span>
+            <span>Radar Gastronómico</span>
           </div>
 
           <h1 className="text-2xl sm:text-4xl font-black tracking-tight flex items-center gap-2 sm:gap-3">

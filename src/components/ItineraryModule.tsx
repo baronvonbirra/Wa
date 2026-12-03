@@ -50,27 +50,38 @@ function getActivityLearnInfo(act: Activity, dayTitle: string): LearnInfo {
 
   const catName = typeLabels[act.type || 'sights'] || 'Actividad Destacada';
 
+  const pr = act.practical;
+  const pills: LearnInfo['pills'] = [];
+  if (pr?.hours || pr?.closed) {
+    pills.push({
+      label: 'Horario y cierres',
+      text: [pr.hours, pr.closed].filter(Boolean).join('. ') + '.',
+      type: 'general'
+    });
+  }
+  if (pr?.note) {
+    pills.push({ label: 'Dato práctico', text: pr.note, type: 'general' });
+  }
+  if (act.suggestedTime) {
+    pills.push({
+      label: 'Hora sugerida',
+      text: `Está pensado para llegar hacia las ${act.suggestedTime}, dentro del orden de ${dayTitle}.`,
+      type: 'general'
+    });
+  }
+  if (pills.length === 0) {
+    pills.push({
+      label: 'Dato práctico',
+      text: 'Pulsad el botón de mapa junto a esta tarjeta para ver cómo llegar desde donde estéis.',
+      type: 'general'
+    });
+  }
+
   return {
     title: act.title,
     subtitle: `${catName} • ${dayTitle}`,
-    summary: `Hito clave planificado en ${act.title}. Una parada especial para disfrutar en familia de la cultura, historia y ambiente de Japón.`,
-    pills: [
-      {
-        label: 'Dato Histórico / Contexto',
-        text: `Ubicado en el itinerario de ${dayTitle}. Este espacio refleja la armonía entre tradición y modernidad característica de las ciudades japonesas.`,
-        type: 'historical'
-      },
-      {
-        label: 'Curiosidad Cultural',
-        text: 'En espacios públicos de Japón se premia la tranquilidad y el orden. Recordad hablar en tono pausado y mantener limpias las áreas comunes.',
-        type: 'cultural'
-      },
-      {
-        label: 'Dato Práctico / Divertido',
-        text: `Podéis consultar la localización exacta en tiempo real usando el botón de Google Maps situado junto a esta tarjeta.`,
-        type: 'funFact'
-      }
-    ]
+    summary: pr?.note || `Parada del día: ${act.title}.`,
+    pills
   };
 }
 

@@ -701,7 +701,7 @@ export const GoshuinPassportModal: React.FC<GoshuinPassportModalProps> = ({
           <div className="space-y-1">
             <span className="text-xs font-black uppercase text-rose-600 dark:text-rose-400 bg-rose-100 dark:bg-rose-950 px-3 py-1 rounded-full border border-rose-300 flex items-center gap-1.5 w-fit">
               <Award className="w-3.5 h-3.5" />
-              御朱印帳 • Pasaporte Kawaii de Sellos (Sprint 8)
+              御朱印帳 • Pasaporte Kawaii de Sellos
             </span>
             <h2 className="text-lg sm:text-xl font-black text-slate-900 dark:text-white tracking-tight">
               GOSHUIN STAMP ALBUM (御朱印)

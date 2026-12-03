@@ -89,62 +89,62 @@ export const DAILY_MASCOT_MESSAGES: Record<string, MascotMessage> = {
     panko: "La tradición navideña japonesa es cenar pollo frito y tarta de nata con fresas (Shortcake). ¡Hoy hay que cumplir la tradición!"
   },
   '2026-12-25': {
-    koji: "¡Respirad el aire puro de las montañas entre cedros gigantes! El sendero hacia la cascada Kegon os dejará con la boca abierta.",
-    tama: "¡Feliz Navidad! En el templo Tōshō-gū buscad el famoso grabado en madera de los 'Tres Monos Sabios': no ver, no oír y no decir el mal.",
-    panko: "¡Cena navideña en Utsunomiya! Vamos a atiborrarnos a gyozas a la plancha. Probad las tradicionales de verdura y carne."
+    koji: "¡Salida temprano! En Nikko vais a ver Tōshō-gū con tranquilidad, luego Rinnō-ji y el paseo del abismo Kanmangafuchi con sus estatuas de Jizō. Si hay hielo en la carretera, la cascada Kegon se queda para otra vez.",
+    tama: "¡Feliz Navidad! En Tōshō-gū buscad el famoso grabado en madera de los 'Tres Monos Sabios': no ver, no oír y no decir el mal. Y el gato durmiente sobre la puerta.",
+    panko: "En Nikko probad el yuba, la nata de soja que es especialidad local. Y de vuelta, cena navideña en Utsunomiya: gyozas a la plancha, las de verdura y las de carne."
   },
   '2026-12-26': {
-    koji: "¡A explorar Akihabara de arriba a abajo! Muchas de las mejores tiendas de cómics y videojuegos están en los pisos 3 y 4 de los edificios.",
-    tama: "En el templo Sensō-ji, atraed el humo del gran quemador de incienso hacia vosotros con las manos para atraer la salud y la buena suerte.",
-    panko: "En la calle Nakamise, probad los Ningyo-yaki: unos bizcochitos calientes rellenos de crema con formas de figuritas tradicionales."
+    koji: "¡Hoy toca ruta larga pero ordenada! Palacio, Jimbocho, Yotsuya y Shinjuku. Si os pesa el día, Yasukuni o Yotsuya se pueden dejar. Y los jardines del Palacio solo abren sábado y domingo en esta semana.",
+    tama: "En el barrio de Yotsuya, subid las escaleras del santuario Suga para recrear la escena final de la película de anime Your Name, con la luz de última hora.",
+    panko: "Para comer en Jimbocho, el curry de Curry Bondy con patata cocida es insuperable. Y de noche, cena temprana en Omoide Yokochō."
   },
   '2026-12-27': {
-    koji: "¡Subida a los miradores del Ayuntamiento de Tokio! Si el cielo está despejado, podremos contemplar el horizonte entero de la capital.",
-    tama: "En el barrio de Yotsuya, subid las escaleras rojas del santuario Suga para recrear la escena final de la película de anime Your Name.",
-    panko: "Para comer en el barrio de las librerías Jinbocho, el curry japonés de Curry Bondy acompañado de patata cocida es insuperable."
+    koji: "¡Día friki! Empezad por Asakusa temprano y acabad en Akihabara con calma. Muchas tiendas de cómics y videojuegos están en los pisos 3 y 4 de los edificios. Y no os alarguéis: mañana el tren sale a las 8:30.",
+    tama: "En el templo Sensō-ji, atraed el humo del gran quemador de incienso hacia vosotros con las manos para atraer la salud y la buena suerte. Y pasad por Kanda Myojin, el santuario de la tecnología.",
+    panko: "En la calle Nakamise, probad los Ningyo-yaki: unos bizcochitos calientes rellenos de crema con formas de figuritas tradicionales. Y en Akihabara, ¡no os dejéis las monedas para los gachapon!"
   },
   '2026-12-28': {
     koji: "¡Abrochaos bien los abrigos! La brisa junto al lago Kawaguchiko es fresquita pero contemplar el volcán tan cerca merece la pena.",
     tama: "La puerta Torii del Cielo encuadra el Monte Fuji de forma sagrada. Si conseguís una foto sin nubes, guardadla como amuleto de viaje.",
-    panko: "Hoy cenamos un reconfortante bol de Houtou Udon: fideos anchos de montaña cocinados en caldo espeso con calabaza local."
+    panko: "Para comer, un reconfortante bol de Houtou Udon: fideos anchos de montaña cocinados en caldo espeso con calabaza local."
   },
   '2026-12-29': {
-    koji: "¡Comienza el cierre administrativo de Fin de Año! Los bancos tradicionales cierran hasta el 3 de enero. Si necesitáis efectivo, recordad que los cajeros de los 7-Eleven son nuestro salvavidas 24/7.",
-    tama: "El agua cristalina de los estanques de Oshino Hakkai proviene de la nieve del Fuji. Disfrutad de la paz antes de las festividades de fin de año.",
-    panko: "En la aldea ninja, probad la puntería lanzando estrellas shuriken. ¡Y haced acopio de snacks en el konbini porque muchas tiendecitas de pueblo cierran pronto estos días!"
+    koji: "¡Comienza el cierre de Fin de Año! Los bancos cierran hasta el 3 de enero. Si necesitáis efectivo, los cajeros de los 7-Eleven son nuestro salvavidas 24/7. Hoy: Chureito, Fujiyoshida, Oshino y vuelta a Kawaguchiko.",
+    tama: "El agua cristalina de los estanques de Oshino Hakkai proviene de la nieve del Fuji. En Chureito, la pagoda con el monte detrás es la postal clásica de Japón.",
+    panko: "En Oshino probad el soba local y los dulces de castaña. Y haced acopio de snacks en el konbini, porque muchas tiendecitas de pueblo cierran pronto estos días."
   },
   '2026-12-30': {
-    koji: "Pasead por las calles de madera de Sanmachi Suji. Atención con los horarios: en pueblos tradicionales muchas tiendas adelantan su cierre sobre las 17:30.",
+    koji: "Llegáis a Takayama al caer la tarde: un paseo ligero por Nakabashi y Sanmachi Suji iluminadas. Muchas tiendas ya habrán cerrado, pero las calles de madera son lo bonito.",
     tama: "Las grandes bolas de cedro (Sugidama) anuncian el sake de la nueva temporada. Es tiempo de purificación en los hogares japoneses antes de Nochevieja.",
-    panko: "¡Momento gastronómico de lujo con el sushi de ternera de Hida! Asegurad el almuerzo antes de las 14:00 por la regla del Last Order."
+    panko: "¡Cena de lujo con carne de Hida! Reservad con antelación, que esta semana muchos locales cierran o limitan las plazas."
   },
   '2026-12-31': {
-    koji: "¡Nochevieja en Japón! Ojo: los grandes almacenes cierran a las 18:00 y muchos restaurantes no abren por la noche. ¡Asegurad la cena con antelación o visitad el Konbini!",
+    koji: "¡Nochevieja en Japón! Ojo: muchos restaurantes no abren por la noche y la Takayama Jinya está cerrada. ¡Asegurad la cena con antelación o tened plan B en el konbini!",
     tama: "¡Akemashite Omedetō! Esta noche los templos tocarán 108 campanadas (Joya no Kane) para purificar los deseos mundanos antes de recibir el 2027.",
     panko: "¡Tradición obligatoria de Nochevieja! Hay que cenar Toshikoshi Soba (fideos largos de trigo sarraceno) para desear una vida larga y próspera a toda la familia."
   },
   '2027-01-01': {
-    koji: "¡Feliz Año Nuevo 2027 (Gantan)! Hoy casi todos los centros comerciales y tiendas están cerrados. Los parques temáticos, templos y konbinis sí abren con normalidad.",
+    koji: "¡Feliz Año Nuevo 2027 (Gantan)! Hoy casi todos los centros comerciales y tiendas están cerrados. Si hay nieve fuerte, Shirakawa-go se descarta: el tren a Hida-Furukawa es la alternativa.",
     tama: "¡Día de Hatsumode! La primera visita del año al santuario congrega a millones de fieles. Comprad un amuleto Omamori y una flecha Hamaya para proteger el hogar.",
     panko: "Para desayunar o comer hoy, probad el Ozōni: la sopa festiva de Año Nuevo con mochi caliente y elástico que trae longevidad y fuerza."
   },
   '2027-01-02': {
-    koji: "¡Reapertura comercial a lo grande! Hoy reabren los grandes almacenes (Depāto). Si queréis comprar bolsas sorpresa Fukubukuro, id con paciencia porque habrá colas.",
-    tama: "En Fushimi Inari, continuad las oraciones de Año Nuevo bajo los miles de Torii rojos. Cuanto más alto subáis por la montaña, más tranquilo estará el sendero.",
+    koji: "¡Reapertura comercial! Hoy reabren los grandes almacenes (Depāto), como el Daimaru donde está Nintendo KYOTO. Si queréis bolsas sorpresa Fukubukuro, id con paciencia por las colas.",
+    tama: "En Sanjūsangen-dō os esperan 1.001 estatuas de Kannon de mil manos: buscad entre ellas la que se parezca a alguien que conozcáis. Y desde Toji, al lado del hotel, ved la pagoda más alta de Japón.",
     panko: "¡La feria de Año Nuevo en Kioto está llena de puestos callejeros (Yatai)! No os perdáis los dango recién hechos y el amazake dulce sin alcohol."
   },
   '2027-01-03': {
-    koji: "Último día del periodo sagrado de Shōgatsu. El transporte de retorno de vacaciones suele estar concurrido, así que id con tiempo a las estaciones.",
-    tama: "En el Pabellón Dorado Kinkaku-ji, contemplad el reflejo dorado en el estanque sagrado pidiendo paz y armonía para el resto del viaje.",
-    panko: "En las cafeterías tradicionales de Kioto, probad el Parfait de té matcha con castañas confitadas de invierno para merendar tras las caminatas."
+    koji: "Último día del periodo sagrado de Shōgatsu. Bosque de bambú a primera hora, que está vacío, y el parque de los monos para los niños. El transporte de vuelta de vacaciones puede estar concurrido.",
+    tama: "En el Pabellón Dorado Kinkaku-ji, contemplad el reflejo dorado en el estanque sagrado pidiendo paz y armonía para el resto del viaje. Antes, el jardín zen de Ryōan-ji: ¿se ven las quince piedras a la vez?",
+    panko: "En Arashiyama probad el tofu hervido (yudofu) o un parfait de matcha con castañas confitadas para merendar tras las caminatas."
   },
   '2027-01-04': {
-    koji: "Paseo relajado bordeando el canal. Un día magnífico para caminar sin prisas y disfrutar del silencio de los barrios tradicionales.",
-    tama: "El templo Nanzen-ji oculta un auténtico acueducto romano de ladrillo rojo en su jardín posterior. ¡Un contraste arquitectónico único!",
-    panko: "Tenéis que probar el helado cremoso de té verde matcha con brocheta de dango en las teterías a lo largo del camino."
+    koji: "Hoy toca Nijō a primera hora y Higashiyama de sur a norte, sin prisas. Entrad en Ginkaku-ji antes de las 16:00 para no ir con agobios.",
+    tama: "En el Castillo Nijō, pisad con ganas el 'Suelo de Ruiseñor'. Las maderas crujen emitiendo el canto de un pájaro para alertar de intrusos. En Nanzen-ji os espera un acueducto de ladrillo rojo al estilo romano.",
+    panko: "Tenéis que probar el helado cremoso de té verde matcha con brocheta de dango en las teterías a lo largo del Paseo del Filósofo."
   },
   '2027-01-05': {
-    koji: "En el Castillo Nijō, pisad con ganas el 'Suelo de Ruiseñor'. Las maderas crujen emitiendo el canto de un pájaro para alertar de intrusos.",
+    koji: "¡Hoy madrugamos! Fushimi Inari a las 7:00 casi sin gente, subiendo hasta el mirador Yotsutsuji. Después, tren a Nara.",
     tama: "¡Modales con los ciervos de Nara! Hacedles una inclinación de cabeza y veréis cómo os devuelven la reverencia educadamente.",
     panko: "Comprad un paquete de galletas Shika-senbei para alimentar a los ciervos en la entrada del gran templo Tōdai-ji."
   },
@@ -154,7 +154,7 @@ export const DAILY_MASCOT_MESSAGES: Record<string, MascotMessage> = {
     panko: "Para cenar por el callejón Pontocho, buscad una taberna acogedora donde pedir brochetas Yakitori o un okonomiyaki bien sabroso."
   },
   '2027-01-07': {
-    koji: "¡Llegamos a la ciudad más alegre de Japón! Hay que hacerse la foto obligatoria haciendo la pose del corredor de Glico Man.",
+    koji: "¡Llegamos a la ciudad más alegre de Japón! Hoy, castillo y luego acuario Kaiyukan o templo Shitennō-ji, lo decidimos sobre la marcha. Y al anochecer, la foto obligatoria del corredor de Glico.",
     tama: "En el templo Hozen-ji, verted un cazo de agua sobre la estatua de Buda cubierta de musgo verde para pedir prosperidad familiar.",
     panko: "¡Misión gastronómica! Comer Takoyaki recién hechos en los puestos callejeros de Dōtonbori. ¡Soplad bien antes de morder!"
   },
@@ -164,9 +164,9 @@ export const DAILY_MASCOT_MESSAGES: Record<string, MascotMessage> = {
     panko: "En la zona de Harry Potter, la Butterbeer (cerveza de mantequilla sin alcohol) espumosa servida helada está riquísima."
   },
   '2027-01-09': {
-    koji: "Recorred las tiendas de Ota Road en Nipponbashi. Es el epicentro de los videojuegos retro y las figuras en el oeste de Japón.",
+    koji: "¡Hoy es el día del Pokémon Café! Reserva a las 16:10, llegad a las 16:00. Antes, tiendas retro en Ota Road, en Nipponbashi.",
     tama: "En el barrio retro de Shinsekai, buscad la estatua dorada de Billiken y rascadle las plantas de los pies para tener buena suerte.",
-    panko: "En el mercado Kuromon encontraréis brochetas de marisco fresco, carne Wagyu a la plancha y fruta gigante en cada puesto."
+    panko: "Después del café, kushikatsu en Shinsekai: brochetas rebozadas, y recordad la regla de oro: ¡no mojéis dos veces en la salsa!"
   },
   '2027-01-10': {
     koji: "Paseo por la elegancia de Ginza y caminata cruzando los puentes sobre el río Sumida hacia la isla de Tsukishima al atardecer.",
@@ -174,19 +174,19 @@ export const DAILY_MASCOT_MESSAGES: Record<string, MascotMessage> = {
     panko: "¡Cena interactiva cocinando Monjayaki en la plancha de la mesa! Usad las pequeñas palitas metálicas para ir rascando la masa tostada."
   },
   '2027-01-11': {
-    koji: "¡Cacería de tesoros retro en Nakano Broadway! Un laberinto de varias plantas repleto de juguetes vintage y coleccionismo.",
+    koji: "Hoy es festivo en Japón (Seijin no Hi): Nakano Broadway y Shimokitazawa abren, pero habrá más gente. ¡Cacería de tesoros retro entre juguetes vintage!",
     tama: "En Shimokitazawa se respira la atmósfera más bohemia de Tokio. Un lugar perfecto para pasear entre tiendas de ropa de segunda mano.",
     panko: "¡Parada dulce en Shiro-Hige! Los profiteroles de crema horneados con la forma exacta del personaje Totoro son adorables."
   },
   '2027-01-12': {
-    koji: "Caminata entre templos rodeados de bambú hasta bajar a la playa de Yuigahama para admirar el Océano Pacífico.",
-    tama: "El Gran Buda de Kamakura lleva desde el año 1252 sentado al aire libre tras sobrevivir a un tsunami histórico que destruyó su templo.",
-    panko: "Por una pequeña donación de 50 yenes se puede entrar dentro de la estatua de bronce del Buda. ¡Es una experiencia única!"
+    koji: "¡Madrugamos! Desayuno en el mercado de Tsukiji, justo al lado del hotel, y luego tren a Kamakura: Hase-dera, Gran Buda y el cruce de Slam Dunk con el mar de fondo.",
+    tama: "El Gran Buda de Kamakura lleva desde el siglo XIII sentado al aire libre: su templo se perdió por un tsunami hace más de cinco siglos y nunca se reconstruyó.",
+    panko: "En Tsukiji probad tamagoyaki, la tortilla dulce enrollada, y un bol de marisco fresco. Por una pequeña entrada de 50 yenes se puede entrar dentro del Buda de bronce."
   },
   '2027-01-13': {
-    koji: "¡Últimos paseos por Tokio! Toca empaquetar las maletas con cuidado para que todos los recuerdos y compras lleguen perfectos.",
+    koji: "¡Último día! Tsukiji cierra los miércoles, así que hoy: Tokyo Station, tiendas de personajes y regalos de despedida. Y quizá teamLab, si tenéis entrada.",
     tama: "Agradecemos al País del Sol Naciente su hospitalidad y seguridad. Volvemos a casa con recuerdos inolvidables en el corazón.",
-    panko: "Desayuno de despedida en el mercado exterior de Tsukiji con tortillas dulce Tamagoyaki recién hechas. ¡Hasta la próxima, Japón!"
+    panko: "Despedida con ramen en Tokyo Ramen Street, bajo la estación. ¡Hasta la próxima, Japón! Y no olvidéis salir hacia Haneda a las 19:45."
   }
 };
 
