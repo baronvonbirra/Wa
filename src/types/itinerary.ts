@@ -67,6 +67,7 @@ export interface Activity {
   coordinates?: [number, number];
   learnInfo?: LearnInfo;
   practical?: ActivityPractical;
+  suggestedTime?: string; // suggested arrival time, e.g. "09:30"
 }
 
 export interface ShopItem {
@@ -96,6 +97,8 @@ export interface DayItinerary {
   accommodationId: string;
   weatherLocation?: string; // key of LOCATION_COORDINATES when the day is spent away from the hotel city (e.g., day trips)
   transport?: TransportInfo; // inter-city journey shown as a card at the top of the day
+  planNote?: string; // how the day is organised (order, what can be cut)
+  planB?: string; // fallback if weather or closures break the plan
   activities: Activity[];
   shops?: ShopItem[];
   restaurants?: RestaurantItem[];

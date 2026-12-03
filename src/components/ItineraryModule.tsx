@@ -558,6 +558,28 @@ export const ItineraryModule: React.FC = () => {
             {/* Transport Card (days that change city) */}
             {currentDay.transport && <TransportCard transport={currentDay.transport} />}
 
+            {/* Day plan: how the day is organised + fallback */}
+            {(currentDay.planNote || currentDay.planB) && (
+              <div className="bg-sky-50/80 dark:bg-slate-850 border-2 border-sky-200/80 dark:border-sky-800/40 rounded-2xl p-4 space-y-2">
+                {currentDay.planNote && (
+                  <div>
+                    <span className="text-[10px] font-black uppercase text-sky-800 dark:text-sky-300">Plan del día</span>
+                    <p className="text-xs text-slate-700 dark:text-slate-300 font-medium leading-relaxed mt-0.5">
+                      {currentDay.planNote}
+                    </p>
+                  </div>
+                )}
+                {currentDay.planB && (
+                  <div>
+                    <span className="text-[10px] font-black uppercase text-amber-800 dark:text-amber-300">Plan B</span>
+                    <p className="text-xs text-slate-700 dark:text-slate-300 font-medium leading-relaxed mt-0.5">
+                      {currentDay.planB}
+                    </p>
+                  </div>
+                )}
+              </div>
+            )}
+
             {/* Accommodation Card */}
             {currentAccommodation && (
               <div className="bg-amber-50/80 dark:bg-slate-850 border-2 border-amber-200/80 dark:border-amber-800/40 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -643,6 +665,11 @@ export const ItineraryModule: React.FC = () => {
                           </button>
 
                           <div className="flex-grow min-w-0">
+                          {act.suggestedTime && (
+                            <span className="inline-block mb-0.5 text-[10px] font-black text-sky-700 dark:text-sky-300 bg-sky-50 dark:bg-sky-950/60 border border-sky-200 dark:border-sky-900 rounded-md px-1.5 py-0.5">
+                              ~{act.suggestedTime}
+                            </span>
+                          )}
                           <button
                             onClick={() => handleOpenLearnModal(getActivityLearnInfo(act, currentDay.title), currentStage.name)}
                             className="text-left w-full active:scale-98 transition-all"

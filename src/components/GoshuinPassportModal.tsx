@@ -157,6 +157,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-5-3')
   },
   {
+    id: 'utsunomiya-gyoza-badge',
+    name: 'Sello Maestro Gyoza',
+    achievementName: 'Cena de Utsunomiya',
+    icon: '🥟',
+    stage: 'Etapa 1 • Utsunomiya',
+    stageGroup: 'Etapa 1',
+    description: 'Parada de gyozas en Utsunomiya.',
+    isUnlocked: (ids) => ids.includes('act-5-4')
+  },
+  {
     id: 'lantern-badge',
     name: 'Sello Gran Farol de la Suerte',
     achievementName: 'Espíritu de Asakusa',
@@ -175,6 +185,26 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stageGroup: 'Etapa 1',
     description: 'Super Potato / Akihabara Electric Town.',
     isUnlocked: (ids) => ids.includes('act-6-5') || ids.includes('act-6-7')
+  },
+  {
+    id: 'palace-badge',
+    name: 'Sello Jardines del Shogun',
+    achievementName: 'Castillo de Edo',
+    icon: '🏯',
+    stage: 'Etapa 1 • Palacio Imperial',
+    stageGroup: 'Etapa 1',
+    description: 'Jardines Este del Palacio Imperial (Otemon).',
+    isUnlocked: (ids) => ids.includes('act-7-2')
+  },
+  {
+    id: 'jimbocho-badge',
+    name: 'Sello Ratón de Biblioteca',
+    achievementName: 'Barrio de los Libros',
+    icon: '📚',
+    stage: 'Etapa 1 • Jimbocho',
+    stageGroup: 'Etapa 1',
+    description: 'Librerías de Jimbocho.',
+    isUnlocked: (ids) => ids.includes('act-7-4')
   },
   {
     id: 'godzilla-badge',
@@ -197,6 +227,26 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-7-11') || ids.includes('act-7-12')
   },
   // Etapa 2: Monte Fuji y Alpes Japoneses
+  {
+    id: 'kanda-myojin-badge',
+    name: 'Sello Amuleto Digital',
+    achievementName: 'Protector de Gadgets',
+    icon: '📱',
+    stage: 'Etapa 1 • Kanda Myojin',
+    stageGroup: 'Etapa 1',
+    description: 'Santuario Kanda Myojin.',
+    isUnlocked: (ids) => ids.includes('act-6-10')
+  },
+  {
+    id: 'gachapon-badge',
+    name: 'Sello Maestro Gachapon',
+    achievementName: 'Cápsulas de la Suerte',
+    icon: '🎰',
+    stage: 'Etapa 1 • Akihabara',
+    stageGroup: 'Etapa 1',
+    description: 'Akihabara Gachapon Kaikan.',
+    isUnlocked: (ids) => ids.includes('act-6-11')
+  },
   {
     id: 'fuji-torii-badge',
     name: 'Sello Ventana al Cielo',
@@ -228,14 +278,14 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-9-5')
   },
   {
-    id: 'ninja-badge',
-    name: 'Sello Sombra de Shinobi',
-    achievementName: 'Maestro Shuriken',
-    icon: '🥷',
-    stage: 'Etapa 2 • Oshino Ninja',
+    id: 'oshino-badge',
+    name: 'Sello Aguas Cristalinas',
+    achievementName: 'Los Ocho Manantiales',
+    icon: '💧',
+    stage: 'Etapa 2 • Oshino',
     stageGroup: 'Etapa 2',
-    description: 'Shinobi No Sato Ninja Village.',
-    isUnlocked: (ids) => ids.includes('act-9-10')
+    description: 'Manantiales de Oshino Hakkai.',
+    isUnlocked: (ids) => ids.includes('act-9-9')
   },
   {
     id: 'hida-beef-badge',
@@ -258,6 +308,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-11-4')
   },
   {
+    id: 'hida-furukawa-badge',
+    name: 'Sello Carpas del Canal',
+    achievementName: 'Hida-Furukawa',
+    icon: '🐟',
+    stage: 'Etapa 2 • Hida-Furukawa',
+    stageGroup: 'Etapa 2',
+    description: 'Canal Setogawa de Hida-Furukawa (opción del 1 de enero).',
+    isUnlocked: (ids) => ids.includes('act-12-10')
+  },
+  {
     id: 'hatsumode-badge',
     name: 'Sello Primer Canto del Año',
     achievementName: 'Hatsumode 2027',
@@ -265,7 +325,7 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stage: 'Etapa 2 • Takayama',
     stageGroup: 'Etapa 2',
     description: 'Santuario Hie / Templo Hida Kokubunji.',
-    isUnlocked: (ids) => ids.includes('act-12-7') || ids.includes('act-12-8')
+    isUnlocked: (ids) => ids.includes('act-12-7')
   },
   // Etapa 3: Kioto y Excursión a Nara
   {
@@ -299,14 +359,24 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-14-4')
   },
   {
-    id: 'otagi-badge',
-    name: 'Sello Escultura Alegre',
-    achievementName: '1.200 Sonrisas de Piedra',
-    icon: '🗿',
+    id: 'togetsukyo-badge',
+    name: 'Sello Puente de la Luna',
+    achievementName: 'Cruzando el Katsura',
+    icon: '🌉',
     stage: 'Etapa 3 • Arashiyama',
     stageGroup: 'Etapa 3',
-    description: 'Templo Otagi Nenbutsu-ji.',
-    isUnlocked: (ids) => ids.includes('act-14-11')
+    description: 'Puente Togetsukyo (Arashiyama).',
+    isUnlocked: (ids) => ids.includes('act-14-15')
+  },
+  {
+    id: 'nintendo-kyoto-badge',
+    name: 'Sello Kioto Jugón',
+    achievementName: 'Nintendo en la Antigua Capital',
+    icon: '🎮',
+    stage: 'Etapa 3 • Kioto',
+    stageGroup: 'Etapa 3',
+    description: 'Nintendo KYOTO (Daimaru Kioto).',
+    isUnlocked: (ids) => ids.includes('act-13-9')
   },
   {
     id: 'ginkakuji-badge',
@@ -360,6 +430,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
   },
   // Etapa 4: Osaka
   {
+    id: 'kaiyukan-badge',
+    name: 'Sello Tiburón Ballena',
+    achievementName: 'Gigantes del Pacífico',
+    icon: '🦈',
+    stage: 'Etapa 4 • Kaiyukan',
+    stageGroup: 'Etapa 4',
+    description: 'Acuario Kaiyukan (opción del 7 de enero).',
+    isUnlocked: (ids) => ids.includes('act-18-11')
+  },
+  {
     id: 'osaka-castle-badge',
     name: 'Sello El Pez de Oro',
     achievementName: 'El Tigre del Castillo',
@@ -378,6 +458,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stageGroup: 'Etapa 4',
     description: 'Dōtonbori / Kani Doraku.',
     isUnlocked: (ids) => ids.includes('act-18-6') || ids.includes('act-18-7')
+  },
+  {
+    id: 'pokemon-cafe-badge',
+    name: 'Sello Café Pokémon',
+    achievementName: 'Reserva de las 16:10',
+    icon: '☕',
+    stage: 'Etapa 4 • Pokémon Café',
+    stageGroup: 'Etapa 4',
+    description: 'Pokémon Café de Osaka.',
+    isUnlocked: (ids) => ids.includes('act-20-13')
   },
   {
     id: 'billiken-badge',
@@ -421,6 +511,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-22-6') || ids.includes('act-22-7') || ids.includes('act-22-8')
   },
   {
+    id: 'slamdunk-badge',
+    name: 'Sello Cruce Eterno',
+    achievementName: 'Slam Dunk en Kamakura',
+    icon: '🏀',
+    stage: 'Etapa 5 • Kamakura',
+    stageGroup: 'Etapa 5',
+    description: 'Cruce de Kamakurakōkō-mae.',
+    isUnlocked: (ids) => ids.includes('act-23-16')
+  },
+  {
     id: 'kamakura-buddha-badge',
     name: 'Sello Gran Buda de Hierro',
     achievementName: 'El Guardián del Océano',
@@ -439,6 +539,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stageGroup: 'Etapa 5',
     description: 'Kabuki-za (Ginza).',
     isUnlocked: (ids) => ids.includes('act-21-1')
+  },
+  {
+    id: 'tokyo-station-badge',
+    name: 'Sello Estación de Ladrillo',
+    achievementName: 'Despedida en Tokyo Station',
+    icon: '🚉',
+    stage: 'Etapa 5 • Tokyo Station',
+    stageGroup: 'Etapa 5',
+    description: 'Tokyo Station: Character Street.',
+    isUnlocked: (ids) => ids.includes('act-24-2')
   },
   {
     id: 'tsukiji-badge',

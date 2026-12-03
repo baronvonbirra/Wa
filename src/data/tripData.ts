@@ -430,10 +430,58 @@ export const TRIP_DATA: TripItinerary = {
           "date": "2026-12-24",
           "formattedDate": "Jueves, 24 de Diciembre de 2026",
           "shortDate": "24 Dic",
-          "title": "Tokio (Shibuya, Harajuku y Roppongi)",
+          "title": "Nochebuena: Shibuya → Harajuku → Roppongi",
           "location": "Tokyo",
           "accommodationId": "hotel-2",
           "activities": [
+            {
+              "id": "act-4-7",
+              "title": "Estatua de Hachiko",
+              "locationQuery": "Hachiko Statue Shibuya Station",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Estatua de Hachiko",
+                "subtitle": "24 de Diciembre • Shibuya",
+                "summary": "La estatua del perro Akita más fiel de la historia, frente a la estación de Shibuya.",
+                "pills": [
+                  {
+                    "label": "Dato Emotivo",
+                    "text": "Hachiko esperaba cada tarde en esta estación a su dueño, el profesor Hidesaburō Ueno. Aunque el profesor falleció en 1925, Hachiko siguió acudiendo durante casi diez años.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Dato Cultural",
+                    "text": "La estatua actual es de 1948: la original de 1934 se fundió durante la guerra. Hoy es el punto de quedada más famoso de Tokio, junto a la salida Hachikō de la estación JR.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "09:15"
+            },
+            {
+              "id": "act-4-4",
+              "title": "Cruce de Shibuya (Shibuya Scramble)",
+              "locationQuery": "Shibuya Crossing Tokyo",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Cruce de Shibuya (Shibuya Scramble)",
+                "subtitle": "24 de Diciembre • Shibuya",
+                "summary": "El cruce peatonal más concurrido del planeta: con cada semáforo en verde pueden cruzar hasta 3.000 personas desde todas las direcciones a la vez.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Todos los semáforos para vehículos se ponen en rojo a la vez y la gente cruza incluso en diagonal. Pese al caos aparente, todo fluye con una coordinación sorprendente.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Consejo para Fotos",
+                    "text": "Para verlo desde arriba, además de Shibuya SKY, las ventanas y pasarelas de los edificios frente al cruce ofrecen buenas vistas.",
+                    "type": "general"
+                  }
+                ]
+              },
+              "suggestedTime": "09:30"
+            },
             {
               "id": "act-4-5",
               "title": "Mirador Shibuya SKY",
@@ -462,53 +510,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "geography"
                   }
                 ]
-              }
-            },
-            {
-              "id": "act-4-7",
-              "title": "Estatua de Hachiko",
-              "locationQuery": "Hachiko Statue Shibuya Station",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Estatua de Hachiko",
-                "subtitle": "24 de Diciembre • Shibuya",
-                "summary": "La estatua del perro Akita más fiel de la historia, frente a la estación de Shibuya.",
-                "pills": [
-                  {
-                    "label": "Dato Emotivo",
-                    "text": "Hachiko esperaba cada tarde en esta estación a su dueño, el profesor Hidesaburō Ueno. Aunque el profesor falleció en 1925, Hachiko siguió acudiendo durante casi diez años.",
-                    "type": "historical"
-                  },
-                  {
-                    "label": "Dato Cultural",
-                    "text": "La estatua actual es de 1948: la original de 1934 se fundió durante la guerra. Hoy es el punto de quedada más famoso de Tokio, junto a la salida Hachikō de la estación JR.",
-                    "type": "cultural"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-4-4",
-              "title": "Cruce de Shibuya (Shibuya Scramble)",
-              "locationQuery": "Shibuya Crossing Tokyo",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Cruce de Shibuya (Shibuya Scramble)",
-                "subtitle": "24 de Diciembre • Shibuya",
-                "summary": "El cruce peatonal más concurrido del planeta: con cada semáforo en verde pueden cruzar hasta 3.000 personas desde todas las direcciones a la vez.",
-                "pills": [
-                  {
-                    "label": "Dato Curioso",
-                    "text": "Todos los semáforos para vehículos se ponen en rojo a la vez y la gente cruza incluso en diagonal. Pese al caos aparente, todo fluye con una coordinación sorprendente.",
-                    "type": "funFact"
-                  },
-                  {
-                    "label": "Consejo para Fotos",
-                    "text": "Para verlo desde arriba, además de Shibuya SKY, las ventanas y pasarelas de los edificios frente al cruce ofrecen buenas vistas.",
-                    "type": "general"
-                  }
-                ]
-              }
+              },
+              "suggestedTime": "10:00"
             },
             {
               "id": "act-4-8",
@@ -531,7 +534,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "general"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "11:15"
             },
             {
               "id": "act-4-9",
@@ -554,7 +558,59 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "general"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "11:45"
+            },
+            {
+              "id": "act-4-16",
+              "title": "Jump Shop (Shibuya PARCO)",
+              "locationQuery": "JUMP SHOP Shibuya PARCO",
+              "type": "shopping",
+              "practical": {
+                "hours": "10:00–21:00"
+              },
+              "learnInfo": {
+                "title": "Jump Shop Shibuya PARCO",
+                "subtitle": "24 de Diciembre • Shibuya PARCO (6F)",
+                "summary": "La tienda oficial de Weekly Shōnen Jump (editorial Shueisha), con merchandising de ONE PIECE, My Hero Academia y otras series, en la planta 6 de Shibuya PARCO.",
+                "pills": [
+                  {
+                    "label": "Dato Cultural",
+                    "text": "Weekly Shōnen Jump es la revista semanal donde nacieron series como Dragon Ball, Naruto y One Piece.",
+                    "type": "cultural"
+                  },
+                  {
+                    "label": "Dato Práctico",
+                    "text": "La tienda abre de 10:00 a 21:00. Si la dejáis para el final del día, llegad con margen antes del cierre.",
+                    "type": "general"
+                  }
+                ]
+              },
+              "suggestedTime": "12:15"
+            },
+            {
+              "id": "act-4-15",
+              "title": "ONE PIECE Mugiwara Store (Shibuya)",
+              "locationQuery": "ONE PIECE Mugiwara Store Shibuya",
+              "type": "shopping",
+              "learnInfo": {
+                "title": "ONE PIECE Mugiwara Store (Shibuya)",
+                "subtitle": "24 de Diciembre • Shibuya • MAGNET by SHIBUYA109",
+                "summary": "La tienda oficial de ONE PIECE de Shibuya, a un paso del cruce, con merchandising del manga y anime, máquinas gachapon y figuras a tamaño real.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Hay figuras a tamaño real de personajes como Chopper y Zoro para haceros fotos con la tripulación.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Dato Cultural",
+                    "text": "'Mugiwara' significa 'sombrero de paja': es el nombre con el que se conoce a la tripulación de Luffy. Confirmad horario y planta en la web oficial antes de ir.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "12:45"
             },
             {
               "id": "act-4-1",
@@ -572,7 +628,27 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "historical"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "14:15"
+            },
+            {
+              "id": "act-4-2",
+              "title": "Calle Takeshita (Harajuku)",
+              "locationQuery": "Takeshita Street Harajuku",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Calle Takeshita (Harajuku)",
+                "subtitle": "24 de Diciembre • Harajuku",
+                "summary": "La cuna mundial de la moda Kawaii, subculturas juveniles y estética alternativa.",
+                "pills": [
+                  {
+                    "label": "Dato Divertido",
+                    "text": "Aquí es obligatorio probar las crepes japonesas enrolladas en forma de cono de Marion Crêpes, rellenas de tarta de queso entera, nata y fruta.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "15:15"
             },
             {
               "id": "act-4-10",
@@ -598,48 +674,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "general"
                   }
                 ]
-              }
-            },
-            {
-              "id": "act-4-2",
-              "title": "Calle Takeshita (Harajuku)",
-              "locationQuery": "Takeshita Street Harajuku",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Calle Takeshita (Harajuku)",
-                "subtitle": "24 de Diciembre • Harajuku",
-                "summary": "La cuna mundial de la moda Kawaii, subculturas juveniles y estética alternativa.",
-                "pills": [
-                  {
-                    "label": "Dato Divertido",
-                    "text": "Aquí es obligatorio probar las crepes japonesas enrolladas en forma de cono de Marion Crêpes, rellenas de tarta de queso entera, nata y fruta.",
-                    "type": "funFact"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-4-3",
-              "title": "Avenida Omotesando",
-              "locationQuery": "Omotesando Avenue Tokyo",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Avenida Omotesando",
-                "subtitle": "24 de Diciembre • Omotesando",
-                "summary": "Un elegante bulevar bordeado de zelkovas (keyaki), a menudo comparado con los Campos Elíseos de París.",
-                "pills": [
-                  {
-                    "label": "Dato Cultural",
-                    "text": "Su nombre significa 'camino de aproximación frontal': nació como el acceso principal al santuario Meiji, que acabáis de visitar.",
-                    "type": "cultural"
-                  },
-                  {
-                    "label": "Dato Arquitectónico",
-                    "text": "Es un escaparate de arquitectura de autor: fijaos en Omotesando Hills (Tadao Ando) y en el edificio de Tod's (Toyo Ito).",
-                    "type": "historical"
-                  }
-                ]
-              }
+              },
+              "suggestedTime": "15:45"
             },
             {
               "id": "act-4-11",
@@ -662,48 +698,32 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "general"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "16:15"
             },
             {
-              "id": "act-4-12",
-              "title": "Estación Aoyama-itchōme",
-              "locationQuery": "Aoyama-itchome Station Tokyo",
-              "type": "transit",
+              "id": "act-4-3",
+              "title": "Avenida Omotesando",
+              "locationQuery": "Omotesando Avenue Tokyo",
+              "type": "sights",
               "learnInfo": {
-                "title": "Estación Aoyama-itchōme",
-                "subtitle": "24 de Diciembre • Aoyama • Transporte",
-                "summary": "Estación de metro en la avenida Aoyama-dōri donde enlazan las líneas Ginza, Hanzōmon y Toei Ōedo. Desde aquí se llega a Roppongi en una sola parada por la línea Ōedo.",
+                "title": "Avenida Omotesando",
+                "subtitle": "24 de Diciembre • Omotesando",
+                "summary": "Un elegante bulevar bordeado de zelkovas (keyaki), a menudo comparado con los Campos Elíseos de París.",
                 "pills": [
-                  {
-                    "label": "Consejo Práctico",
-                    "text": "Con una tarjeta IC (Suica o PASMO) se enlaza entre Tokyo Metro y Toei sin comprar billetes aparte: basta con pasarla por el torno en cada entrada y salida.",
-                    "type": "general"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-4-13",
-              "title": "Estación Roppongi",
-              "locationQuery": "Roppongi Station Tokyo",
-              "type": "transit",
-              "learnInfo": {
-                "title": "Estación Roppongi",
-                "subtitle": "24 de Diciembre • Roppongi • Transporte",
-                "summary": "Estación de las líneas Hibiya y Toei Ōedo, a pocos minutos a pie de Roppongi Hills.",
-                "pills": [
-                  {
-                    "label": "Dato Curioso",
-                    "text": "El andén de la línea Ōedo está a unos 40 metros bajo tierra, de los más profundos de la red: preparad paciencia con las escaleras mecánicas.",
-                    "type": "funFact"
-                  },
                   {
                     "label": "Dato Cultural",
-                    "text": "Según la tradición, Roppongi significa 'seis árboles', en referencia a seis familias feudales de la época Edo cuyos apellidos incluían la palabra árbol.",
+                    "text": "Su nombre significa 'camino de aproximación frontal': nació como el acceso principal al santuario Meiji, que acabáis de visitar.",
                     "type": "cultural"
+                  },
+                  {
+                    "label": "Dato Arquitectónico",
+                    "text": "Es un escaparate de arquitectura de autor: fijaos en Omotesando Hills (Tadao Ando) y en el edificio de Tod's (Toyo Ito).",
+                    "type": "historical"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "16:45"
             },
             {
               "id": "act-4-6",
@@ -726,7 +746,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "cultural"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "17:45"
             },
             {
               "id": "act-4-14",
@@ -753,56 +774,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "general"
                   }
                 ]
-              }
-            },
-            {
-              "id": "act-4-15",
-              "title": "ONE PIECE Mugiwara Store (Shibuya)",
-              "locationQuery": "ONE PIECE Mugiwara Store Shibuya",
-              "type": "shopping",
-              "learnInfo": {
-                "title": "ONE PIECE Mugiwara Store (Shibuya)",
-                "subtitle": "24 de Diciembre • Shibuya • MAGNET by SHIBUYA109",
-                "summary": "La tienda oficial de ONE PIECE de Shibuya, a un paso del cruce, con merchandising del manga y anime, máquinas gachapon y figuras a tamaño real.",
-                "pills": [
-                  {
-                    "label": "Dato Curioso",
-                    "text": "Hay figuras a tamaño real de personajes como Chopper y Zoro para haceros fotos con la tripulación.",
-                    "type": "funFact"
-                  },
-                  {
-                    "label": "Dato Cultural",
-                    "text": "'Mugiwara' significa 'sombrero de paja': es el nombre con el que se conoce a la tripulación de Luffy. Confirmad horario y planta en la web oficial antes de ir.",
-                    "type": "cultural"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-4-16",
-              "title": "Jump Shop (Shibuya PARCO)",
-              "locationQuery": "JUMP SHOP Shibuya PARCO",
-              "type": "shopping",
-              "practical": {
-                "hours": "10:00–21:00"
               },
-              "learnInfo": {
-                "title": "Jump Shop Shibuya PARCO",
-                "subtitle": "24 de Diciembre • Shibuya PARCO (6F)",
-                "summary": "La tienda oficial de Weekly Shōnen Jump (editorial Shueisha), con merchandising de ONE PIECE, My Hero Academia y otras series, en la planta 6 de Shibuya PARCO.",
-                "pills": [
-                  {
-                    "label": "Dato Cultural",
-                    "text": "Weekly Shōnen Jump es la revista semanal donde nacieron series como Dragon Ball, Naruto y One Piece.",
-                    "type": "cultural"
-                  },
-                  {
-                    "label": "Dato Práctico",
-                    "text": "La tienda abre de 10:00 a 21:00. Si la dejáis para el final del día, llegad con margen antes del cierre.",
-                    "type": "general"
-                  }
-                ]
-              }
+              "suggestedTime": "19:15"
             }
           ],
           "shops": [
@@ -877,37 +850,42 @@ export const TRIP_DATA: TripItinerary = {
               "specialty": "Postres / Crepes",
               "recommendation": "Probar el crepe caliente de nata y fresa en Takeshita Street.",
               "locationQuery": "Marion Crepes Harajuku"
+            },
+            {
+              "id": "rest-4-v2-1",
+              "name": "Genki Sushi Shibuya",
+              "specialty": "Sushi en cinta con pedido por tableta",
+              "recommendation": "Cómodo con niños: piden con la pantalla y comen a su ritmo. Comprobar horario.",
+              "locationQuery": "Genki Sushi Shibuya"
+            },
+            {
+              "id": "rest-4-v2-2",
+              "name": "Maisen Aoyama Honten",
+              "specialty": "Tonkatsu en un antiguo baño público",
+              "recommendation": "Cerca de Omotesando, buena parada de merienda o cena temprana. Comprobar horario.",
+              "locationQuery": "Maisen Aoyama Honten Tonkatsu"
+            },
+            {
+              "id": "rest-4-v2-3",
+              "name": "Tsurutontan Roppongi",
+              "specialty": "Udon en cuencos enormes",
+              "recommendation": "Para la cena de Nochebuena en Roppongi; reservar. Comprobar horario.",
+              "locationQuery": "Tsurutontan Roppongi"
             }
-          ]
+          ],
+          "planNote": "Ruta en una sola dirección, sin volver atrás: Shibuya por la mañana, Harajuku por la tarde y Roppongi al anochecer. Reservad la cena de Nochebuena con antelación y las entradas de Shibuya Sky. Si el día pesa, lo recortable es Harry Potter Shop y Kiddy Land.",
+          "planB": "Si llueve: más tiempo dentro de Shibuya PARCO y Shibuya Sky (reservada), y en Roppongi Hills las galerías cubiertas."
         },
         {
           "dayIndex": 5,
           "date": "2026-12-25",
           "formattedDate": "Viernes, 25 de Diciembre de 2026",
           "shortDate": "25 Dic",
-          "title": "Excursión a Nikko y Utsunomiya",
+          "title": "Nikko y gyozas en Utsunomiya",
           "location": "Tokyo",
           "accommodationId": "hotel-2",
           "weatherLocation": "Nikko",
           "activities": [
-            {
-              "id": "act-5-1",
-              "title": "Santuario Tōshō-gū (Nikko)",
-              "locationQuery": "Nikko Toshogu Shrine",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Santuario Tōshō-gū (Nikko)",
-                "subtitle": "25 de Diciembre • Nikko",
-                "summary": "El lugar de descanso eterno del gran shōgun Tokugawa Ieyasu, declarado Patrimonio de la Humanidad.",
-                "pills": [
-                  {
-                    "label": "Dato Artístico/Kawaii",
-                    "text": "Aquí se encuentra el famoso grabado en madera de los Tres Monos Sabios (Mizaru, Kikazaru y Iwazaru): 'No ver el mal, no oír el mal, no decir el mal'.",
-                    "type": "historical"
-                  }
-                ]
-              }
-            },
             {
               "id": "act-5-2",
               "title": "Puente Shinkyo (Nikko)",
@@ -924,11 +902,52 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "cultural"
                   }
                 ]
+              },
+              "suggestedTime": "09:15"
+            },
+            {
+              "id": "act-5-1",
+              "title": "Santuario Tōshō-gū (Nikko)",
+              "locationQuery": "Nikko Toshogu Shrine",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Santuario Tōshō-gū (Nikko)",
+                "subtitle": "25 de Diciembre • Nikko",
+                "summary": "El lugar de descanso eterno del gran shōgun Tokugawa Ieyasu, declarado Patrimonio de la Humanidad.",
+                "pills": [
+                  {
+                    "label": "Dato Artístico/Kawaii",
+                    "text": "Aquí se encuentra el famoso grabado en madera de los Tres Monos Sabios (Mizaru, Kikazaru y Iwazaru): 'No ver el mal, no oír el mal, no decir el mal'.",
+                    "type": "historical"
+                  }
+                ]
+              },
+              "suggestedTime": "09:30"
+            },
+            {
+              "id": "act-5-5",
+              "title": "Templo Rinno-ji y Taiyu-in (Nikko)",
+              "locationQuery": "Rinnoji Temple Nikko",
+              "type": "culture",
+              "suggestedTime": "11:30",
+              "practical": {
+                "hours": "8:00–16:00 (invierno)",
+                "note": "Comprobar apertura: los horarios de invierno cierran antes."
+              }
+            },
+            {
+              "id": "act-5-6",
+              "title": "Abismo Kanmangafuchi y Jizo de piedra (Nikko)",
+              "locationQuery": "Kanmangafuchi Abyss Nikko",
+              "type": "sights",
+              "suggestedTime": "13:30",
+              "practical": {
+                "note": "Paseo corto por un camino junto al río con estatuas de Jizo. Se puede saltar si cae nieve."
               }
             },
             {
               "id": "act-5-3",
-              "title": "Cascada Kegon y Lago Chuzenji (Nikko)",
+              "title": "Opción · Cascada Kegon y lago Chuzenji (Nikko)",
               "locationQuery": "Kegon Falls Nikko",
               "type": "sights",
               "learnInfo": {
@@ -942,7 +961,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "geography"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "14:30"
             },
             {
               "id": "act-5-4",
@@ -960,7 +980,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "17:00"
             }
           ],
           "shops": [
@@ -986,212 +1007,84 @@ export const TRIP_DATA: TripItinerary = {
               "specialty": "Soba & Noodles",
               "recommendation": "Local acogedor famoso entre viajeros cerca de Shinkyo Bridge.",
               "locationQuery": "Hippari Dako Nikko"
+            },
+            {
+              "id": "rest-5-v2-4",
+              "name": "Yuba en el pueblo de Nikko",
+              "specialty": "Yuba (nata de soja), especialidad de Nikko",
+              "recommendation": "Pedid un set de yuba para probarla. Comprobar horario.",
+              "locationQuery": "Nikko yuba restaurant Nikko"
             }
-          ]
+          ],
+          "planNote": "Salid temprano: Toshogu abre hacia las 8:00 y cierra en invierno hacia las 16:00. Primero el puente y Toshogu con los tres monos y el gato durmiente, luego Rinno-ji y Taiyu-in, comida de yuba y, si hay luz y no hay hielo, el abismo Kanmangafuchi. Vuelta con gyozas en Utsunomiya.",
+          "planB": "Con nieve o alerta de hielo en la carretera Irohazaka, Kegon y Chuzenji se descartan: el día ya está completo con el pueblo de Nikko.",
+          "transport": {
+            "id": "transport-5",
+            "title": "Tokio → Nikko → Utsunomiya → Tokio",
+            "status": "pending",
+            "passengers": "2 adultos y 2 niños",
+            "note": "Horarios orientativos: comprobad el tren exacto en Google Maps la víspera. Ida en Tobu (unas 2 h) y vuelta con parada en Utsunomiya para las gyozas.",
+            "segments": [
+              {
+                "id": "transport-5-1",
+                "mode": "limited-express",
+                "label": "Tobu (Asakusa → Tobu-Nikko)",
+                "from": "Asakusa",
+                "fromKanji": "浅草駅",
+                "fromQuery": "Tobu Asakusa Station",
+                "to": "Tobu-Nikko",
+                "toKanji": "東武日光駅",
+                "toQuery": "Tobu Nikko Station",
+                "depart": "07:00",
+                "arrive": "09:00",
+                "note": "Unas 2 h. Con rápido se paga solo la tarifa básica; con Spacia/Revaty hay suplemento y asiento reservado."
+              },
+              {
+                "id": "transport-5-2",
+                "mode": "train",
+                "label": "JR Nikko → Utsunomiya",
+                "from": "Nikko",
+                "fromKanji": "日光駅",
+                "fromQuery": "JR Nikko Station",
+                "to": "Utsunomiya",
+                "toKanji": "宇都宮駅",
+                "toQuery": "Utsunomiya Station",
+                "depart": "16:00",
+                "arrive": "16:45",
+                "note": "Unos 45 min. Mirad el último tren de la tarde antes de salir de Nikko."
+              },
+              {
+                "id": "transport-5-3",
+                "mode": "shinkansen",
+                "label": "Shinkansen Utsunomiya → Ueno",
+                "from": "Utsunomiya",
+                "fromKanji": "宇都宮駅",
+                "fromQuery": "Utsunomiya Station",
+                "to": "Ueno",
+                "toKanji": "上野駅",
+                "toQuery": "Ueno Station",
+                "depart": "19:00",
+                "arrive": "19:50",
+                "note": "Unos 50 min. Desde Ueno, 10 min de metro/tren hasta Asakusabashi."
+              }
+            ]
+          }
         },
         {
           "dayIndex": 6,
           "date": "2026-12-26",
           "formattedDate": "Sábado, 26 de Diciembre de 2026",
           "shortDate": "26 Dic",
-          "title": "Tokio (Asakusa, Ueno y Akihabara)",
+          "title": "Palacio Imperial, Jimbocho, Yotsuya y Shinjuku",
           "location": "Tokyo",
           "accommodationId": "hotel-2",
           "activities": [
-            {
-              "id": "act-6-1",
-              "title": "Templo Sensō-ji",
-              "locationQuery": "Senso-ji Temple Asakusa",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Templo Sensō-ji y Kaminarimon Gate (Asakusa)",
-                "subtitle": "26 de Diciembre • Asakusa",
-                "summary": "El templo budista más antiguo de Tokio (fundado en el año 645) custodiado por el gran farolillo rojo de la 'Puerta del Trueno' (Kaminarimon).",
-                "pills": [
-                  {
-                    "label": "Dato Tradicional",
-                    "text": "Podréis comprar un Omikuji (papel con la fortuna). Si os sale 'Mala suerte', se ata en unas varillas de metal del templo para que el viento se la lleve.",
-                    "type": "cultural"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-6-2",
-              "title": "Calle comercial Nakamise-dori",
-              "locationQuery": "Nakamise Shopping Street Asakusa",
-              "type": "shopping",
-              "learnInfo": {
-                "title": "Calle Comercial Nakamise",
-                "subtitle": "26 de Diciembre • Asakusa",
-                "summary": "Una calle peatonal llena de puestos de artesanía, abanicos y dulces tradicionales como Sembei (galletas de arroz) y Ningyo-yaki (bizcochitos rellenos de judía dulce).",
-                "pills": [
-                  {
-                    "label": "Tradición Comercial",
-                    "text": "Ha funcionado como mercado tradicional para peregrinos desde hace más de 300 años durante el período Edo.",
-                    "type": "historical"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-6-3",
-              "title": "Parque Ueno",
-              "locationQuery": "Ueno Park Tokyo",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Asahi Group Super Dry Hall & Tokyo Skytree",
-                "subtitle": "26 de Diciembre • Sumida",
-                "summary": "La famosa torre Skytree (634 metros) y el edificio de Asahi con la emblemática escultura dorada en forma de llama en su azotea.",
-                "pills": [
-                  {
-                    "label": "Dato Arquitectónico",
-                    "text": "La altura de 634 metros de Skytree se eligió porque los números 6 (Mu), 3 (Sa), 4 (Shi) se leen 'Musashi', el antiguo nombre de la región.",
-                    "type": "geography"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-6-4",
-              "title": "Calle comercial Ameyoko",
-              "locationQuery": "Ameyoko Shopping Street Ueno",
-              "type": "shopping",
-              "learnInfo": {
-                "title": "Calle Ameyoko (Ueno)",
-                "subtitle": "26 de Diciembre • Ueno",
-                "summary": "Un animado mercado al aire libre bajo las vías del tren, nacido como estraperlo tras la Segunda Guerra Mundial.",
-                "pills": [
-                  {
-                    "label": "Historia del Mercado",
-                    "text": "Ameyoko significa 'calle de caramelos' y 'calle americana', en honor al comercio popular tras la guerra.",
-                    "type": "historical"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-6-5",
-              "title": "Akihabara Electric Town",
-              "locationQuery": "Akihabara Electric Town",
-              "type": "shopping",
-              "learnInfo": {
-                "title": "Akihabara Electric Town (Super Potato, Radio Kaikan, Maid Cafes)",
-                "subtitle": "26 de Diciembre • Akihabara",
-                "summary": "El meca mundial de la cultura Otaku, los videojuegos retro (Super Potato), las figuras de colección (Radio Kaikan) y las cafeterías temáticas (Maidreamin).",
-                "pills": [
-                  {
-                    "label": "Dato Divertido",
-                    "text": "En Akihabara Gachapon Hall hay cientos de máquinas expendedoras de cápsulas con juguetes de lo más extravagantes (¡desde miniconstrucciones hasta gorros para gatos!).",
-                    "type": "funFact"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-6-6",
-              "title": "Akihabara Radio Kaikan",
-              "locationQuery": "Akihabara Radio Kaikan",
-              "type": "shopping"
-            },
-            {
-              "id": "act-6-7",
-              "title": "Super Potato Akihabara",
-              "locationQuery": "Super Potato Akihabara",
-              "type": "shopping"
-            },
-            {
-              "id": "act-6-8",
-              "title": "Animate Akihabara",
-              "locationQuery": "Animate Akihabara",
-              "type": "shopping"
-            },
-            {
-              "id": "act-6-9",
-              "title": "Yodobashi Camera Multimedia Akiba",
-              "locationQuery": "Yodobashi Camera Multimedia Akiba",
-              "type": "shopping"
-            }
-          ],
-          "shops": [
-            {
-              "id": "shop-6-1",
-              "name": "Super Potato Akihabara",
-              "category": "Videojuegos Retro",
-              "note": "El templo de los videojuegos retro: Famicom, Game Boy y consolas raras.",
-              "locationQuery": "Super Potato Akihabara"
-            },
-            {
-              "id": "shop-6-2",
-              "name": "Yodobashi Camera Akiba",
-              "category": "Tecnología & Merch",
-              "note": "9 plantas de electrónica, maquetas, gashapones y merchandising.",
-              "locationQuery": "Yodobashi Camera Multimedia Akiba"
-            },
-            {
-              "id": "shop-6-3",
-              "name": "Nakamise-dori Shops",
-              "category": "Souvenirs Tradicionales",
-              "note": "Abanicos, yukatas, amuletos Omamori y dulces Senbei.",
-              "locationQuery": "Nakamise Shopping Street Asakusa"
-            }
-          ],
-          "restaurants": [
-            {
-              "id": "rest-6-1",
-              "name": "Kanda Matsuya",
-              "specialty": "Soba & Tempura Tradicional",
-              "recommendation": "Restaurante histórico cerca de Akihabara especializado en fideos de trigo sarraceno.",
-              "locationQuery": "Kanda Matsuya Tokyo"
-            },
-            {
-              "id": "rest-6-2",
-              "name": "Asakusa Unatoto",
-              "specialty": "Unadon (Anguila a la parrilla sobre arroz)",
-              "recommendation": "Anguila deliciosa y asequible cerca de Sensō-ji.",
-              "locationQuery": "Unatoto Asakusa"
-            },
-            {
-              "id": "rest-6-3",
-              "name": "Maidreamin Akihabara",
-              "specialty": "Maid Cafe Experiencia Temática",
-              "recommendation": "Vivencia icónica de la cultura otaku con tortillas dibujadas.",
-              "locationQuery": "Maidreamin Akihabara"
-            }
-          ]
-        },
-        {
-          "dayIndex": 7,
-          "date": "2026-12-27",
-          "formattedDate": "Domingo, 27 de Diciembre de 2026",
-          "shortDate": "27 Dic",
-          "title": "Tokio Tradicional, Imperial y el Shinjuku Otaku/Cine",
-          "location": "Tokyo",
-          "accommodationId": "hotel-2",
-          "activities": [
-            {
-              "id": "act-7-1",
-              "title": "Estación de Tokio",
-              "locationQuery": "Tokyo Station",
-              "type": "transit",
-              "learnInfo": {
-                "title": "Estación de Tokio y Puerta Ōte-mon",
-                "subtitle": "27 de Diciembre • Tokio Imperial",
-                "summary": "La monumental estación de ladrillo rojo de 1914 y la puerta de acceso a los Jardines Orientales del Palacio Imperial, donde residió el shōgun en el Castillo Edo.",
-                "pills": [
-                  {
-                    "label": "Historia Imperial",
-                    "text": "Los muros de piedra del Palacio Imperial guardan marcas grabadas por los antiguos clanes daimyō que ayudaron a construir el Castillo Edo.",
-                    "type": "historical"
-                  }
-                ]
-              }
-            },
             {
               "id": "act-7-2",
               "title": "Puerta Ōte-mon (Jardines Orientales del Palacio Imperial)",
               "locationQuery": "Otemon Gate Tokyo Imperial Palace",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "09:00"
             },
             {
               "id": "act-7-3",
@@ -1209,7 +1102,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "cultural"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "11:45"
             },
             {
               "id": "act-7-4",
@@ -1227,67 +1121,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "cultural"
                   }
                 ]
-              }
-            },
-            {
-              "id": "act-7-5",
-              "title": "Shinjuku (Centro)",
-              "locationQuery": "Shinjuku Station Tokyo",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Shinjuku (Ayuntamiento, YUNIKA VISION y Godzilla Head)",
-                "subtitle": "27 de Diciembre • Shinjuku",
-                "summary": "El corazón de los rascacielos de Tokio. Subida al mirador gratuito del Ayuntamiento, contemplación de las pantallas gigantes LED de YUNIKA VISION y saludo a la cabeza gigante de Godzilla de 12 metros asomando sobre el edificio.",
-                "pills": [
-                  {
-                    "label": "Cine & Ciudad",
-                    "text": "La cabeza gigante de Godzilla en el Hotel Gracery ruge y echa humo a ciertas horas fijas del día.",
-                    "type": "funFact"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-7-6",
-              "title": "Ayuntamiento de Tokio (Tokyo Metropolitan Government Building)",
-              "locationQuery": "Tokyo Metropolitan Government Building Observation Deck",
-              "type": "sights"
-            },
-            {
-              "id": "act-7-7",
-              "title": "YUNIKA VISION (Pantallas LED gigantes)",
-              "locationQuery": "YUNIKA VISION Shinjuku",
-              "type": "sights"
-            },
-            {
-              "id": "act-7-8",
-              "title": "Godzilla Head (Hotel Gracery Shinjuku)",
-              "locationQuery": "Godzilla Head Shinjuku Hotel Gracery",
-              "type": "sights"
-            },
-            {
-              "id": "act-7-9",
-              "title": "Callejón Omoide Yokochō",
-              "locationQuery": "Omoide Yokocho Shinjuku",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Omoide Yokochō y Shinjuku Golden-Gai",
-                "subtitle": "27 de Diciembre • Shinjuku",
-                "summary": "Travesías de callejones diminutos llenos de farolillos de papel, humo de brochetas Yakitori y tabernas tradicionales.",
-                "pills": [
-                  {
-                    "label": "Ambiente Nocturno",
-                    "text": "Omoide Yokocho ('Callejón de los Recuerdos') conserva el ambiente popular de la época Showa de postguerra.",
-                    "type": "historical"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-7-10",
-              "title": "Shinjuku Golden-Gai",
-              "locationQuery": "Shinjuku Golden Gai",
-              "type": "sights"
+              },
+              "suggestedTime": "12:30"
             },
             {
               "id": "act-7-11",
@@ -1305,19 +1140,62 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "15:15"
             },
             {
               "id": "act-7-12",
               "title": "Escaleras de \"Your Name\" (Your Name Stairs / Kimi no Na wa)",
               "locationQuery": "Your Name Stairs Suga Shrine Yotsuya",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "16:00"
             },
             {
-              "id": "act-7-13",
-              "title": "Puente local del recorrido",
-              "locationQuery": "Yotsuya Bridge Tokyo",
-              "type": "sights"
+              "id": "act-7-6",
+              "title": "Ayuntamiento de Tokio (Tokyo Metropolitan Government Building)",
+              "locationQuery": "Tokyo Metropolitan Government Building Observation Deck",
+              "type": "sights",
+              "suggestedTime": "17:15"
+            },
+            {
+              "id": "act-7-8",
+              "title": "Godzilla Head (Hotel Gracery Shinjuku)",
+              "locationQuery": "Godzilla Head Shinjuku Hotel Gracery",
+              "type": "sights",
+              "suggestedTime": "18:00"
+            },
+            {
+              "id": "act-7-7",
+              "title": "YUNIKA VISION (Pantallas LED gigantes)",
+              "locationQuery": "YUNIKA VISION Shinjuku",
+              "type": "sights",
+              "suggestedTime": "18:30"
+            },
+            {
+              "id": "act-7-9",
+              "title": "Callejón Omoide Yokochō",
+              "locationQuery": "Omoide Yokocho Shinjuku",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Omoide Yokochō y Shinjuku Golden-Gai",
+                "subtitle": "27 de Diciembre • Shinjuku",
+                "summary": "Travesías de callejones diminutos llenos de farolillos de papel, humo de brochetas Yakitori y tabernas tradicionales.",
+                "pills": [
+                  {
+                    "label": "Ambiente Nocturno",
+                    "text": "Omoide Yokocho ('Callejón de los Recuerdos') conserva el ambiente popular de la época Showa de postguerra.",
+                    "type": "historical"
+                  }
+                ]
+              },
+              "suggestedTime": "19:00"
+            },
+            {
+              "id": "act-7-10",
+              "title": "Shinjuku Golden-Gai (solo paseo, hay bares para adultos)",
+              "locationQuery": "Shinjuku Golden Gai",
+              "type": "sights",
+              "suggestedTime": "20:00"
             }
           ],
           "shops": [
@@ -1372,7 +1250,269 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Escenario emblemático que inspiró la cafetería donde trabaja Taki en 'Your Name'.",
               "locationQuery": "Cafe La Boheme Shinjuku Gyoen"
             }
-          ]
+          ],
+          "planNote": "Intercambiado con el 27: Jimbocho cierra muchas librerías los domingos, y los Jardines Este del Palacio abren sábado y domingo (cierran lunes y viernes). Recortable si el día pesa: Yasukuni o Yotsuya. Entra directo en metro a Otemachi, sin pasar por Tokyo Station (la veréis el 13).",
+          "planB": "Con lluvia: más tiempo en las librerías de Jimbocho (cubiertas) y en Shinjuku; Yotsuya se deja para otro momento."
+        },
+        {
+          "dayIndex": 7,
+          "date": "2026-12-27",
+          "formattedDate": "Domingo, 27 de Diciembre de 2026",
+          "shortDate": "27 Dic",
+          "title": "Asakusa, Ueno y Akihabara friki",
+          "location": "Tokyo",
+          "accommodationId": "hotel-2",
+          "activities": [
+            {
+              "id": "act-6-1",
+              "title": "Templo Sensō-ji",
+              "locationQuery": "Senso-ji Temple Asakusa",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Templo Sensō-ji y Kaminarimon Gate (Asakusa)",
+                "subtitle": "26 de Diciembre • Asakusa",
+                "summary": "El templo budista más antiguo de Tokio (fundado en el año 645) custodiado por el gran farolillo rojo de la 'Puerta del Trueno' (Kaminarimon).",
+                "pills": [
+                  {
+                    "label": "Dato Tradicional",
+                    "text": "Podréis comprar un Omikuji (papel con la fortuna). Si os sale 'Mala suerte', se ata en unas varillas de metal del templo para que el viento se la lleve.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "08:30"
+            },
+            {
+              "id": "act-6-2",
+              "title": "Calle comercial Nakamise-dori",
+              "locationQuery": "Nakamise Shopping Street Asakusa",
+              "type": "shopping",
+              "learnInfo": {
+                "title": "Calle Comercial Nakamise",
+                "subtitle": "26 de Diciembre • Asakusa",
+                "summary": "Una calle peatonal llena de puestos de artesanía, abanicos y dulces tradicionales como Sembei (galletas de arroz) y Ningyo-yaki (bizcochitos rellenos de judía dulce).",
+                "pills": [
+                  {
+                    "label": "Tradición Comercial",
+                    "text": "Ha funcionado como mercado tradicional para peregrinos desde hace más de 300 años durante el período Edo.",
+                    "type": "historical"
+                  }
+                ]
+              },
+              "suggestedTime": "09:30"
+            },
+            {
+              "id": "act-6-14",
+              "title": "Opción · Museo Nacional de Ciencias Naturales (Ueno)",
+              "locationQuery": "National Museum of Nature and Science Ueno",
+              "type": "culture",
+              "suggestedTime": "11:00",
+              "practical": {
+                "note": "Opción para niños con mal tiempo; comprobar horario y cierre semanal."
+              }
+            },
+            {
+              "id": "act-6-3",
+              "title": "Parque Ueno",
+              "locationQuery": "Ueno Park Tokyo",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Asahi Group Super Dry Hall & Tokyo Skytree",
+                "subtitle": "26 de Diciembre • Sumida",
+                "summary": "La famosa torre Skytree (634 metros) y el edificio de Asahi con la emblemática escultura dorada en forma de llama en su azotea.",
+                "pills": [
+                  {
+                    "label": "Dato Arquitectónico",
+                    "text": "La altura de 634 metros de Skytree se eligió porque los números 6 (Mu), 3 (Sa), 4 (Shi) se leen 'Musashi', el antiguo nombre de la región.",
+                    "type": "geography"
+                  }
+                ]
+              },
+              "suggestedTime": "12:30"
+            },
+            {
+              "id": "act-6-4",
+              "title": "Calle comercial Ameyoko",
+              "locationQuery": "Ameyoko Shopping Street Ueno",
+              "type": "shopping",
+              "learnInfo": {
+                "title": "Calle Ameyoko (Ueno)",
+                "subtitle": "26 de Diciembre • Ueno",
+                "summary": "Un animado mercado al aire libre bajo las vías del tren, nacido como estraperlo tras la Segunda Guerra Mundial.",
+                "pills": [
+                  {
+                    "label": "Historia del Mercado",
+                    "text": "Ameyoko significa 'calle de caramelos' y 'calle americana', en honor al comercio popular tras la guerra.",
+                    "type": "historical"
+                  }
+                ]
+              },
+              "suggestedTime": "13:30"
+            },
+            {
+              "id": "act-6-10",
+              "title": "Santuario Kanda Myojin (amuleto digital)",
+              "locationQuery": "Kanda Myojin Shrine Tokyo",
+              "type": "culture",
+              "suggestedTime": "15:00",
+              "practical": {
+                "note": "Santuario a 10 min de Akihabara, famoso por sus amuletos para dispositivos y tecnología."
+              }
+            },
+            {
+              "id": "act-6-5",
+              "title": "Akihabara Electric Town",
+              "locationQuery": "Akihabara Electric Town",
+              "type": "shopping",
+              "learnInfo": {
+                "title": "Akihabara Electric Town (Super Potato, Radio Kaikan, Maid Cafes)",
+                "subtitle": "26 de Diciembre • Akihabara",
+                "summary": "El meca mundial de la cultura Otaku, los videojuegos retro (Super Potato), las figuras de colección (Radio Kaikan) y las cafeterías temáticas (Maidreamin).",
+                "pills": [
+                  {
+                    "label": "Dato Divertido",
+                    "text": "En Akihabara Gachapon Hall hay cientos de máquinas expendedoras de cápsulas con juguetes de lo más extravagantes (¡desde miniconstrucciones hasta gorros para gatos!).",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "16:00"
+            },
+            {
+              "id": "act-6-11",
+              "title": "Akihabara Gachapon Kaikan",
+              "locationQuery": "Akihabara Gachapon Kaikan",
+              "type": "shopping",
+              "suggestedTime": "16:30",
+              "practical": {
+                "note": "Cientos de máquinas gachapon juntas. Llevad monedas de 100 y 500 ¥. Comprobar horario."
+              }
+            },
+            {
+              "id": "act-6-6",
+              "title": "Akihabara Radio Kaikan",
+              "locationQuery": "Akihabara Radio Kaikan",
+              "type": "shopping",
+              "suggestedTime": "17:15"
+            },
+            {
+              "id": "act-6-7",
+              "title": "Super Potato Akihabara",
+              "locationQuery": "Super Potato Akihabara",
+              "type": "shopping",
+              "suggestedTime": "17:45"
+            },
+            {
+              "id": "act-6-8",
+              "title": "Animate Akihabara",
+              "locationQuery": "Animate Akihabara",
+              "type": "shopping",
+              "suggestedTime": "18:30"
+            },
+            {
+              "id": "act-6-12",
+              "title": "Mandarake Complex (Akihabara)",
+              "locationQuery": "Mandarake Complex Akihabara",
+              "type": "shopping",
+              "suggestedTime": "19:00",
+              "practical": {
+                "note": "Manga, figuras y coleccionismo de segunda mano en varias plantas. Comprobar horario."
+              }
+            },
+            {
+              "id": "act-6-9",
+              "title": "Yodobashi Camera Multimedia Akiba",
+              "locationQuery": "Yodobashi Camera Multimedia Akiba",
+              "type": "shopping",
+              "suggestedTime": "19:45"
+            },
+            {
+              "id": "act-6-13",
+              "title": "Recreativas GiGO / Sega (Akihabara)",
+              "locationQuery": "GiGO Akihabara arcade",
+              "type": "tech_hub",
+              "suggestedTime": "20:15",
+              "practical": {
+                "note": "Salones de recreativas para cerrar el día; los niños tienen sitio de sobra para jugar."
+              }
+            }
+          ],
+          "shops": [
+            {
+              "id": "shop-6-1",
+              "name": "Super Potato Akihabara",
+              "category": "Videojuegos Retro",
+              "note": "El templo de los videojuegos retro: Famicom, Game Boy y consolas raras.",
+              "locationQuery": "Super Potato Akihabara"
+            },
+            {
+              "id": "shop-6-2",
+              "name": "Yodobashi Camera Akiba",
+              "category": "Tecnología & Merch",
+              "note": "9 plantas de electrónica, maquetas, gashapones y merchandising.",
+              "locationQuery": "Yodobashi Camera Multimedia Akiba"
+            },
+            {
+              "id": "shop-6-3",
+              "name": "Nakamise-dori Shops",
+              "category": "Souvenirs Tradicionales",
+              "note": "Abanicos, yukatas, amuletos Omamori y dulces Senbei.",
+              "locationQuery": "Nakamise Shopping Street Asakusa"
+            },
+            {
+              "id": "shop-7-v2-5",
+              "name": "Akihabara Gachapon Kaikan",
+              "category": "Gachapon",
+              "note": "Cientos de máquinas en un solo local.",
+              "locationQuery": "Akihabara Gachapon Kaikan"
+            },
+            {
+              "id": "shop-7-v2-6",
+              "name": "Mandarake Complex Akihabara",
+              "category": "Manga, figuras y coleccionismo",
+              "note": "Varias plantas de segunda mano y piezas raras.",
+              "locationQuery": "Mandarake Complex Akihabara"
+            }
+          ],
+          "restaurants": [
+            {
+              "id": "rest-6-1",
+              "name": "Kanda Matsuya",
+              "specialty": "Soba & Tempura Tradicional",
+              "recommendation": "Restaurante histórico cerca de Akihabara especializado en fideos de trigo sarraceno.",
+              "locationQuery": "Kanda Matsuya Tokyo"
+            },
+            {
+              "id": "rest-6-2",
+              "name": "Asakusa Unatoto",
+              "specialty": "Unadon (Anguila a la parrilla sobre arroz)",
+              "recommendation": "Anguila deliciosa y asequible cerca de Sensō-ji.",
+              "locationQuery": "Unatoto Asakusa"
+            },
+            {
+              "id": "rest-6-3",
+              "name": "Maidreamin Akihabara",
+              "specialty": "Maid Cafe Experiencia Temática",
+              "recommendation": "Vivencia icónica de la cultura otaku con tortillas dibujadas.",
+              "locationQuery": "Maidreamin Akihabara"
+            },
+            {
+              "id": "rest-7-v2-7",
+              "name": "Daikokuya Tempura Asakusa",
+              "specialty": "Tempura de gambas sobre arroz (tendon)",
+              "recommendation": "Clásico de Asakusa con cola larga; ir pronto. Comprobar horario.",
+              "locationQuery": "Daikokuya Tempura Asakusa"
+            },
+            {
+              "id": "rest-7-v2-8",
+              "name": "Ameyoko (comida callejera)",
+              "specialty": "Brochetas, frutas y mariscos",
+              "recommendation": "Para picar mientras recorréis la calle. Comprobar qué puestos abren.",
+              "locationQuery": "Ameyoko Ueno street food"
+            }
+          ],
+          "planNote": "Cerráis el día en Akihabara, a unos 10 min andando del hotel. El lunes el tren sale a las 8:30 de Shinjuku: no os alarguéis demasiado. Los domingos suelen cortar al tráfico la avenida Chuo-dori por la tarde (comprobar). Kappabashi cierra casi todo en domingo, por eso no está en el plan.",
+          "planB": "Con lluvia: Museo Nacional de Ciencias Naturales de Ueno (muy bueno con niños) y más tiempo en las tiendas de Akihabara."
         }
       ]
     },
@@ -1455,21 +1595,21 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Kawaguchi Asama Shrine",
               "type": "sights",
               "learnInfo": {
-                            "title": "Santuario Kawaguchi Asama y Mirador Tenku no Torii",
-                            "subtitle": "28 de Diciembre • Kawaguchiko ⛩️",
-                            "summary": "Un santuario milenario fundado en el año 865 para calmar las erupciones del Monte Fuji. Arriba en la colina se encuentra el 'Torii del Cielo', un marco rojo sagrado que encuadra el volcán.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso / Histórico",
-                                                        "text": "Las puertas Torii marcan la frontera entre el mundo profano y el espacio sagrado de los kami (espíritus Shinto).",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii para Lily y James",
-                                                        "text": "¡Es uno de los miradores más fotogénicos del mundo! Si miráis con atención, el marco rojo hace que el volcán parezca una pintura gigante hecha por la naturaleza.",
-                                                        "type": "funFact"
-                                          }
-                            ]
+                "title": "Santuario Kawaguchi Asama y Mirador Tenku no Torii",
+                "subtitle": "28 de Diciembre • Kawaguchiko ⛩️",
+                "summary": "Un santuario milenario fundado en el año 865 para calmar las erupciones del Monte Fuji. Arriba en la colina se encuentra el 'Torii del Cielo', un marco rojo sagrado que encuadra el volcán.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso / Histórico",
+                    "text": "Las puertas Torii marcan la frontera entre el mundo profano y el espacio sagrado de los kami (espíritus Shinto).",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Píldora Kawaii para Lily y James",
+                    "text": "¡Es uno de los miradores más fotogénicos del mundo! Si miráis con atención, el marco rojo hace que el volcán parezca una pintura gigante hecha por la naturaleza.",
+                    "type": "funFact"
+                  }
+                ]
               }
             },
             {
@@ -1490,21 +1630,21 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Tenku no Torii Kawaguchiko",
               "type": "sights",
               "learnInfo": {
-                            "title": "Mirador Tenku no Torii",
-                            "subtitle": "28 de Diciembre • Kawaguchiko ⛩️",
-                            "summary": "El 'Torii del Cielo', un majestuoso marco rojo sagrado situado en la colina de Kawaguchi Asama que enmarca de forma inolvidable la silueta del Monte Fuji sobre el lago.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Histórico",
-                                                        "text": "Fue colocado en lo alto del monte para adorar reverentemente al sagrado Monte Fuji desde la lejanía.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii",
-                                                        "text": "¡Parece un marco de fotos gigante donde el paisaje cambia de color según la hora del día!",
-                                                        "type": "funFact"
-                                          }
-                            ]
+                "title": "Mirador Tenku no Torii",
+                "subtitle": "28 de Diciembre • Kawaguchiko ⛩️",
+                "summary": "El 'Torii del Cielo', un majestuoso marco rojo sagrado situado en la colina de Kawaguchi Asama que enmarca de forma inolvidable la silueta del Monte Fuji sobre el lago.",
+                "pills": [
+                  {
+                    "label": "Dato Histórico",
+                    "text": "Fue colocado en lo alto del monte para adorar reverentemente al sagrado Monte Fuji desde la lejanía.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Píldora Kawaii",
+                    "text": "¡Parece un marco de fotos gigante donde el paisaje cambia de color según la hora del día!",
+                    "type": "funFact"
+                  }
+                ]
               }
             },
             {
@@ -1513,21 +1653,21 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Haha-no-Shirataki Waterfall",
               "type": "sights",
               "learnInfo": {
-                            "title": "Cascada Haha-no-Shirataki (Cascada de la Leche Materna)",
-                            "subtitle": "28 de Diciembre • Kawaguchiko",
-                            "summary": "Una hermosa cascada escondida en el bosque que históricamente usaban los peregrinos para purificarse con agua helada antes de subir al Fuji.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso / Histórico",
-                                                        "text": "Los antiguos peregrinos realizaban el ritual Misogi bajo sus heladas aguas para limpiar su mente y espíritu antes de iniciar la ascensión al sagrado volcán.",
-                                                        "type": "cultural"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii / Misión",
-                                                        "text": "Escuchad el murmullo del agua y buscad los pequeños carámbanos de hielo que se forman en las rocas en invierno como cristales Mágicos.",
-                                                        "type": "funFact"
-                                          }
-                            ]
+                "title": "Cascada Haha-no-Shirataki (Cascada de la Leche Materna)",
+                "subtitle": "28 de Diciembre • Kawaguchiko",
+                "summary": "Una hermosa cascada escondida en el bosque que históricamente usaban los peregrinos para purificarse con agua helada antes de subir al Fuji.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso / Histórico",
+                    "text": "Los antiguos peregrinos realizaban el ritual Misogi bajo sus heladas aguas para limpiar su mente y espíritu antes de iniciar la ascensión al sagrado volcán.",
+                    "type": "cultural"
+                  },
+                  {
+                    "label": "Píldora Kawaii / Misión",
+                    "text": "Escuchad el murmullo del agua y buscad los pequeños carámbanos de hielo que se forman en las rocas en invierno como cristales Mágicos.",
+                    "type": "funFact"
+                  }
+                ]
               }
             },
             {
@@ -1536,21 +1676,21 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Nagasaki Park Kawaguchiko",
               "type": "sights",
               "learnInfo": {
-                            "title": "Parque Nagasaki",
-                            "subtitle": "28 de Diciembre • Kawaguchiko",
-                            "summary": "Parque a la orilla del lago Kawaguchiko con paseos llenos de vistas frontales y despejadas del volcán Fuji.",
-                            "pills": [
-                                          {
-                                                        "label": "Naturaleza e Historia",
-                                                        "text": "Uno de los salientes más tranquilos del lago Kawaguchiko para admirar la inmensidad del volcán en invierno.",
-                                                        "type": "geography"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii",
-                                                        "text": "¡Buscad la forma perfecta del cono de nieve del Fuji reflejándose en el agua como un espejo!",
-                                                        "type": "funFact"
-                                          }
-                            ]
+                "title": "Parque Nagasaki",
+                "subtitle": "28 de Diciembre • Kawaguchiko",
+                "summary": "Parque a la orilla del lago Kawaguchiko con paseos llenos de vistas frontales y despejadas del volcán Fuji.",
+                "pills": [
+                  {
+                    "label": "Naturaleza e Historia",
+                    "text": "Uno de los salientes más tranquilos del lago Kawaguchiko para admirar la inmensidad del volcán en invierno.",
+                    "type": "geography"
+                  },
+                  {
+                    "label": "Píldora Kawaii",
+                    "text": "¡Buscad la forma perfecta del cono de nieve del Fuji reflejándose en el agua como un espejo!",
+                    "type": "funFact"
+                  }
+                ]
               }
             },
             {
@@ -1559,21 +1699,21 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Oishi Park Kawaguchiko",
               "type": "sights",
               "learnInfo": {
-                            "title": "Parque Oishi",
-                            "subtitle": "28 de Diciembre • Kawaguchiko",
-                            "summary": "Parques a la orilla del lago Kawaguchiko con paseos llenos de flores y vistas frontales del volcán.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso",
-                                                        "text": "Famoso por su sendero panorámico de flores a lo largo de 350 metros bordeando las aguas cristalinas del lago.",
-                                                        "type": "geography"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii",
-                                                        "text": "¡En el centro del parque podéis probar helados artesanales sabor lavanda y arándanos con vistas directas al Fuji!",
-                                                        "type": "funFact"
-                                          }
-                            ]
+                "title": "Parque Oishi",
+                "subtitle": "28 de Diciembre • Kawaguchiko",
+                "summary": "Parques a la orilla del lago Kawaguchiko con paseos llenos de flores y vistas frontales del volcán.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Famoso por su sendero panorámico de flores a lo largo de 350 metros bordeando las aguas cristalinas del lago.",
+                    "type": "geography"
+                  },
+                  {
+                    "label": "Píldora Kawaii",
+                    "text": "¡En el centro del parque podéis probar helados artesanales sabor lavanda y arándanos con vistas directas al Fuji!",
+                    "type": "funFact"
+                  }
+                ]
               }
             }
           ],
@@ -1601,63 +1741,41 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Probar el helado artesanal contemplando el volcán.",
               "locationQuery": "Oishi Park Cafe Kawaguchiko"
             }
-          ]
+          ],
+          "planNote": "Día tranquilo de llegada: Shinjuku 8:30 → Otsuki 9:35 → Fujikyu hasta Kawaguchiko. Dejad las maletas en el hotel si aún no se puede entrar y comed houtou antes de pasear por el lago."
         },
         {
           "dayIndex": 9,
           "date": "2026-12-29",
           "formattedDate": "Martes, 29 de Diciembre de 2026",
           "shortDate": "29 Dic",
-          "title": "Kawaguchiko, Fujiyoshida y Oshino",
+          "title": "Chureito, Fujiyoshida, Oshino y Kawaguchiko",
           "location": "Fujikawaguchiko",
           "accommodationId": "hotel-3",
           "activities": [
-            {
-              "id": "act-9-1",
-              "title": "Mirador Ubuyagasaki",
-              "locationQuery": "Ubuyagasaki Kawaguchiko",
-              "type": "sights"
-            },
-            {
-              "id": "act-9-2",
-              "title": "Komagari Plaza",
-              "locationQuery": "Komagari Plaza Kawaguchiko",
-              "type": "sights"
-            },
-            {
-              "id": "act-9-3",
-              "title": "Teleférico Panorámico del Monte Fuji",
-              "locationQuery": "Mt. Fuji Panoramic Ropeway",
-              "type": "sights"
-            },
-            {
-              "id": "act-9-4",
-              "title": "Paseo en barco por el lago Kawaguchiko",
-              "locationQuery": "Lake Kawaguchi Sightseeing Boat",
-              "type": "sights"
-            },
             {
               "id": "act-9-5",
               "title": "Parque Arakurayama Sengen",
               "locationQuery": "Chureito Pagoda Arakurayama Sengen Park",
               "type": "sights",
               "learnInfo": {
-                            "title": "Parque Arakurayama Sengen (Pagoda Chureito)",
-                            "subtitle": "29 de Diciembre • Fujiyoshida ⛩️",
-                            "summary": "La postal más famosa de todo Japón: una pagoda roja de cinco pisos con el Monte Fuji de fondo.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso",
-                                                        "text": "Para llegar arriba hay que subir 398 escalones (llamados la escalera Sakuya).",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Misión Kawaii para James",
-                                                        "text": "¡Contar los cinco tejados de la pagoda! Cada piso representa uno de los cinco elementos de la filosofía budista: Tierra, Agua, Fuego, Viento y Vacío.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
+                "title": "Parque Arakurayama Sengen (Pagoda Chureito)",
+                "subtitle": "29 de Diciembre • Fujiyoshida ⛩️",
+                "summary": "La postal más famosa de todo Japón: una pagoda roja de cinco pisos con el Monte Fuji de fondo.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Para llegar arriba hay que subir 398 escalones (llamados la escalera Sakuya).",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Misión Kawaii para James",
+                    "text": "¡Contar los cinco tejados de la pagoda! Cada piso representa uno de los cinco elementos de la filosofía budista: Tierra, Agua, Fuego, Viento y Vacío.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "08:30"
             },
             {
               "id": "act-9-6",
@@ -1665,34 +1783,30 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Kitaguchi Hongu Fuji Sengen Shrine",
               "type": "sights",
               "learnInfo": {
-                            "title": "Santuario Kitaguchi Hongu Fuji Sengen",
-                            "subtitle": "29 de Diciembre • Fujiyoshida",
-                            "summary": "El punto de partida histórico donde los antiguos peregrinos iniciaban el ascenso a pie al monte sagrado.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Histórico",
-                                                        "text": "El bosque de entrada cuenta con cedros milenarios gigantes (Sugi) de más de 1.000 años de antigüedad que han visto pasar a generaciones de montañeros.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Respeto y Etiqueta",
-                                                        "text": "Haced una reverencia respetuosa al cruzar el enorme Torii de madera roja que marca el inicio del camino sagrado.",
-                                                        "type": "etiquette"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-9-7",
-              "title": "Santuario Arayayama",
-              "locationQuery": "Arayayama Shrine Fujiyoshida",
-              "type": "sights"
+                "title": "Santuario Kitaguchi Hongu Fuji Sengen",
+                "subtitle": "29 de Diciembre • Fujiyoshida",
+                "summary": "El punto de partida histórico donde los antiguos peregrinos iniciaban el ascenso a pie al monte sagrado.",
+                "pills": [
+                  {
+                    "label": "Dato Histórico",
+                    "text": "El bosque de entrada cuenta con cedros milenarios gigantes (Sugi) de más de 1.000 años de antigüedad que han visto pasar a generaciones de montañeros.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Respeto y Etiqueta",
+                    "text": "Haced una reverencia respetuosa al cruzar el enorme Torii de madera roja que marca el inicio del camino sagrado.",
+                    "type": "etiquette"
+                  }
+                ]
+              },
+              "suggestedTime": "10:45"
             },
             {
               "id": "act-9-8",
               "title": "Zona comercial Honcho 2-chome",
               "locationQuery": "Honcho 2-chome Fujiyoshida",
-              "type": "shopping"
+              "type": "shopping",
+              "suggestedTime": "11:30"
             },
             {
               "id": "act-9-9",
@@ -1700,50 +1814,37 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Oshino Hakkai Yamanashi",
               "type": "sights",
               "learnInfo": {
-                            "title": "Manantiales de Oshino Hakkai",
-                            "subtitle": "29 de Diciembre • Oshino",
-                            "summary": "Ocho estanques cristalinos alimentados por la nieve derretida del Monte Fuji, que se filtra a través de capas de lava durante más de 80 años.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso",
-                                                        "text": "El agua es tan purísima y transparente que se pueden ver peces enormes nadando a varios metros de profundidad como si flotaran en el aire.",
-                                                        "type": "geography"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii / Misión",
-                                                        "text": "¡Acercaos al estanque central Waku-ike para tocar el agua helada de la nieve derretida del Fuji!",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
+                "title": "Manantiales de Oshino Hakkai",
+                "subtitle": "29 de Diciembre • Oshino",
+                "summary": "Ocho estanques cristalinos alimentados por la nieve derretida del Monte Fuji, que se filtra a través de capas de lava durante más de 80 años.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "El agua es tan purísima y transparente que se pueden ver peces enormes nadando a varios metros de profundidad como si flotaran en el aire.",
+                    "type": "geography"
+                  },
+                  {
+                    "label": "Píldora Kawaii / Misión",
+                    "text": "¡Acercaos al estanque central Waku-ike para tocar el agua helada de la nieve derretida del Fuji!",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "12:30"
             },
             {
-              "id": "act-9-10",
-              "title": "Shinobi No Sato Ninja Village",
-              "locationQuery": "Oshino Ninja Village Shinobi no Sato",
+              "id": "act-9-3",
+              "title": "Teleférico Panorámico del Monte Fuji",
+              "locationQuery": "Mt. Fuji Panoramic Ropeway",
               "type": "sights",
-              "practical": {
-                "hours": "9:00–17:00",
-                "closed": "Días de cierre según temporada",
-                "note": "1.900 ¥ adultos, 1.400 ¥ primaria y 1.100 ¥ niños desde 3 años. El 29 de diciembre es martes: confirmad en la web oficial que abre ese día."
-              },
-              "learnInfo": {
-                            "title": "Shinobi No Sato Ninja Village",
-                            "subtitle": "29 de Diciembre • Oshino 🗡️",
-                            "summary": "Un parque temático cultural sobre los secretos y técnicas de los ninjas de la época feudal.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Histórico",
-                                                        "text": "Los ninjas (o shinobi) eran expertos en artes marciales, espionaje y camuflaje que servían a los señores feudales en el Japón antiguo.",
-                                                        "type": "cultural"
-                                          },
-                                          {
-                                                        "label": "Misión Ninja para Lily y James",
-                                                        "text": "Pasar por la 'Casa de los Trucos Ninja' atravesando paredes falsas, pasadizos secretos y lanzando estrellas shuriken.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
+              "suggestedTime": "15:00"
+            },
+            {
+              "id": "act-9-1",
+              "title": "Mirador Ubuyagasaki",
+              "locationQuery": "Ubuyagasaki Kawaguchiko",
+              "type": "sights",
+              "suggestedTime": "16:00"
             }
           ],
           "shops": [
@@ -1776,15 +1877,24 @@ export const TRIP_DATA: TripItinerary = {
               "specialty": "BBQ Robatayaki Tradicional",
               "recommendation": "Pescado de río y brochetas asadas en el fogón Irori central.",
               "locationQuery": "Sanrokuen Kawaguchiko"
+            },
+            {
+              "id": "rest-9-v2-9",
+              "name": "Soba junto a Oshino Hakkai",
+              "specialty": "Soba local y dulces de castaña",
+              "recommendation": "Hay pequeños puestos y casas de comida junto a los manantiales. Comprobar cuáles abren.",
+              "locationQuery": "Oshino Hakkai soba restaurant"
             }
-          ]
+          ],
+          "planNote": "Ruta de este a oeste, sin volver sobre lo andado: Chureito por la mañana (el Fuji suele estar más claro), Fujiyoshida, Oshino a mediodía y vuelta a Kawaguchiko para el teleférico o Ubuyagasaki al atardecer. Quitados: Shinobi no Sato, Komagari Plaza, Arayayama y el barco.",
+          "planB": "Con nubes bajas, el Fuji no se ve: dejad el teleférico para la tarde si despeja, o cambiadlo por Oishi Park."
         },
         {
           "dayIndex": 10,
           "date": "2026-12-30",
           "formattedDate": "Miércoles, 30 de Diciembre de 2026",
           "shortDate": "30 Dic",
-          "title": "Takayama (Centro y Templos)",
+          "title": "Llegada a Takayama (paseo nocturno)",
           "location": "Takayama",
           "accommodationId": "hotel-4",
           "transport": {
@@ -1840,75 +1950,28 @@ export const TRIP_DATA: TripItinerary = {
           },
           "activities": [
             {
-              "id": "act-10-1",
-              "title": "Santuario Sakurayama Hachiman",
-              "locationQuery": "Sakurayama Hachimangu Takayama",
+              "id": "act-10-13",
+              "title": "Puente Nakahashi",
+              "locationQuery": "Nakahashi Bridge Takayama",
               "type": "sights",
               "learnInfo": {
-                            "title": "Santuario Sakurayama Hachiman y Ruta Higashiyama",
-                            "subtitle": "30 de Diciembre • Takayama",
-                            "summary": "El santuario protector del norte de la ciudad y el tranquilo camino de templos de madera entre cedros gigantes.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Histórico",
-                                                        "text": "Custodia las majestuosas carrozas Yatai de más de 300 años utilizadas en el célebre Festival de Takayama.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii / Misión",
-                                                        "text": "Pasear en silencio por la ruta Higashiyama escuchando el crujido de las botas en la nieve bajo los arboles centenarios.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-10-2",
-              "title": "Templo Takayama Betsuin Shorenji",
-              "locationQuery": "Takayama Betsuin Temple",
-              "type": "sights"
-            },
-            {
-              "id": "act-10-3",
-              "title": "Ruta de templos de Higashiyama (Hakusan, Daiohji, Zennoji)",
-              "locationQuery": "Higashiyama Walking Course Takayama",
-              "type": "sights"
-            },
-            {
-              "id": "act-10-4",
-              "title": "Santuario Akiba",
-              "locationQuery": "Akiba Shrine Takayama",
-              "type": "sights"
-            },
-            {
-              "id": "act-10-5",
-              "title": "Santuario Akiha Shimoninomachi",
-              "locationQuery": "Akiha Shimoninomachi Shrine Takayama",
-              "type": "sights"
-            },
-            {
-              "id": "act-10-6",
-              "title": "Residencia Yoshijima",
-              "locationQuery": "Yoshijima Heritage House Takayama",
-              "type": "sights"
-            },
-            {
-              "id": "act-10-7",
-              "title": "Residencia Kusakabe",
-              "locationQuery": "Kusakabe Heritage House Takayama",
-              "type": "sights"
-            },
-            {
-              "id": "act-10-8",
-              "title": "Centro de artesanía Hida Takayama Omoide Taikenkan",
-              "locationQuery": "Hida Takayama Omoide Taikenkan",
-              "type": "culture"
-            },
-            {
-              "id": "act-10-9",
-              "title": "Museo de la Ciudad de Takayama",
-              "locationQuery": "Takayama Museum of History and Art",
-              "type": "culture"
+                "title": "Puente Nakahashi",
+                "subtitle": "30 de Diciembre • Takayama",
+                "summary": "El icónico puente de madera lacada en rojo bermellón que cruza el río Miyagawa.",
+                "pills": [
+                  {
+                    "label": "Dato Histórico",
+                    "text": "El puente rojo de Nakahashi es el símbolo emblemático que conecta el centro antiguo de Takayama con las colinas de los templos.",
+                    "type": "cultural"
+                  },
+                  {
+                    "label": "Píldora Kawaii",
+                    "text": "¡Mirad hacia abajo al río helado para saludar a los patos e patitos que nadan alegremente entre la nieve!",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "17:45"
             },
             {
               "id": "act-10-10",
@@ -1916,57 +1979,23 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Sanmachi Suji Takayama",
               "type": "sights",
               "learnInfo": {
-                            "title": "Distrito Histórico Sanmachi Suji",
-                            "subtitle": "30 de Diciembre • Takayama",
-                            "summary": "Un conjunto de tres calles perfectamente conservadas de la época de Edo (siglos XVII-XIX) con casas de madera oscura, tiendas tradicionales y canales de agua limpia.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso",
-                                                        "text": "Las grandes bolas de ramas de cedro (Sugidama) colgadas en las entradas indican que allí se elabora sake tradicional.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Píldora Gastronómica",
-                                                        "text": "Aquí se prueba el famoso sushi de ternera de Hida servido sobre una galleta crujiente de arroz.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-10-11",
-              "title": "Destilería Kawashiri",
-              "locationQuery": "Kawashiri Sake Brewery Takayama",
-              "type": "food"
-            },
-            {
-              "id": "act-10-12",
-              "title": "Destilería Funasaka",
-              "locationQuery": "Funasaka Sake Brewery Takayama",
-              "type": "food"
-            },
-            {
-              "id": "act-10-13",
-              "title": "Puente Nakahashi",
-              "locationQuery": "Nakahashi Bridge Takayama",
-              "type": "sights",
-              "learnInfo": {
-                            "title": "Puente Nakahashi",
-                            "subtitle": "30 de Diciembre • Takayama",
-                            "summary": "El icónico puente de madera lacada en rojo bermellón que cruza el río Miyagawa.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Histórico",
-                                                        "text": "El puente rojo de Nakahashi es el símbolo emblemático que conecta el centro antiguo de Takayama con las colinas de los templos.",
-                                                        "type": "cultural"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii",
-                                                        "text": "¡Mirad hacia abajo al río helado para saludar a los patos e patitos que nadan alegremente entre la nieve!",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
+                "title": "Distrito Histórico Sanmachi Suji",
+                "subtitle": "30 de Diciembre • Takayama",
+                "summary": "Un conjunto de tres calles perfectamente conservadas de la época de Edo (siglos XVII-XIX) con casas de madera oscura, tiendas tradicionales y canales de agua limpia.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Las grandes bolas de ramas de cedro (Sugidama) colgadas en las entradas indican que allí se elabora sake tradicional.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Píldora Gastronómica",
+                    "text": "Aquí se prueba el famoso sushi de ternera de Hida servido sobre una galleta crujiente de arroz.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "18:15"
             }
           ],
           "shops": [
@@ -1976,13 +2005,6 @@ export const TRIP_DATA: TripItinerary = {
               "category": "Muñecos Sarubobo",
               "note": "Comprar el amuleto tradicional rojo Sarubobo de la región de Hida.",
               "locationQuery": "Sanmachi Suji Takayama"
-            },
-            {
-              "id": "shop-10-2",
-              "name": "Funasaka Sake Brewery",
-              "category": "Cata & Venta de Sake",
-              "note": "Dispensador automático de monedas para probar varios tipos de sake.",
-              "locationQuery": "Funasaka Sake Brewery Takayama"
             }
           ],
           "restaurants": [
@@ -1999,6 +2021,108 @@ export const TRIP_DATA: TripItinerary = {
               "specialty": "Yakiniku de Carne de Hida",
               "recommendation": "Carne marmoleada A5 a la parrilla de altísima calidad.",
               "locationQuery": "Maruaki Takayama"
+            }
+          ],
+          "planNote": "Llegáis a las 17:13: solo un paseo ligero cerca del hotel y cena. Muchas tiendas de Sanmachi Suji cierran sobre las 17:00, pero las calles iluminadas valen la pena. El resto de Takayama queda para el 31 y el 1."
+        },
+        {
+          "dayIndex": 11,
+          "date": "2026-12-31",
+          "formattedDate": "Jueves, 31 de Diciembre de 2026",
+          "shortDate": "31 Dic",
+          "title": "Takayama completo (Nochevieja)",
+          "location": "Takayama",
+          "accommodationId": "hotel-4",
+          "activities": [
+            {
+              "id": "act-11-13",
+              "title": "Mercado matinal de Miyagawa (Takayama)",
+              "locationQuery": "Miyagawa Morning Market Takayama",
+              "type": "shopping",
+              "suggestedTime": "08:00",
+              "practical": {
+                "note": "Mercado junto al río, desde primera hora. Comprobar si abre el 31 de diciembre."
+              }
+            },
+            {
+              "id": "act-11-1",
+              "title": "Nakabashi Park (Takayama)",
+              "locationQuery": "Nakabashi Park Takayama",
+              "type": "sights",
+              "suggestedTime": "09:15"
+            },
+            {
+              "id": "act-11-2",
+              "title": "Takayama Jinya (cerrada el 31: solo por fuera)",
+              "locationQuery": "Takayama Jinya",
+              "type": "sights",
+              "practical": {
+                "hours": "8:45–16:30 (taquilla hasta 16:00)",
+                "closed": "Cerrado del 29 dic al 3 ene",
+                "note": "Gratis hasta 18 años; adultos 500 ¥.",
+                "warning": "Está en la ruta del 31 de diciembre, pero ese día cierra (cierre de fin de año, del 29 dic al 3 ene). Conviene sustituirlo por otra parada o verlo solo por fuera."
+              },
+              "suggestedTime": "10:00"
+            },
+            {
+              "id": "act-10-6",
+              "title": "Residencia Yoshijima",
+              "locationQuery": "Yoshijima Heritage House Takayama",
+              "type": "sights",
+              "suggestedTime": "11:00"
+            },
+            {
+              "id": "act-10-7",
+              "title": "Residencia Kusakabe",
+              "locationQuery": "Kusakabe Heritage House Takayama",
+              "type": "sights",
+              "suggestedTime": "11:45"
+            },
+            {
+              "id": "act-10-9",
+              "title": "Museo de la Ciudad de Takayama",
+              "locationQuery": "Takayama Museum of History and Art",
+              "type": "culture",
+              "suggestedTime": "14:00"
+            },
+            {
+              "id": "act-10-12",
+              "title": "Destilería Funasaka",
+              "locationQuery": "Funasaka Sake Brewery Takayama",
+              "type": "food",
+              "suggestedTime": "15:00"
+            },
+            {
+              "id": "act-10-11",
+              "title": "Destilería Kawashiri",
+              "locationQuery": "Kawashiri Sake Brewery Takayama",
+              "type": "food",
+              "suggestedTime": "15:45"
+            }
+          ],
+          "shops": [
+            {
+              "id": "shop-10-2",
+              "name": "Funasaka Sake Brewery",
+              "category": "Cata & Venta de Sake",
+              "note": "Dispensador automático de monedas para probar varios tipos de sake.",
+              "locationQuery": "Funasaka Sake Brewery Takayama"
+            },
+            {
+              "id": "shop-10-1-d11",
+              "name": "Tiendas de artesanía en Sanmachi Suji",
+              "category": "Muñecos Sarubobo",
+              "note": "Comprar el amuleto tradicional rojo Sarubobo de la región de Hida.",
+              "locationQuery": "Sanmachi Suji Takayama"
+            }
+          ],
+          "restaurants": [
+            {
+              "id": "rest-11-2",
+              "name": "Kyōya Takayama",
+              "specialty": "Cena de Nochevieja Tradicional",
+              "recommendation": "Restaurante histórico de Takayama para probar fideos Toshikoshi Soba de fin de año.",
+              "locationQuery": "Kyoya Takayama"
             },
             {
               "id": "rest-10-3",
@@ -2007,222 +2131,42 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Fideos finos rizados en caldo claro de pollo y salsa de soja frita.",
               "locationQuery": "Menya Shirakawa Takayama"
             }
-          ]
-        },
-        {
-          "dayIndex": 11,
-          "date": "2026-12-31",
-          "formattedDate": "Jueves, 31 de Diciembre de 2026",
-          "shortDate": "31 Dic",
-          "title": "Takayama y Shirakawa-go",
-          "location": "Takayama",
-          "accommodationId": "hotel-4",
-          "activities": [
-            {
-              "id": "act-11-1",
-              "title": "Nakabashi Park (Takayama)",
-              "locationQuery": "Nakabashi Park Takayama",
-              "type": "sights"
-            },
-            {
-              "id": "act-11-2",
-              "title": "Takayama Jinya (Takayama)",
-              "locationQuery": "Takayama Jinya",
-              "type": "sights",
-              "practical": {
-                "hours": "8:45–16:30 (taquilla hasta 16:00)",
-                "closed": "Cerrado del 29 dic al 3 ene",
-                "note": "Gratis hasta 18 años; adultos 500 ¥.",
-                "warning": "Está en la ruta del 31 de diciembre, pero ese día cierra (cierre de fin de año, del 29 dic al 3 ene). Conviene sustituirlo por otra parada o verlo solo por fuera."
-              }
-            },
-            {
-              "id": "act-11-3",
-              "title": "Mirador del Castillo de Ogimachi (Shirakawa-go)",
-              "locationQuery": "Ogimachi Castle Observation Deck Shirakawago",
-              "type": "sights"
-            },
-            {
-              "id": "act-11-4",
-              "title": "Aldea Gassho Village (Shirakawa-go)",
-              "locationQuery": "Shirakawago Gassho Village",
-              "type": "sights",
-              "learnInfo": {
-                            "title": "Aldea Histórica de Shirakawa-go (Ogimachi)",
-                            "subtitle": "31 de Diciembre • Shirakawa-go ❄️",
-                            "summary": "Una aldea de montaña declarada Patrimonio de la Humanidad, famosa por sus casas con tejados de paja empinados (Gassho-zukuri).",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso",
-                                                        "text": "Gassho-zukuri significa 'construido como manos en oración'. Los tejados tienen una inclinación de 60 grados para que las toneladas de nieve invernal resbalen y no colapsen las estructuras.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Detalle de Ingeniería",
-                                                        "text": "¡Las casas se construyeron sin usar un solo clavo de metal! Toda la estructura de madera se amarra con cuerdas de paja de arroz.",
-                                                        "type": "cultural"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-11-5",
-              "title": "Casa Wada (Shirakawa-go)",
-              "locationQuery": "Wada House Shirakawago",
-              "type": "sights",
-              "practical": {
-                "hours": "9:00–17:00",
-                "closed": "Cierres irregulares",
-                "note": "400 ¥ adultos y 200 ¥ niños. Confirmad el calendario en shirakawa-go.gr.jp/en antes de ir."
-              },
-              "learnInfo": {
-                            "title": "Casa Wada y Casa Nagase",
-                            "subtitle": "31 de Diciembre • Shirakawa-go ❄️",
-                            "summary": "Las residencias de madera más grandes de la aldea. En el último piso bajo el tejado se criaban históricamente gusanos de seda durante el invierno.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Histórico",
-                                                        "text": "En el desván superior bajo el tejado de paja se mantenían encendidos fogones tradicionales Irori para dar calor constante a los gusanos de seda en invierno.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii / Misión",
-                                                        "text": "Subid por las inclinadas escaleras de madera sin zapatos para ver la estructura de troncos amarrados con cuerdas.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-11-6",
-              "title": "Casa Nagase (Shirakawa-go)",
-              "locationQuery": "Nagase House Shirakawago",
-              "type": "sights",
-              "learnInfo": {
-                            "title": "Casa Nagase (Shirakawa-go)",
-                            "subtitle": "31 de Diciembre • Shirakawa-go ❄️",
-                            "summary": "Residencia histórica Gassho-zukuri de 5 plantas perteneciente a una antigua dinastía de médicos de la aldea.",
-                            "pills": [
-                                          {
-                                                        "label": "Historia y Medicina",
-                                                        "text": "Exhibe instrumentos médicos antiguos del período Edo y artefactos de la vida cotidiana en las montañas nevadas.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Detalle Asombroso",
-                                                        "text": "¡Sus vigas de madera llevan en pie más de 250 años soportando nevadas récord año tras año!",
-                                                        "type": "cultural"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-11-7",
-              "title": "Las Tres Casas de Shirakawago",
-              "locationQuery": "Three Houses Shirakawago",
-              "type": "sights"
-            },
-            {
-              "id": "act-11-8",
-              "title": "Museo al aire libre Minka-en (Shirakawa-go)",
-              "locationQuery": "Gassho-zukuri Minkaen Shirakawago",
-              "type": "culture"
-            },
-            {
-              "id": "act-11-9",
-              "title": "Puente Deai (Shirakawa-go)",
-              "locationQuery": "Deai Bridge Shirakawago",
-              "type": "sights"
-            },
-            {
-              "id": "act-11-10",
-              "title": "Santuario Shirakawa Hachiman (Shirakawa-go)",
-              "locationQuery": "Shirakawa Hachiman Shrine Shirakawago",
-              "type": "sights"
-            },
-            {
-              "id": "act-11-11",
-              "title": "Santuario Ogimachi Akiba (Shirakawa-go)",
-              "locationQuery": "Ogimachi Akiba Shrine Shirakawago",
-              "type": "sights"
-            },
-            {
-              "id": "act-11-12",
-              "title": "Santuario Hatoya Hachiman (Shirakawa-go)",
-              "locationQuery": "Hatoya Hachiman Shrine Shirakawago",
-              "type": "sights"
-            }
           ],
-          "shops": [
-            {
-              "id": "shop-11-1",
-              "name": "Shirakawa-go Souvenir Shops",
-              "category": "Artesanía de paja y madera",
-              "note": "Réplicas en miniatura de las casas Gassho-zukuri.",
-              "locationQuery": "Shirakawago Ogimachi Village"
-            }
-          ],
-          "restaurants": [
-            {
-              "id": "rest-11-1",
-              "name": "Irori Shirakawa-go",
-              "specialty": "Hida Beef Miso Sets",
-              "recommendation": "Carne de Hida cocinada sobre hoja de magnolia con pasta de miso (Hoba Miso).",
-              "locationQuery": "Irori Shirakawago"
-            },
-            {
-              "id": "rest-11-2",
-              "name": "Kyōya Takayama",
-              "specialty": "Cena de Nochevieja Tradicional",
-              "recommendation": "Restaurante histórico de Takayama para probar fideos Toshikoshi Soba de fin de año.",
-              "locationQuery": "Kyoya Takayama"
-            }
-          ]
+          "planNote": "Mañana en el mercado de Miyagawa y las casas históricas; tarde en las destilerías de sake. Varias entradas cierran del 29 dic al 3 ene (por ejemplo la Takayama Jinya): comprobad cada una antes de ir. Reservad la cena de Nochevieja, muchos restaurantes cierran.",
+          "planB": "Con nieve fuerte, quedaos dentro del casco histórico y dejad el Higashiyama para el 1."
         },
         {
           "dayIndex": 12,
           "date": "2027-01-01",
           "formattedDate": "Viernes, 1 de Enero de 2027",
           "shortDate": "1 Ene",
-          "title": "Takayama (Zona Sur y Castillo)",
+          "title": "Año Nuevo en Takayama (opciones según nieve)",
           "location": "Takayama",
           "accommodationId": "hotel-4",
           "activities": [
             {
-              "id": "act-12-1",
-              "title": "Parque Shiroyama",
-              "locationQuery": "Shiroyama Park Takayama",
-              "type": "sights"
-            },
-            {
-              "id": "act-12-2",
-              "title": "Templo Shoren-ji",
-              "locationQuery": "Shoren-ji Temple Takayama",
-              "type": "sights"
-            },
-            {
-              "id": "act-12-3",
-              "title": "Ruinas del castillo de Takayama",
-              "locationQuery": "Takayama Castle Ruins",
-              "type": "sights"
-            },
-            {
-              "id": "act-12-4",
-              "title": "Ruinas del sur (Minaminoidemaru)",
-              "locationQuery": "Minaminoidemaru Takayama",
-              "type": "sights"
-            },
-            {
-              "id": "act-12-5",
-              "title": "Templo Dairyu",
-              "locationQuery": "Dairyu Temple Takayama",
-              "type": "sights"
-            },
-            {
-              "id": "act-12-6",
-              "title": "Santuario Bentendo",
-              "locationQuery": "Bentendo Shrine Takayama",
-              "type": "sights"
+              "id": "act-10-1",
+              "title": "Santuario Sakurayama Hachiman",
+              "locationQuery": "Sakurayama Hachimangu Takayama",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Santuario Sakurayama Hachiman y Ruta Higashiyama",
+                "subtitle": "30 de Diciembre • Takayama",
+                "summary": "El santuario protector del norte de la ciudad y el tranquilo camino de templos de madera entre cedros gigantes.",
+                "pills": [
+                  {
+                    "label": "Dato Histórico",
+                    "text": "Custodia las majestuosas carrozas Yatai de más de 300 años utilizadas en el célebre Festival de Takayama.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Píldora Kawaii / Misión",
+                    "text": "Pasear en silencio por la ruta Higashiyama escuchando el crujido de las botas en la nieve bajo los arboles centenarios.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "09:00"
             },
             {
               "id": "act-12-7",
@@ -2230,45 +2174,78 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Hie Shrine Takayama",
               "type": "sights",
               "learnInfo": {
-                            "title": "Santuario Hie y Templo Hida Kokubunji",
-                            "subtitle": "01 de Enero • Takayama (Hatsumode)",
-                            "summary": "Los lugares donde los habitantes de Takayama acuden el 1 de enero para hacer el Hatsumode (la primera visita del año al santuario para pedir buena suerte).",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso",
-                                                        "text": "En Hida Kokubunji hay un árbol Ginkgo gigante de más de 1.200 años. La leyenda dice que cuando caen todas sus hojas doradas, llega la gran nevada del invierno.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Tradición de Año Nuevo",
-                                                        "text": "Hatsumode es la tradición japonesa de hacer la primera oración del año en el santuario para desear salud y prosperidad familiar.",
-                                                        "type": "cultural"
-                                          }
-                            ]
+                "title": "Santuario Hie y Templo Hida Kokubunji",
+                "subtitle": "01 de Enero • Takayama (Hatsumode)",
+                "summary": "Los lugares donde los habitantes de Takayama acuden el 1 de enero para hacer el Hatsumode (la primera visita del año al santuario para pedir buena suerte).",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "En Hida Kokubunji hay un árbol Ginkgo gigante de más de 1.200 años. La leyenda dice que cuando caen todas sus hojas doradas, llega la gran nevada del invierno.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Tradición de Año Nuevo",
+                    "text": "Hatsumode es la tradición japonesa de hacer la primera oración del año en el santuario para desear salud y prosperidad familiar.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "10:00"
+            },
+            {
+              "id": "act-11-4",
+              "title": "Opción A · Aldea Gassho de Shirakawa-go (solo sin nieve fuerte)",
+              "locationQuery": "Shirakawago Gassho Village",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Aldea Histórica de Shirakawa-go (Ogimachi)",
+                "subtitle": "31 de Diciembre • Shirakawa-go ❄️",
+                "summary": "Una aldea de montaña declarada Patrimonio de la Humanidad, famosa por sus casas con tejados de paja empinados (Gassho-zukuri).",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Gassho-zukuri significa 'construido como manos en oración'. Los tejados tienen una inclinación de 60 grados para que las toneladas de nieve invernal resbalen y no colapsen las estructuras.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Detalle de Ingeniería",
+                    "text": "¡Las casas se construyeron sin usar un solo clavo de metal! Toda la estructura de madera se amarra con cuerdas de paja de arroz.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "11:00"
+            },
+            {
+              "id": "act-12-10",
+              "title": "Opción B · Hida-Furukawa en tren (canal Setogawa)",
+              "locationQuery": "Setogawa Canal Hida Furukawa",
+              "type": "sights",
+              "suggestedTime": "11:00",
+              "practical": {
+                "note": "Trayecto corto en tren JR desde Takayama (unos 16 min); comprobad el horario festivo."
               }
             },
             {
-              "id": "act-12-8",
-              "title": "Templo Hida Kokubunji",
-              "locationQuery": "Hida Kokubunji Temple Takayama",
+              "id": "act-10-3",
+              "title": "Opción C · Templos de Higashiyama (paseo local)",
+              "locationQuery": "Higashiyama Walking Course Takayama",
               "type": "sights",
-              "learnInfo": {
-                            "title": "Templo Hida Kokubunji",
-                            "subtitle": "01 de Enero • Takayama (Hatsumode)",
-                            "summary": "El templo budista más antiguo de Takayama, custodia de la famosa pagoda de madera de tres pisos.",
-                            "pills": [
-                                          {
-                                                        "label": "Leyenda del Arbol Sagrado",
-                                                        "text": "El gran árbol Ginkgo milenario es considerado el espíritu guardián que protege a Takayama de los incendios y heladas.",
-                                                        "type": "cultural"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii / Misión",
-                                                        "text": "Comprar un amuleto Omamori o escribir un deseo para el año 2027 en una tablilla de madera Ema.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
+              "suggestedTime": "14:00"
+            },
+            {
+              "id": "act-12-1",
+              "title": "Parque Shiroyama",
+              "locationQuery": "Shiroyama Park Takayama",
+              "type": "sights",
+              "suggestedTime": "15:30"
+            },
+            {
+              "id": "act-12-3",
+              "title": "Ruinas del castillo de Takayama",
+              "locationQuery": "Takayama Castle Ruins",
+              "type": "sights",
+              "suggestedTime": "16:00"
             }
           ],
           "shops": [
@@ -2295,7 +2272,9 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Probar las brochetas de carne A5 recién hechas al carbón.",
               "locationQuery": "Takayama Old Town Street Food"
             }
-          ]
+          ],
+          "planNote": "Hatsumode por la mañana y luego una de las opciones según la nieve. Shirakawa-go: solo si no hay nieve fuerte ni avisos de carretera; el autobús requiere reserva. Si hay dudas, tren a Hida-Furukawa. Con el cansancio de Nochevieja, el plan local es perfectamente válido.",
+          "planB": "Con alerta de nevadas, descartad Shirakawa-go y quedaos con Hida-Furukawa o con el plan local."
         }
       ]
     },
@@ -2324,15 +2303,15 @@ export const TRIP_DATA: TripItinerary = {
           "date": "2027-01-02",
           "formattedDate": "Sábado, 2 de Enero de 2027",
           "shortDate": "2 Ene",
-          "title": "Kioto (Zona Sur y Centro)",
+          "title": "Llegada a Kioto, Toji y Nintendo",
           "location": "Kyoto",
           "accommodationId": "hotel-5",
           "transport": {
             "id": "transport-13",
             "title": "Takayama → Kioto",
-            "status": "pending",
+            "status": "confirmed",
             "passengers": "2 adultos y 2 niños",
-            "note": "Pendiente de reservar: la venta abre el 2 de diciembre (ver Pre-Viaje). Suma unas 4 horas de viaje en total.",
+            "note": "Billete comprado: Limited Express Takayama → Kioto con tarifa básica (zona ciudad de Kioto, válido del 2 al 4 de enero), 2 adultos y 2 niños. Llegada a Kioto a las 11:15. Por seguridad, los números de reserva no se guardan en la app.",
             "segments": [
               {
                 "id": "transport-13-1",
@@ -2344,7 +2323,7 @@ export const TRIP_DATA: TripItinerary = {
                 "to": "Nagoya",
                 "toKanji": "名古屋駅",
                 "toQuery": "Nagoya Station",
-                "note": "Unos 2 h 30 min. Hay unos 10 trenes al día: elegid uno de mañana para llegar a Kioto a mediodía."
+                "note": "Tren Hida (Takayama → Nagoya) y transbordo al Shinkansen. Mirad el andén y el vagón en el billete."
               },
               {
                 "id": "transport-13-2",
@@ -2356,7 +2335,8 @@ export const TRIP_DATA: TripItinerary = {
                 "to": "Kioto",
                 "toKanji": "京都駅",
                 "toQuery": "Kyoto Station",
-                "note": "Unos 35-40 min. Se reserva junto con el Hida para tener el transbordo asegurado."
+                "note": "Unos 35-40 min. Se reserva junto con el Hida para tener el transbordo asegurado.",
+                "arrive": "11:15"
               }
             ]
           },
@@ -2367,101 +2347,50 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Toji Temple Kyoto",
               "type": "sights",
               "learnInfo": {
-                            "title": "Templo Tō-ji y Torre de Kioto",
-                            "subtitle": "02 de Enero • Kioto Sur",
-                            "summary": "La pagoda de madera más alta de Japón (55 metros), construida en el siglo IX.",
-                            "pills": [
-                                          {
-                                                        "label": "Patrimonio de la Humanidad",
-                                                        "text": "Fundado en el año 796 al comienzo del período Heian, era la puerta de bienvenida este a la antigua capital imperial de Kioto.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Contraste Único",
-                                                        "text": "Desde sus jardines podéis ver el contraste entre la pagoda clásica del siglo IX y la moderna Torre de Kioto recortada en el cielo.",
-                                                        "type": "cultural"
-                                          }
-                            ]
+                "title": "Templo Tō-ji y Torre de Kioto",
+                "subtitle": "02 de Enero • Kioto Sur",
+                "summary": "La pagoda de madera más alta de Japón (55 metros), construida en el siglo IX.",
+                "pills": [
+                  {
+                    "label": "Patrimonio de la Humanidad",
+                    "text": "Fundado en el año 796 al comienzo del período Heian, era la puerta de bienvenida este a la antigua capital imperial de Kioto.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Contraste Único",
+                    "text": "Desde sus jardines podéis ver el contraste entre la pagoda clásica del siglo IX y la moderna Torre de Kioto recortada en el cielo.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "12:15"
+            },
+            {
+              "id": "act-13-9",
+              "title": "Nintendo KYOTO y Pokémon Center KYOTO (Daimaru Kioto)",
+              "locationQuery": "Nintendo Kyoto Daimaru Kyoto",
+              "type": "shopping",
+              "suggestedTime": "14:30",
+              "practical": {
+                "note": "Está dentro del grande almacén Daimaru, en Shijo-Karasuma. Comprobar horario de enero (tiendas con ofertas de Año Nuevo)."
               }
-            },
-            {
-              "id": "act-13-2",
-              "title": "Santuario Fushimi Inari-taisha",
-              "locationQuery": "Fushimi Inari Taisha Kyoto",
-              "type": "sights",
-              "learnInfo": {
-                            "title": "Santuario Fushimi Inari-taisha",
-                            "subtitle": "02 de Enero • Kioto Sur 🦊",
-                            "summary": "El santuario dedicado a Inari, la deidad del arroz, la agricultura y los negocios, famoso por sus túneles de más de 10.000 puertas Torii rojas (Senbon Torii).",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso",
-                                                        "text": "Veréis cientos de estatuas de zorros (Kitsune), los mensajeros sagrados de Inari. Muchos llevan llaves o pergaminos en la boca.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Misión Kawaii",
-                                                        "text": "Buscar las estatuas de zorritos que llevan baberos rojos tradicionales atados al cuello.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-13-3",
-              "title": "Templo Tōfuku-ji (Puerta Kusaka)",
-              "locationQuery": "Tofukuji Temple Kyoto",
-              "type": "sights"
-            },
-            {
-              "id": "act-13-4",
-              "title": "Sanjūsangen-dō (1001 estatuas)",
-              "locationQuery": "Sanjusangendo Kyoto",
-              "type": "sights",
-              "learnInfo": {
-                            "title": "Templo Sanjūsangen-dō",
-                            "subtitle": "02 de Enero • Kioto Sur",
-                            "summary": "El edificio de madera más largo de Japón, que alberga en su interior 1.001 estatuas de tamaño real de Kannon (la diosa de la misericordia), talladas a mano en madera y cubiertas de pan de oro.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Sorprendente",
-                                                        "text": "¡No hay dos caras iguales! Se dice que si miras con atención, encontrarás una estatua que se parece a ti o a alguien que conoces.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Arquitectura Mítica",
-                                                        "text": "Mide 120 metros de longitud y cuenta con 33 espacios entre columnas (Sanjūsangen) que representan las 33 manifestaciones de la diosa.",
-                                                        "type": "cultural"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-13-5",
-              "title": "Templo Higashi Honganji",
-              "locationQuery": "Higashi Honganji Kyoto",
-              "type": "sights"
-            },
-            {
-              "id": "act-13-6",
-              "title": "Templo Nishi-Honganji",
-              "locationQuery": "Nishi Honganji Kyoto",
-              "type": "sights"
             },
             {
               "id": "act-13-7",
               "title": "Torre de Kioto",
               "locationQuery": "Kyoto Tower",
-              "type": "sights"
-            },
-            {
-              "id": "act-13-8",
-              "title": "Estación de Kioto",
-              "locationQuery": "Kyoto Station",
-              "type": "transit"
+              "type": "sights",
+              "suggestedTime": "16:45"
             }
           ],
           "shops": [
+            {
+              "id": "shop-13-v2-10",
+              "name": "Nintendo KYOTO (Daimaru Kioto)",
+              "category": "Gaming y cultura pop",
+              "note": "Antes en el plan del día 6; ahora aquí.",
+              "locationQuery": "Nintendo Kyoto Daimaru Kyoto"
+            },
             {
               "id": "shop-13-1",
               "name": "Kyoto Station Porta Underground Mall",
@@ -2485,38 +2414,61 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Sushi fresco, rápido y sabroso dentro del pasillo de la estación.",
               "locationQuery": "Sushi no Musashi Kyoto Station"
             }
-          ]
+          ],
+          "planNote": "Llegáis a las 11:15 tras un viaje largo: día suave. Dejad las maletas en el hotel (a unos 10 min de la estación) y Toji queda al lado. Fushimi Inari NO este día: del 1 al 3 de enero es el hatsumode y se llena; mejor el 5 a primera hora.",
+          "planB": "Si el hotel no deja entrar, solo consigna de equipaje; comed cerca de Kyoto Station y haced Toji y Daimaru con calma."
         },
         {
           "dayIndex": 14,
           "date": "2027-01-03",
           "formattedDate": "Domingo, 3 de Enero de 2027",
           "shortDate": "3 Ene",
-          "title": "Kioto (Norte y Arashiyama)",
+          "title": "Arashiyama (bambú y Togetsukyo) y templos del norte",
           "location": "Kyoto",
           "accommodationId": "hotel-5",
           "activities": [
             {
-              "id": "act-14-1",
-              "title": "Pabellón Dorado (Kinkaku-ji)",
-              "locationQuery": "Kinkaku-ji Kyoto",
+              "id": "act-14-14",
+              "title": "Bosque de bambú de Arashiyama (Sagano)",
+              "locationQuery": "Arashiyama Bamboo Grove",
+              "type": "sights",
+              "suggestedTime": "08:10",
+              "practical": {
+                "note": "Gratis y siempre abierto. A primera hora está casi vacío."
+              }
+            },
+            {
+              "id": "act-14-4",
+              "title": "Templo Tenryū-ji",
+              "locationQuery": "Tenryu-ji Temple Arashiyama",
               "type": "sights",
               "learnInfo": {
-                            "title": "Pabellón Dorado (Kinkaku-ji)",
-                            "subtitle": "03 de Enero • Arashiyama / Norte 🌟",
-                            "summary": "Un templo zen cuyas dos plantas superiores están totalmente cubiertas con hojas de oro puro, reflejándose sobre el estanque Espejo.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Histórico",
-                                                        "text": "Construido originalmente a finales del siglo XIV como villa de descanso del shōgun Ashikaga Yoshimitsu.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii / Misión",
-                                                        "text": "¡Buscad la estatua del ave Fénix dorada de bronce colocada en lo alto del tejado superior que brilla con el sol!",
-                                                        "type": "funFact"
-                                          }
-                            ]
+                "title": "Bosque de Bambú de Arashiyama y Templo Tenryū-ji",
+                "subtitle": "03 de Enero • Arashiyama",
+                "summary": "Un sendero mágico flanqueado por miles de tallos gigantes de bambú verde que se mecen con el viento.",
+                "pills": [
+                  {
+                    "label": "Sonido Protegido",
+                    "text": "El susurro de los tallos de bambú al chocar suavemente con la brisa está catalogado entre los '100 sonidos a preservar en Japón'.",
+                    "type": "cultural"
+                  },
+                  {
+                    "label": "Misión Verde",
+                    "text": "Caminar despacio alzando la mirada hacia el dosel verde de bambú que filtra la luz del sol.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "08:45"
+            },
+            {
+              "id": "act-14-15",
+              "title": "Puente Togetsukyo (Arashiyama)",
+              "locationQuery": "Togetsukyo Bridge Arashiyama",
+              "type": "sights",
+              "suggestedTime": "10:30",
+              "practical": {
+                "note": "Puente emblemático sobre el río Katsura, con las montañas de fondo."
               }
             },
             {
@@ -2525,122 +2477,47 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Ryoan-ji Temple Kyoto",
               "type": "sights",
               "learnInfo": {
-                            "title": "Jardín Zen de Ryōan-ji",
-                            "subtitle": "03 de Enero • Arashiyama / Norte",
-                            "summary": "El jardín seco (Karesansui) más famoso del mundo, compuesto únicamente por grava blanca rastrillada y 15 piedras rodeadas de musgo.",
-                            "pills": [
-                                          {
-                                                        "label": "El Enigma de las Piedras",
-                                                        "text": "Desde cualquier punto del porche donde te sientes, solo podrás ver 14 piedras a la vez. Una piedra siempre queda oculta, simbolizando que la perfección humana es inalcanzable.",
-                                                        "type": "cultural"
-                                          },
-                                          {
-                                                        "label": "Misión de Meditación",
-                                                        "text": "Sentaos en el porche de madera en completo orden e intentad descubrir desde qué ángulo podéis adivinar dónde está oculta la piedra número 15.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
+                "title": "Jardín Zen de Ryōan-ji",
+                "subtitle": "03 de Enero • Arashiyama / Norte",
+                "summary": "El jardín seco (Karesansui) más famoso del mundo, compuesto únicamente por grava blanca rastrillada y 15 piedras rodeadas de musgo.",
+                "pills": [
+                  {
+                    "label": "El Enigma de las Piedras",
+                    "text": "Desde cualquier punto del porche donde te sientes, solo podrás ver 14 piedras a la vez. Una piedra siempre queda oculta, simbolizando que la perfección humana es inalcanzable.",
+                    "type": "cultural"
+                  },
+                  {
+                    "label": "Misión de Meditación",
+                    "text": "Sentaos en el porche de madera en completo orden e intentad descubrir desde qué ángulo podéis adivinar dónde está oculta la piedra número 15.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "14:15"
             },
             {
-              "id": "act-14-3",
-              "title": "Templo Ninna-ji",
-              "locationQuery": "Ninna-ji Temple Kyoto",
-              "type": "sights"
-            },
-            {
-              "id": "act-14-4",
-              "title": "Templo Tenryū-ji",
-              "locationQuery": "Tenryu-ji Temple Arashiyama",
+              "id": "act-14-1",
+              "title": "Pabellón Dorado (Kinkaku-ji)",
+              "locationQuery": "Kinkaku-ji Kyoto",
               "type": "sights",
               "learnInfo": {
-                            "title": "Bosque de Bambú de Arashiyama y Templo Tenryū-ji",
-                            "subtitle": "03 de Enero • Arashiyama",
-                            "summary": "Un sendero mágico flanqueado por miles de tallos gigantes de bambú verde que se mecen con el viento.",
-                            "pills": [
-                                          {
-                                                        "label": "Sonido Protegido",
-                                                        "text": "El susurro de los tallos de bambú al chocar suavemente con la brisa está catalogado entre los '100 sonidos a preservar en Japón'.",
-                                                        "type": "cultural"
-                                          },
-                                          {
-                                                        "label": "Misión Verde",
-                                                        "text": "Caminar despacio alzando la mirada hacia el dosel verde de bambú que filtra la luz del sol.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-14-5",
-              "title": "Parque Kameyama",
-              "locationQuery": "Kameyama Park Arashiyama",
-              "type": "sights"
-            },
-            {
-              "id": "act-14-6",
-              "title": "Santuario Nonomiya",
-              "locationQuery": "Nonomiya Shrine Arashiyama",
-              "type": "sights"
-            },
-            {
-              "id": "act-14-7",
-              "title": "Templo Jōjakkō-ji",
-              "locationQuery": "Jojakko-ji Temple Arashiyama",
-              "type": "sights"
-            },
-            {
-              "id": "act-14-8",
-              "title": "Templo Seiryō-ji",
-              "locationQuery": "Seiryo-ji Temple Kyoto",
-              "type": "sights"
-            },
-            {
-              "id": "act-14-9",
-              "title": "Templo Giō-ji",
-              "locationQuery": "Gio-ji Temple Arashiyama",
-              "type": "sights"
-            },
-            {
-              "id": "act-14-10",
-              "title": "Calle conservada Saga Toriimoto",
-              "locationQuery": "Saga Toriimoto Preserved Street",
-              "type": "sights"
-            },
-            {
-              "id": "act-14-11",
-              "title": "Templo Otagi Nenbutsu-ji",
-              "locationQuery": "Otagi Nenbutsu-ji Temple",
-              "type": "sights",
-              "learnInfo": {
-                            "title": "Templo Otagi Nenbutsu-ji",
-                            "subtitle": "03 de Enero • Arashiyama",
-                            "summary": "Un templo escondido en la montaña con 1.200 estatuas de piedra de discípulos de Buda (Rakan).",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Kawaii/Divertido",
-                                                        "text": "Las estatuas fueron esculpidas por ciudadanos normales en los años 80 y cada una tiene una expresión cómica o entrañable: una está bebiendo sake, otra sostiene una cámara de fotos y otra sonríe con un gato en brazos.",
-                                                        "type": "funFact"
-                                          },
-                                          {
-                                                        "label": "Misión para Lily y James",
-                                                        "text": "¡Buscad entre los musgos la figura esculpida del discípulo que sostiene felizmente a un gatito en brazos!",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-14-12",
-              "title": "Santuario Toriimotohachimangu",
-              "locationQuery": "Toriimoto Hachiman Shrine",
-              "type": "sights"
-            },
-            {
-              "id": "act-14-13",
-              "title": "Templo Daikaku-ji",
-              "locationQuery": "Daikaku-ji Temple Kyoto",
-              "type": "sights"
+                "title": "Pabellón Dorado (Kinkaku-ji)",
+                "subtitle": "03 de Enero • Arashiyama / Norte 🌟",
+                "summary": "Un templo zen cuyas dos plantas superiores están totalmente cubiertas con hojas de oro puro, reflejándose sobre el estanque Espejo.",
+                "pills": [
+                  {
+                    "label": "Dato Histórico",
+                    "text": "Construido originalmente a finales del siglo XIV como villa de descanso del shōgun Ashikaga Yoshimitsu.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Píldora Kawaii / Misión",
+                    "text": "¡Buscad la estatua del ave Fénix dorada de bronce colocada en lo alto del tejado superior que brilla con el sol!",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "15:30"
             }
           ],
           "shops": [
@@ -2675,92 +2552,54 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Arashiyama Yoshimura Kyoto",
               "url": "https://maps.app.goo.gl/s4aEEwu7NM9Ez8NX9"
             }
-          ]
+          ],
+          "planNote": "Al bosque de bambú temprano para evitar a la gente, luego Tenryu-ji y el puente Togetsukyo. Después, tranvía Randen a Ryoan-ji y Kinkaku-ji, con luz dorada a última hora. Quitados los templos menores.",
+          "planB": "Con lluvia, el bosque de bambú sigue siendo bonito; Kinkaku-ji con nieve o lluvia es muy fotogénico, solo llevad paraguas."
         },
         {
           "dayIndex": 15,
           "date": "2027-01-04",
           "formattedDate": "Lunes, 4 de Enero de 2027",
           "shortDate": "4 Ene",
-          "title": "Kioto (Paseo del Filósofo y Higashiyama Norte)",
+          "title": "Nijo a primera hora y Higashiyama norte",
           "location": "Kyoto",
           "accommodationId": "hotel-5",
           "activities": [
             {
-              "id": "act-15-1",
-              "title": "Pabellón de Plata (Ginkaku-ji)",
-              "locationQuery": "Ginkaku-ji Kyoto",
+              "id": "act-16-14",
+              "title": "Castillo Nijō (palacio Ninomaru)",
+              "locationQuery": "Nijo Castle Kyoto",
               "type": "sights",
+              "practical": {
+                "hours": "Recepción del palacio Ninomaru 8:45–16:10",
+                "closed": "El palacio cierra los martes de diciembre y enero, y del 1 al 3 de enero",
+                "note": "Lunes 4 de enero: abierto. Id a primera hora, cuando hay menos gente."
+              },
               "learnInfo": {
-                            "title": "Pabellón de Plata (Ginkaku-ji)",
-                            "subtitle": "04 de Enero • Higashiyama Norte",
-                            "summary": "El templo hermano del Pabellón Dorado. Aunque se proyectó para cubrirse de plata, nunca se llegó a recubrir, creando la estética japonesa del Wabi-sabi (encontrar la belleza en la simplicidad e imperfección).",
-                            "pills": [
-                                          {
-                                                        "label": "Filosofía Wabi-sabi",
-                                                        "text": "Representa la belleza de la sobriedad, la elegancia natural y el paso del tiempo expresados en sus jardines de arena y musgo.",
-                                                        "type": "cultural"
-                                          },
-                                          {
-                                                        "label": "Dato Asombroso",
-                                                        "text": "El cono de arena blanca rastrillada (Kōgetsudai) en el jardín está diseñado para reflejar la luz dorada de la luna llena.",
-                                                        "type": "historical"
-                                          }
-                            ]
-              }
+                "title": "Castillo Nijō (Kioto - Visita de Tarde)",
+                "subtitle": "05 de Enero • Kioto 🗡️",
+                "summary": "El palacio residencia de los shōgunes Tokugawa en Kioto.",
+                "pills": [
+                  {
+                    "label": "Dato de Seguridad Ninja",
+                    "text": "Los pasillos del palacio tienen 'Suelos de Ruiseñor' (Uguisubari). Las maderas están diseñadas con clavos metálicos especiales que gimen imitando el canto de un pájaro cuando alguien camina sobre ellas, alertando a los guardias ante la presencia de asesinos ninja.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Misión Escucha Ninja",
+                    "text": "Caminar despacio sobre el suelo de madera de los pasillos del Palacio Ninomaru para escuchar los 'trinos' del ruiseñor.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "08:45"
             },
             {
-              "id": "act-15-2",
-              "title": "Paseo del Filósofo",
-              "locationQuery": "Philosopher's Path Kyoto",
+              "id": "act-15-9",
+              "title": "Santuario Heian Jingu (opcional)",
+              "locationQuery": "Heian Shrine Kyoto",
               "type": "sights",
-              "learnInfo": {
-                            "title": "Paseo del Filósofo y Templo Eikan-dō",
-                            "subtitle": "04 de Enero • Higashiyama Norte",
-                            "summary": "Un tranquilo camino junto a un canal empedrado arbolado que usaba el filósofo Nishida Kitaro para meditar.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Histórico",
-                                                        "text": "Discurre a lo largo de 2 kilómetros al pie de las colinas de Higashiyama, conectando pintorescos templos bajo los árboles.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Píldora Kawaii",
-                                                        "text": "A lo largo del canal podréis cruzar pequeños puentes de piedra y saludar a los simpáticos patos del canal.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-15-3",
-              "title": "Templo Hōnen-in",
-              "locationQuery": "Honen-in Temple Kyoto",
-              "type": "sights"
-            },
-            {
-              "id": "act-15-4",
-              "title": "Mausoleo del Emperador Reizei",
-              "locationQuery": "Emperor Reizei Tomb Kyoto",
-              "type": "sights"
-            },
-            {
-              "id": "act-15-5",
-              "title": "Templo Kōun-ji",
-              "locationQuery": "Koun-ji Temple Kyoto",
-              "type": "sights"
-            },
-            {
-              "id": "act-15-6",
-              "title": "Santuario Kumanonyakuōji",
-              "locationQuery": "Kumano Nyakuoji Shrine Kyoto",
-              "type": "sights"
-            },
-            {
-              "id": "act-15-7",
-              "title": "Templo Eikan-dō (Zenrin-ji)",
-              "locationQuery": "Eikan-do Zenrin-ji Kyoto",
-              "type": "sights"
+              "suggestedTime": "11:15"
             },
             {
               "id": "act-15-8",
@@ -2768,28 +2607,85 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Nanzen-ji Temple Kyoto",
               "type": "sights",
               "learnInfo": {
-                            "title": "Complejo Nanzen-ji y el Acueducto de Ladrillo",
-                            "subtitle": "04 de Enero • Higashiyama Norte",
-                            "summary": "Un imponente templo zen que esconde en su jardín posterior un auténtico acueducto de ladrillo rojo de estilo romano (Suirokaku) construido en 1890.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso",
-                                                        "text": "Fue construido en el período Meiji para canalizar agua potable desde el Lago Biwa hasta Kioto integrándose con la arquitectura del templo.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Misión Fotográfica",
-                                                        "text": "Explorar los grandes arcos de ladrillo rojo y ver correr el agua clara por el canal superior.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
+                "title": "Complejo Nanzen-ji y el Acueducto de Ladrillo",
+                "subtitle": "04 de Enero • Higashiyama Norte",
+                "summary": "Un imponente templo zen que esconde en su jardín posterior un auténtico acueducto de ladrillo rojo de estilo romano (Suirokaku) construido en 1890.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Fue construido en el período Meiji para canalizar agua potable desde el Lago Biwa hasta Kioto integrándose con la arquitectura del templo.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Misión Fotográfica",
+                    "text": "Explorar los grandes arcos de ladrillo rojo y ver correr el agua clara por el canal superior.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "12:30"
             },
             {
-              "id": "act-15-9",
-              "title": "Santuario Heian Jingū",
-              "locationQuery": "Heian Shrine Kyoto",
-              "type": "sights"
+              "id": "act-15-7",
+              "title": "Templo Eikan-dō (Zenrin-ji)",
+              "locationQuery": "Eikan-do Zenrin-ji Kyoto",
+              "type": "sights",
+              "suggestedTime": "14:00"
+            },
+            {
+              "id": "act-15-2",
+              "title": "Paseo del Filósofo",
+              "locationQuery": "Philosopher's Path Kyoto",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Paseo del Filósofo y Templo Eikan-dō",
+                "subtitle": "04 de Enero • Higashiyama Norte",
+                "summary": "Un tranquilo camino junto a un canal empedrado arbolado que usaba el filósofo Nishida Kitaro para meditar.",
+                "pills": [
+                  {
+                    "label": "Dato Histórico",
+                    "text": "Discurre a lo largo de 2 kilómetros al pie de las colinas de Higashiyama, conectando pintorescos templos bajo los árboles.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Píldora Kawaii",
+                    "text": "A lo largo del canal podréis cruzar pequeños puentes de piedra y saludar a los simpáticos patos del canal.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "14:45"
+            },
+            {
+              "id": "act-15-3",
+              "title": "Templo Hōnen-in",
+              "locationQuery": "Honen-in Temple Kyoto",
+              "type": "sights",
+              "suggestedTime": "15:15"
+            },
+            {
+              "id": "act-15-1",
+              "title": "Pabellón de Plata (Ginkaku-ji)",
+              "locationQuery": "Ginkaku-ji Kyoto",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Pabellón de Plata (Ginkaku-ji)",
+                "subtitle": "04 de Enero • Higashiyama Norte",
+                "summary": "El templo hermano del Pabellón Dorado. Aunque se proyectó para cubrirse de plata, nunca se llegó a recubrir, creando la estética japonesa del Wabi-sabi (encontrar la belleza en la simplicidad e imperfección).",
+                "pills": [
+                  {
+                    "label": "Filosofía Wabi-sabi",
+                    "text": "Representa la belleza de la sobriedad, la elegancia natural y el paso del tiempo expresados en sus jardines de arena y musgo.",
+                    "type": "cultural"
+                  },
+                  {
+                    "label": "Dato Asombroso",
+                    "text": "El cono de arena blanca rastrillada (Kōgetsudai) en el jardín está diseñado para reflejar la luz dorada de la luna llena.",
+                    "type": "historical"
+                  }
+                ]
+              },
+              "suggestedTime": "15:45"
             }
           ],
           "shops": [
@@ -2816,70 +2712,53 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Excelente restaurante de fideos caseros junto al canal.",
               "locationQuery": "Okakita Kyoto"
             }
-          ]
+          ],
+          "planNote": "Nijo a primera hora (el lunes 4 el palacio está abierto; el martes 5 cierra). Luego metro Tozai a Higashiyama y ruta hacia el norte por Nanzen-ji, Eikan-do, Paseo del Filósofo, Honen-in y Ginkaku-ji (cierra hacia las 16:30). Heian Jingu solo si va bien de tiempo.",
+          "planB": "Con lluvia, quedaos en Nijo, Nanzen-ji y Eikan-do (interiores) y dejad el paseo para otro día."
         },
         {
           "dayIndex": 16,
           "date": "2027-01-05",
           "formattedDate": "Martes, 5 de Enero de 2027",
           "shortDate": "5 Ene",
-          "title": "Excursión a Nara y Kioto (Castillo Nijō)",
+          "title": "Fushimi Inari al amanecer y Nara",
           "location": "Kyoto",
           "accommodationId": "hotel-5",
           "weatherLocation": "Nara",
           "activities": [
             {
-              "id": "act-16-1",
-              "title": "Estación de Nara",
-              "locationQuery": "Nara Station",
-              "type": "transit"
+              "id": "act-13-2",
+              "title": "Santuario Fushimi Inari-taisha (amanecer)",
+              "locationQuery": "Fushimi Inari Taisha Kyoto",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Santuario Fushimi Inari-taisha",
+                "subtitle": "02 de Enero • Kioto Sur 🦊",
+                "summary": "El santuario dedicado a Inari, la deidad del arroz, la agricultura y los negocios, famoso por sus túneles de más de 10.000 puertas Torii rojas (Senbon Torii).",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Veréis cientos de estatuas de zorros (Kitsune), los mensajeros sagrados de Inari. Muchos llevan llaves o pergaminos en la boca.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Misión Kawaii",
+                    "text": "Buscar las estatuas de zorritos que llevan baberos rojos tradicionales atados al cuello.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "07:00",
+              "practical": {
+                "note": "Santuario abierto las 24 h. Hatsumode del 1 al 3 de enero: el 5 ya hay mucha menos gente. Id a las 7:00."
+              }
             },
             {
               "id": "act-16-2",
               "title": "Templo Kōfuku-ji (Nara)",
               "locationQuery": "Kofuku-ji Temple Nara",
-              "type": "sights"
-            },
-            {
-              "id": "act-16-3",
-              "title": "Jardín Yoshikien (Nara)",
-              "locationQuery": "Yoshikien Garden Nara",
-              "type": "sights"
-            },
-            {
-              "id": "act-16-4",
-              "title": "Jardín Isuien (Nara)",
-              "locationQuery": "Isuien Garden Nara",
-              "type": "sights"
-            },
-            {
-              "id": "act-16-5",
-              "title": "Gran puerta Nandaimon (Nara)",
-              "locationQuery": "Nandaimon Gate Todaiji Nara",
-              "type": "sights"
-            },
-            {
-              "id": "act-16-6",
-              "title": "Templo Tōdai-ji - Gran Buda (Nara)",
-              "locationQuery": "Todai-ji Great Buddha Nara",
               "type": "sights",
-              "learnInfo": {
-                            "title": "Gran Templo Tōdai-ji y el Gran Buda (Daibutsu)",
-                            "subtitle": "05 de Enero • Nara 🦌",
-                            "summary": "Una de las estructuras de madera más grandes del mundo, que custodia en su interior una colosal estatua de bronce de Buda de 15 metros de altura y 500 toneladas.",
-                            "pills": [
-                                          {
-                                                        "label": "Misión para Lily y James",
-                                                        "text": "En la parte trasera hay una columna de madera con un agujero en la base. Dice la leyenda que quien logre atravesar el agujero (que tiene el mismo tamaño que un orificio de la nariz del Gran Buda) obtendrá la iluminación y buena suerte eterna.",
-                                                        "type": "funFact"
-                                          },
-                                          {
-                                                        "label": "Dato Histórico",
-                                                        "text": "El edificio principal (Daibutsuden) se construyó originalmente en el año 752 y ha sido reconstruido tras superar terremotos e incendios.",
-                                                        "type": "historical"
-                                          }
-                            ]
-              }
+              "suggestedTime": "10:15"
             },
             {
               "id": "act-16-7",
@@ -2887,22 +2766,54 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Nara Park",
               "type": "sights",
               "learnInfo": {
-                            "title": "Parque de Nara y sus Ciervos Sagrados (Sika)",
-                            "subtitle": "05 de Enero • Nara 🦌",
-                            "summary": "Un enorme parque donde conviven en libertad más de 1.200 ciervos sika.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato de Etiqueta/Kawaii",
-                                                        "text": "Los ciervos son considerados mensajeros de los dioses shintoístas. ¡Han aprendido a inclinarse (hacer una reverencia) cuando les enseñas una galleta especial (Shika-senbei)!",
-                                                        "type": "etiquette"
-                                          },
-                                          {
-                                                        "label": "Misión Ciervo de Nara",
-                                                        "text": "Haced una leve inclinación con la cabeza ante un ciervo tranquilo para ver cómo responde con una reverencia educada.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
+                "title": "Parque de Nara y sus Ciervos Sagrados (Sika)",
+                "subtitle": "05 de Enero • Nara 🦌",
+                "summary": "Un enorme parque donde conviven en libertad más de 1.200 ciervos sika.",
+                "pills": [
+                  {
+                    "label": "Dato de Etiqueta/Kawaii",
+                    "text": "Los ciervos son considerados mensajeros de los dioses shintoístas. ¡Han aprendido a inclinarse (hacer una reverencia) cuando les enseñas una galleta especial (Shika-senbei)!",
+                    "type": "etiquette"
+                  },
+                  {
+                    "label": "Misión Ciervo de Nara",
+                    "text": "Haced una leve inclinación con la cabeza ante un ciervo tranquilo para ver cómo responde con una reverencia educada.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "11:00"
+            },
+            {
+              "id": "act-16-5",
+              "title": "Gran puerta Nandaimon (Nara)",
+              "locationQuery": "Nandaimon Gate Todaiji Nara",
+              "type": "sights",
+              "suggestedTime": "11:45"
+            },
+            {
+              "id": "act-16-6",
+              "title": "Templo Tōdai-ji - Gran Buda (Nara)",
+              "locationQuery": "Todai-ji Great Buddha Nara",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Gran Templo Tōdai-ji y el Gran Buda (Daibutsu)",
+                "subtitle": "05 de Enero • Nara 🦌",
+                "summary": "Una de las estructuras de madera más grandes del mundo, que custodia en su interior una colosal estatua de bronce de Buda de 15 metros de altura y 500 toneladas.",
+                "pills": [
+                  {
+                    "label": "Misión para Lily y James",
+                    "text": "En la parte trasera hay una columna de madera con un agujero en la base. Dice la leyenda que quien logre atravesar el agujero (que tiene el mismo tamaño que un orificio de la nariz del Gran Buda) obtendrá la iluminación y buena suerte eterna.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Dato Histórico",
+                    "text": "El edificio principal (Daibutsuden) se construyó originalmente en el año 752 y ha sido reconstruido tras superar terremotos e incendios.",
+                    "type": "historical"
+                  }
+                ]
+              },
+              "suggestedTime": "12:00"
             },
             {
               "id": "act-16-8",
@@ -2910,80 +2821,23 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Kasuga Taisha Nara",
               "type": "sights",
               "learnInfo": {
-                            "title": "Santuario Kasuga-taisha y Naramachi",
-                            "subtitle": "05 de Enero • Nara 🦌",
-                            "summary": "El santuario del bosque famoso por sus más de 3.000 linternas de piedra y bronce, seguido del histórico barrio de casas de comerciantes Naramachi.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato Curioso",
-                                                        "text": "Caminitos de musgo serpentean entre miles de linternas de piedra cubiertas de musgo donadas por devotos durante siglos.",
-                                                        "type": "cultural"
-                                          },
-                                          {
-                                                        "label": "Barrio Tradicional",
-                                                        "text": "En las calles de Naramachi podéis ver colgados de los tejados los amuletos rojos Migawari-zaru con forma de monitos.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-16-9",
-              "title": "Templo Shin-Yakushiji Jizodo (Nara)",
-              "locationQuery": "Shin-Yakushiji Temple Nara",
-              "type": "sights"
-            },
-            {
-              "id": "act-16-10",
-              "title": "Residencia histórica Imanishi-ke Shoin (Nara)",
-              "locationQuery": "Imanishi-ke Shoin Nara",
-              "type": "sights"
-            },
-            {
-              "id": "act-16-11",
-              "title": "Museo Naramachi (Nara)",
-              "locationQuery": "Naramachi Museum Nara",
-              "type": "culture"
-            },
-            {
-              "id": "act-16-12",
-              "title": "Casa machiya Naramachi Koshino Ie (Nara)",
-              "locationQuery": "Naramachi Koshi-no-Ie",
-              "type": "culture"
-            },
-            {
-              "id": "act-16-13",
-              "title": "Templo Gangō-ji (Nara)",
-              "locationQuery": "Gango-ji Temple Nara",
-              "type": "sights"
-            },
-            {
-              "id": "act-16-14",
-              "title": "Castillo Nijō (Kioto - Tarde)",
-              "locationQuery": "Nijo Castle Kyoto",
-              "type": "sights",
-              "practical": {
-                "hours": "8:45–16:00 (el castillo cierra a las 17:00)",
-                "closed": "Palacio Ninomaru: martes de enero",
-                "warning": "El 5 de enero es martes: el palacio Ninomaru, el interior más famoso del castillo, está cerrado todos los martes de enero. Los jardines y los muros sí se pueden recorrer. Valorad pasar Nijo a otro día."
+                "title": "Santuario Kasuga-taisha y Naramachi",
+                "subtitle": "05 de Enero • Nara 🦌",
+                "summary": "El santuario del bosque famoso por sus más de 3.000 linternas de piedra y bronce, seguido del histórico barrio de casas de comerciantes Naramachi.",
+                "pills": [
+                  {
+                    "label": "Dato Curioso",
+                    "text": "Caminitos de musgo serpentean entre miles de linternas de piedra cubiertas de musgo donadas por devotos durante siglos.",
+                    "type": "cultural"
+                  },
+                  {
+                    "label": "Barrio Tradicional",
+                    "text": "En las calles de Naramachi podéis ver colgados de los tejados los amuletos rojos Migawari-zaru con forma de monitos.",
+                    "type": "funFact"
+                  }
+                ]
               },
-              "learnInfo": {
-                            "title": "Castillo Nijō (Kioto - Visita de Tarde)",
-                            "subtitle": "05 de Enero • Kioto 🗡️",
-                            "summary": "El palacio residencia de los shōgunes Tokugawa en Kioto.",
-                            "pills": [
-                                          {
-                                                        "label": "Dato de Seguridad Ninja",
-                                                        "text": "Los pasillos del palacio tienen 'Suelos de Ruiseñor' (Uguisubari). Las maderas están diseñadas con clavos metálicos especiales que gimen imitando el canto de un pájaro cuando alguien camina sobre ellas, alertando a los guardias ante la presencia de asesinos ninja.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Misión Escucha Ninja",
-                                                        "text": "Caminar despacio sobre el suelo de madera de los pasillos del Palacio Ninomaru para escuchar los 'trinos' del ruiseñor.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
+              "suggestedTime": "14:00"
             }
           ],
           "shops": [
@@ -3017,14 +2871,16 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Boles de arroz con atún de máxima calidad gestionado por un matrimonio entrañable.",
               "locationQuery": "Maguro Koya Nara"
             }
-          ]
+          ],
+          "planNote": "Fushimi a las 7:00, con muy poca gente, subiendo hasta el mirador de Yotsutsuji (1 h aprox. con niños). Luego la misma línea JR a Nara (unos 45 min). En Nara, orden geográfico: Kofuku-ji, parque, Todai-ji, Kasuga Taisha. Nijo ya no está en este día (el martes está cerrado).",
+          "planB": "Con lluvia, Fushimi se puede subir menos y Nara se concentra en Todai-ji y el parque."
         },
         {
           "dayIndex": 17,
           "date": "2027-01-06",
           "formattedDate": "Miércoles, 6 de Enero de 2027",
           "shortDate": "6 Ene",
-          "title": "Kioto (Higashiyama Sur, Gion y Pontocho)",
+          "title": "Higashiyama sur, Gion y Pontocho",
           "location": "Kyoto",
           "accommodationId": "hotel-5",
           "activities": [
@@ -3034,28 +2890,23 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Kiyomizu-dera Kyoto",
               "type": "sights",
               "learnInfo": {
-                            "title": "Templo Kiyomizu-dera",
-                            "subtitle": "06 de Enero • Higashiyama Sur",
-                            "summary": "Templo construido en el año 778 sobre un acantilado, famoso por su gran terraza sostenida por 139 columnas de madera ensambladas sin un solo clavo.",
-                            "pills": [
-                                          {
-                                                        "label": "Las Tres Caídas de Otowa",
-                                                        "text": "En la base del templo brotan tres chorros de agua sagrada. Beber de uno da salud, del otro éxito en los estudios y del tercero amor. ¡Pero solo puedes beber de uno! Si bebes de los tres, los dioses te castigarán por codicioso.",
-                                                        "type": "historical"
-                                          },
-                                          {
-                                                        "label": "Misión de Sabiduría",
-                                                        "text": "Elegid cuál de los tres chorros queréis probar usando los cazos de largo mango metálico desinfectados con UV.",
-                                                        "type": "funFact"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-17-2",
-              "title": "Honke Nishio Yatsuhashi",
-              "locationQuery": "Honke Nishio Yatsuhashi Kiyomizu",
-              "type": "shopping"
+                "title": "Templo Kiyomizu-dera",
+                "subtitle": "06 de Enero • Higashiyama Sur",
+                "summary": "Templo construido en el año 778 sobre un acantilado, famoso por su gran terraza sostenida por 139 columnas de madera ensambladas sin un solo clavo.",
+                "pills": [
+                  {
+                    "label": "Las Tres Caídas de Otowa",
+                    "text": "En la base del templo brotan tres chorros de agua sagrada. Beber de uno da salud, del otro éxito en los estudios y del tercero amor. ¡Pero solo puedes beber de uno! Si bebes de los tres, los dioses te castigarán por codicioso.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Misión de Sabiduría",
+                    "text": "Elegid cuál de los tres chorros queréis probar usando los cazos de largo mango metálico desinfectados con UV.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "08:00"
             },
             {
               "id": "act-17-3",
@@ -3063,22 +2914,23 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Sannenzaka Kyoto",
               "type": "sights",
               "learnInfo": {
-                            "title": "Cuestas Históricas Sannenzaka y Ninenzaka",
-                            "subtitle": "06 de Enero • Higashiyama Sur",
-                            "summary": "Preciosas calles peatonales empedradas con casas tradicionales de madera, tiendas de té y artesanía.",
-                            "pills": [
-                                          {
-                                                        "label": "Superstición Divertida",
-                                                        "text": "La leyenda dice que si tropiezas en la cuesta Ninenzaka, tendrás dos años de mala suerte... ¡a menos que compres una calabaza de madera en las tiendas de la calle para anular el hechizo!",
-                                                        "type": "funFact"
-                                          },
-                                          {
-                                                        "label": "Tradición e Historias",
-                                                        "text": "Paseo flanqueado por casas Machiya tradicionales conservadas desde el período Edo.",
-                                                        "type": "cultural"
-                                          }
-                            ]
-              }
+                "title": "Cuestas Históricas Sannenzaka y Ninenzaka",
+                "subtitle": "06 de Enero • Higashiyama Sur",
+                "summary": "Preciosas calles peatonales empedradas con casas tradicionales de madera, tiendas de té y artesanía.",
+                "pills": [
+                  {
+                    "label": "Superstición Divertida",
+                    "text": "La leyenda dice que si tropiezas en la cuesta Ninenzaka, tendrás dos años de mala suerte... ¡a menos que compres una calabaza de madera en las tiendas de la calle para anular el hechizo!",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Tradición e Historias",
+                    "text": "Paseo flanqueado por casas Machiya tradicionales conservadas desde el período Edo.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "09:30"
             },
             {
               "id": "act-17-4",
@@ -3086,64 +2938,64 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Ninenzaka Kyoto",
               "type": "sights",
               "learnInfo": {
-                            "title": "Cuesta histórica Ninenzaka",
-                            "subtitle": "06 de Enero • Higashiyama Sur",
-                            "summary": "Calle empedrada histórica con tiendas de artesanía, té tradicional y casas de madera centenarias.",
-                            "pills": [
-                                          {
-                                                        "label": "Leyenda de la Calabaza",
-                                                        "text": "Si tropiezas en sus escalones, busca rápidamente una calabaza de madera Hyoutan en los escaparates para protegerte de la racha de mala suerte.",
-                                                        "type": "funFact"
-                                          },
-                                          {
-                                                        "label": "Pausa Kawaii",
-                                                        "text": "Aquí se encuentra el icónico Starbucks de Ninenzaka donde se toma el café en salones con tatami tradicional.",
-                                                        "type": "cultural"
-                                          }
-                            ]
-              }
+                "title": "Cuesta histórica Ninenzaka",
+                "subtitle": "06 de Enero • Higashiyama Sur",
+                "summary": "Calle empedrada histórica con tiendas de artesanía, té tradicional y casas de madera centenarias.",
+                "pills": [
+                  {
+                    "label": "Leyenda de la Calabaza",
+                    "text": "Si tropiezas en sus escalones, busca rápidamente una calabaza de madera Hyoutan en los escaparates para protegerte de la racha de mala suerte.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Pausa Kawaii",
+                    "text": "Aquí se encuentra el icónico Starbucks de Ninenzaka donde se toma el café en salones con tatami tradicional.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "10:00"
             },
             {
-              "id": "act-17-5",
-              "title": "Estatua Ryozen Kannon",
-              "locationQuery": "Ryozen Kannon Kyoto",
-              "type": "sights"
+              "id": "act-17-15",
+              "title": "Yasaka-no-To (pagoda de Hokan-ji)",
+              "locationQuery": "Yasaka Pagoda Kyoto",
+              "type": "sights",
+              "suggestedTime": "10:30",
+              "practical": {
+                "note": "Foto clásica de Kioto desde la calle; el interior solo abre en fechas concretas."
+              }
             },
             {
               "id": "act-17-6",
               "title": "Templo Kōdai-ji",
               "locationQuery": "Kodai-ji Temple Kyoto",
-              "type": "sights"
-            },
-            {
-              "id": "act-17-7",
-              "title": "Templo zen Entoku-in",
-              "locationQuery": "Entoku-in Temple Kyoto",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "11:15"
             },
             {
               "id": "act-17-8",
               "title": "Santuario Yasaka",
               "locationQuery": "Yasaka Shrine Kyoto",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "13:30"
             },
             {
               "id": "act-17-9",
               "title": "Templo Chion-in",
               "locationQuery": "Chion-in Temple Kyoto",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "14:30"
             },
             {
-              "id": "act-17-10",
-              "title": "Templo Shōren-in Monzeki",
-              "locationQuery": "Shoren-in Temple Kyoto",
-              "type": "sights"
-            },
-            {
-              "id": "act-17-11",
-              "title": "Jardín Choontei",
-              "locationQuery": "Choontei Garden Kyoto",
-              "type": "sights"
+              "id": "act-17-16",
+              "title": "Puente Tatsumi y Gion Shirakawa",
+              "locationQuery": "Tatsumi Bridge Gion Shirakawa Kyoto",
+              "type": "sights",
+              "suggestedTime": "16:00",
+              "practical": {
+                "note": "Canal con casas de madera, muy bonito al atardecer."
+              }
             },
             {
               "id": "act-17-12",
@@ -3151,34 +3003,30 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Hanamikoji Street Gion Kyoto",
               "type": "sights",
               "learnInfo": {
-                            "title": "Barrio de Gion (Hanamikoji) y Callejón Pontocho",
-                            "subtitle": "06 de Enero • Gion",
-                            "summary": "El legendario barrio de las Geishas (Geiko) y aprendices (Maiko).",
-                            "pills": [
-                                          {
-                                                        "label": "Dato de Respeto",
-                                                        "text": "Las Geishas no son artistas de disfraz, sino maestras de las artes tradicionales japonesas. No se las debe tocar ni perseguir para fotos.",
-                                                        "type": "etiquette"
-                                          },
-                                          {
-                                                        "label": "Atmósfera Nocturna",
-                                                        "text": "En el callejón Pontocho podéis ver los farolillos de papel rojo encendidos reflejándose sobre los suelos de piedra junto al río Kamogawa.",
-                                                        "type": "cultural"
-                                          }
-                            ]
-              }
-            },
-            {
-              "id": "act-17-13",
-              "title": "Teatro Miyagawacho Kaburenjo",
-              "locationQuery": "Miyagawacho Kaburenjo Theatre Kyoto",
-              "type": "culture"
+                "title": "Barrio de Gion (Hanamikoji) y Callejón Pontocho",
+                "subtitle": "06 de Enero • Gion",
+                "summary": "El legendario barrio de las Geishas (Geiko) y aprendices (Maiko).",
+                "pills": [
+                  {
+                    "label": "Dato de Respeto",
+                    "text": "Las Geishas no son artistas de disfraz, sino maestras de las artes tradicionales japonesas. No se las debe tocar ni perseguir para fotos.",
+                    "type": "etiquette"
+                  },
+                  {
+                    "label": "Atmósfera Nocturna",
+                    "text": "En el callejón Pontocho podéis ver los farolillos de papel rojo encendidos reflejándose sobre los suelos de piedra junto al río Kamogawa.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "16:30"
             },
             {
               "id": "act-17-14",
               "title": "Callejón Pontocho",
               "locationQuery": "Pontocho Alley Kyoto",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "18:00"
             }
           ],
           "shops": [
@@ -3188,13 +3036,6 @@ export const TRIP_DATA: TripItinerary = {
               "category": "Tienda Oficial Studio Ghibli",
               "note": "Ubicada en una casa machiya histórica con Totoro en la puerta.",
               "locationQuery": "Donguri Kyowakoku Ninenzaka"
-            },
-            {
-              "id": "shop-17-2",
-              "name": "Nintendo KYOTO",
-              "category": "Tienda Oficial Nintendo",
-              "note": "Tienda oficial en el centro de Kioto con la estatua de Mario en el tejado.",
-              "locationQuery": "Nintendo KYOTO Takashimaya"
             }
           ],
           "restaurants": [
@@ -3227,7 +3068,9 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Yamaneko Gion Kyoto",
               "url": "https://maps.app.goo.gl/AUqZUQeo4r94oEt79"
             }
-          ]
+          ],
+          "planNote": "Empezad pronto en Kiyomizu-dera y bajad por Sannenzaka y Ninenzaka (la tienda Ghibli Donguri abre hacia las 10:00). Terminad en Gion al atardecer, con Hanamikoji, y cenad en Pontocho. Nintendo ya está resuelto el día 2.",
+          "planB": "Con lluvia, alquilar kimono para los niños en Higashiyama es un plan alternativo (reservar)."
         }
       ]
     },
@@ -3318,11 +3161,26 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "cultural"
                   }
                 ]
+              },
+              "suggestedTime": "09:30"
+            },
+            {
+              "id": "act-18-11",
+              "title": "Opción A · Acuario Kaiyukan (Osaka)",
+              "locationQuery": "Osaka Aquarium Kaiyukan",
+              "type": "culture",
+              "suggestedTime": "12:30",
+              "practical": {
+                "hours": "10:00–20:00 (última entrada una hora antes)",
+                "closed": "Enero tiene 2 días de cierre irregulares: comprobar el calendario oficial",
+                "reservation": "recommended",
+                "note": "Niños: unos 1.400 ¥. Con 5 y 9 años merece la pena: tiburón ballena y tanque gigante, unas 2 h 30. Se llega desde el castillo en metro Chuo hasta Osakako (unos 25 min).",
+                "bookingUrl": "https://www.kaiyukan.com/language/eng/"
               }
             },
             {
               "id": "act-18-2",
-              "title": "Shitennō-ji",
+              "title": "Opción B · Templo Shitennō-ji (Osaka)",
               "locationQuery": "Shitennoji Temple Osaka",
               "type": "sights",
               "learnInfo": {
@@ -3341,42 +3199,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
-            },
-            {
-              "id": "act-18-3",
-              "title": "Ukiniwa Bridge",
-              "locationQuery": "Ukiniwa Bridge Osaka",
-              "type": "sights"
-            },
-            {
-              "id": "act-18-4",
-              "title": "Daikoku Bridge",
-              "locationQuery": "Daikoku Bridge Osaka",
-              "type": "sights"
-            },
-            {
-              "id": "act-18-5",
-              "title": "Ebisu Bridge",
-              "locationQuery": "Ebisubashi Bridge Osaka",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Puente Ebisu y Cartel de Glico Man",
-                "subtitle": "07 de Enero • Osaka 🏃‍♂️",
-                "summary": "El icónico puente peatonal sobre el canal Dōtonbori, famoso por ofrecer la mejor vista del histórico cartel del corredor de Glico.",
-                "pills": [
-                  {
-                    "label": "Misión Fotográfica",
-                    "text": "¡Imprescindible hacerse la foto clásica en el Puente Ebisu imitando la pose de brazos en alto de Glico Man!",
-                    "type": "funFact"
-                  },
-                  {
-                    "label": "Píldora Gastronómica",
-                    "text": "Desde aquí se accede directamente a los mejores puestos de Takoyaki y Okonomiyaki de la ciudad.",
-                    "type": "cultural"
-                  }
-                ]
-              }
+              },
+              "suggestedTime": "13:00"
             },
             {
               "id": "act-18-6",
@@ -3399,19 +3223,60 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "17:15"
+            },
+            {
+              "id": "act-18-5",
+              "title": "Ebisu Bridge",
+              "locationQuery": "Ebisubashi Bridge Osaka",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Puente Ebisu y Cartel de Glico Man",
+                "subtitle": "07 de Enero • Osaka 🏃‍♂️",
+                "summary": "El icónico puente peatonal sobre el canal Dōtonbori, famoso por ofrecer la mejor vista del histórico cartel del corredor de Glico.",
+                "pills": [
+                  {
+                    "label": "Misión Fotográfica",
+                    "text": "¡Imprescindible hacerse la foto clásica en el Puente Ebisu imitando la pose de brazos en alto de Glico Man!",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Píldora Gastronómica",
+                    "text": "Desde aquí se accede directamente a los mejores puestos de Takoyaki y Okonomiyaki de la ciudad.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "17:45"
+            },
+            {
+              "id": "act-18-4",
+              "title": "Daikoku Bridge",
+              "locationQuery": "Daikoku Bridge Osaka",
+              "type": "sights",
+              "suggestedTime": "18:00"
+            },
+            {
+              "id": "act-18-3",
+              "title": "Ukiniwa Bridge",
+              "locationQuery": "Ukiniwa Bridge Osaka",
+              "type": "sights",
+              "suggestedTime": "18:15"
             },
             {
               "id": "act-18-7",
               "title": "Kani Doraku Dotombori",
               "locationQuery": "Kani Doraku Dotombori",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "18:45"
             },
             {
               "id": "act-18-8",
               "title": "Ukiyo Koji",
               "locationQuery": "Ukiyo Koji Dotonbori",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "19:30"
             },
             {
               "id": "act-18-9",
@@ -3434,7 +3299,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "20:00"
             },
             {
               "id": "act-18-10",
@@ -3452,7 +3318,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "historical"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "20:15"
             }
           ],
           "shops": [
@@ -3486,7 +3353,9 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Tortilla japonesa en plancha de hierro en el callejón Hozenji.",
               "locationQuery": "Okonomiyaki Houzenji Sanpei"
             }
-          ]
+          ],
+          "planNote": "Castillo por la mañana y luego, a elegir sobre la marcha, la Opción A (Kaiyukan) o la Opción B (Shitennoji). El acuario no está frente al templo: está en la bahía, a unos 35 min de Tennoji. Cerrad en Dotonbori al anochecer.",
+          "planB": "Con lluvia, el acuario es la mejor opción; con buen tiempo, Shitennoji y paseo por Tennoji."
         },
         {
           "dayIndex": 19,
@@ -3550,14 +3419,15 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Probar 5 puestos famosos de takoyaki en un solo lugar al salir del parque.",
               "locationQuery": "Osaka Takoyaki Park"
             }
-          ]
+          ],
+          "planNote": "Día completo en USJ. Reservad con tiempo la entrada con hora de Super Nintendo World y valorad el Express Pass. Tren: Namba → Nishikujo → JR Yumesaki Line hasta Universal City. El Pokémon Café del día 9 está en el Daimaru de Shinsaibashi, junto al hotel."
         },
         {
           "dayIndex": 20,
           "date": "2027-01-09",
           "formattedDate": "Sábado, 9 de Enero de 2027",
           "shortDate": "9 Ene",
-          "title": "Osaka (Mercados, Otaku y Shinsekai)",
+          "title": "Osaka friki, Pokémon Café y Shinsekai",
           "location": "Osaka",
           "accommodationId": "hotel-6",
           "activities": [
@@ -3582,7 +3452,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "09:30"
             },
             {
               "id": "act-20-2",
@@ -3605,7 +3476,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "historical"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "11:15"
             },
             {
               "id": "act-20-3",
@@ -3623,13 +3495,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "historical"
                   }
                 ]
-              }
-            },
-            {
-              "id": "act-20-4",
-              "title": "Namba Walk Forest Park",
-              "locationQuery": "Namba Walk Osaka",
-              "type": "sights"
+              },
+              "suggestedTime": "11:45"
             },
             {
               "id": "act-20-5",
@@ -3652,25 +3519,44 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "cultural"
                   }
                 ]
-              }
-            },
-            {
-              "id": "act-20-6",
-              "title": "BB Amemura / AMERICAN VILLAGE FREEMARKET",
-              "locationQuery": "Amerikamura Vintage Market",
-              "type": "shopping"
-            },
-            {
-              "id": "act-20-7",
-              "title": "Shinsaibashisuji",
-              "locationQuery": "Shinsaibashisuji Shopping Street",
-              "type": "shopping"
+              },
+              "suggestedTime": "14:00"
             },
             {
               "id": "act-20-8",
               "title": "Mitsugu (Mitsuhachimangu)",
               "locationQuery": "Mitsuhachimangu Shrine Osaka",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "14:45"
+            },
+            {
+              "id": "act-20-7",
+              "title": "Shinsaibashisuji",
+              "locationQuery": "Shinsaibashisuji Shopping Street",
+              "type": "shopping",
+              "suggestedTime": "15:00"
+            },
+            {
+              "id": "act-20-12",
+              "title": "Pokémon Center Osaka DX (Daimaru Shinsaibashi, 9ª planta)",
+              "locationQuery": "Pokemon Center Osaka DX Daimaru Shinsaibashi",
+              "type": "shopping",
+              "suggestedTime": "15:30",
+              "practical": {
+                "note": "Está en la 9ª planta del Daimaru Shinsaibashi, junto al hotel. Comprad antes o después del café."
+              }
+            },
+            {
+              "id": "act-20-13",
+              "title": "Pokémon Café — reserva 16:10 (90 min, llegar 10 min antes)",
+              "locationQuery": "Pokemon Cafe Osaka Daimaru Shinsaibashi",
+              "type": "food",
+              "suggestedTime": "16:00",
+              "practical": {
+                "hours": "Reserva: sábado 9 de enero de 2027, 16:10 (90 min)",
+                "reservation": "required",
+                "note": "Llegar a las 16:00. Es reserva con tiempo límite: terminad antes de las 17:40."
+              }
             },
             {
               "id": "act-20-9",
@@ -3693,7 +3579,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "historical"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "18:15"
             },
             {
               "id": "act-20-10",
@@ -3716,13 +3603,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
-            },
-            {
-              "id": "act-20-11",
-              "title": "Mercado Shin-sekai",
-              "locationQuery": "Shinsekai Market Osaka",
-              "type": "sights"
+              },
+              "suggestedTime": "18:30"
             }
           ],
           "shops": [
@@ -3770,7 +3652,9 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Probar el takoyaki cubierto con salsa cebolleta y mayonesa.",
               "locationQuery": "Kogaryu Amerikamura"
             }
-          ]
+          ],
+          "planNote": "Reserva en el Pokémon Café a las 16:10 (llegar a las 16:00). Mañana de Kuromon y Nipponbashi, tarde en Amerikamura y Shinsaibashi, café, y noche en Shinsekai con kushikatsu. Quitados Namba Walk y el mercado de America-mura.",
+          "planB": "Con lluvia, quedaos en los pasajes cubiertos (Shinsaibashi-suji, Nipponbashi) y dejad Shinsekai si hace mucho frío."
         }
       ]
     },
@@ -3799,7 +3683,7 @@ export const TRIP_DATA: TripItinerary = {
           "date": "2027-01-10",
           "formattedDate": "Domingo, 10 de Enero de 2027",
           "shortDate": "10 Ene",
-          "title": "Tokio (Ginza, Tsukishima y Tsukuda)",
+          "title": "Llegada a Tokio: Ginza y Tsukishima",
           "location": "Tokyo",
           "accommodationId": "hotel-7",
           "transport": {
@@ -3852,13 +3736,8 @@ export const TRIP_DATA: TripItinerary = {
               "id": "act-21-1",
               "title": "Kabuki-za",
               "locationQuery": "Kabukiza Theatre Ginza",
-              "type": "culture"
-            },
-            {
-              "id": "act-21-2",
-              "title": "Asahi Inari Shrine",
-              "locationQuery": "Asahi Inari Shrine Ginza",
-              "type": "sights"
+              "type": "culture",
+              "suggestedTime": "13:15"
             },
             {
               "id": "act-21-3",
@@ -3881,25 +3760,39 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "cultural"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "14:00"
+            },
+            {
+              "id": "act-21-2",
+              "title": "Asahi Inari Shrine",
+              "locationQuery": "Asahi Inari Shrine Ginza",
+              "type": "sights",
+              "suggestedTime": "14:20"
             },
             {
               "id": "act-21-4",
               "title": "Kakugo Inari Shrine",
               "locationQuery": "Kakugo Inari Shrine Ginza",
-              "type": "sights"
-            },
-            {
-              "id": "act-21-5",
-              "title": "Ginza Lion Beer Hall (Ginza 7-chome)",
-              "locationQuery": "Ginza Lion Beer Hall",
-              "type": "food"
+              "type": "sights",
+              "suggestedTime": "14:35"
             },
             {
               "id": "act-21-6",
               "title": "Toyoiwa Inari Shrine",
               "locationQuery": "Toyoiwa Inari Shrine Ginza",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "14:50"
+            },
+            {
+              "id": "act-21-17",
+              "title": "Hakuhinkan Toy Park e Itoya (Ginza)",
+              "locationQuery": "Hakuhinkan Toy Park Ginza",
+              "type": "shopping",
+              "suggestedTime": "15:00",
+              "practical": {
+                "note": "Juguetes y papelería, buena parada con niños. Comprobar horario."
+              }
             },
             {
               "id": "act-21-7",
@@ -3922,13 +3815,15 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "historical"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "16:00"
             },
             {
               "id": "act-21-8",
               "title": "隅田川テラス（月島）",
               "locationQuery": "Sumida River Terrace Tsukishima",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "17:00"
             },
             {
               "id": "act-21-9",
@@ -3951,43 +3846,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "historical"
                   }
                 ]
-              }
-            },
-            {
-              "id": "act-21-10",
-              "title": "Triton Bridge",
-              "locationQuery": "Triton Bridge Tokyo",
-              "type": "sights"
-            },
-            {
-              "id": "act-21-11",
-              "title": "Tsukuda Namiyoke Inari Daimyōjin & Osaki Inari Jinja",
-              "locationQuery": "Tsukuda Namiyoke Inari Shrine",
-              "type": "sights"
-            },
-            {
-              "id": "act-21-12",
-              "title": "Puente Aioi",
-              "locationQuery": "Aioi Bridge Tokyo",
-              "type": "sights"
-            },
-            {
-              "id": "act-21-13",
-              "title": "Tsukudako Bridge",
-              "locationQuery": "Tsukudako Bridge Tokyo",
-              "type": "sights"
-            },
-            {
-              "id": "act-21-14",
-              "title": "Sumiyoshi Jinja",
-              "locationQuery": "Sumiyoshi Jinja Tsukuda Tokyo",
-              "type": "sights"
-            },
-            {
-              "id": "act-21-15",
-              "title": "Ishikawa Island Lighthouse",
-              "locationQuery": "Ishikawajima Lighthouse Tokyo",
-              "type": "sights"
+              },
+              "suggestedTime": "17:30"
             },
             {
               "id": "act-21-16",
@@ -4005,7 +3865,43 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "18:00"
+            },
+            {
+              "id": "act-21-11",
+              "title": "Tsukuda Namiyoke Inari Daimyōjin & Osaki Inari Jinja",
+              "locationQuery": "Tsukuda Namiyoke Inari Shrine",
+              "type": "sights",
+              "suggestedTime": "19:15"
+            },
+            {
+              "id": "act-21-14",
+              "title": "Sumiyoshi Jinja",
+              "locationQuery": "Sumiyoshi Jinja Tsukuda Tokyo",
+              "type": "sights",
+              "suggestedTime": "19:30"
+            },
+            {
+              "id": "act-21-15",
+              "title": "Ishikawa Island Lighthouse",
+              "locationQuery": "Ishikawajima Lighthouse Tokyo",
+              "type": "sights",
+              "suggestedTime": "19:45"
+            },
+            {
+              "id": "act-21-12",
+              "title": "Puente Aioi",
+              "locationQuery": "Aioi Bridge Tokyo",
+              "type": "sights",
+              "suggestedTime": "20:00"
+            },
+            {
+              "id": "act-21-13",
+              "title": "Tsukudako Bridge",
+              "locationQuery": "Tsukudako Bridge Tokyo",
+              "type": "sights",
+              "suggestedTime": "20:15"
             }
           ],
           "shops": [
@@ -4039,7 +3935,9 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Pan dulce caliente con corteza crujiente irresistible.",
               "locationQuery": "Kyuei Melon Pan Tsukishima"
             }
-          ]
+          ],
+          "planNote": "Shinkansen desde Osaka y maletas en el hotel de Tsukiji. Ginza de domingo (suele ser peatonal por la tarde), Hamarikyu hasta las 17:00 y cena de monja en Tsukishima. Quitados Ginza Lion y el puente Triton, que se alejan de la ruta.",
+          "planB": "Con lluvia, Ginza Six, Uniqlo e Itoya son interiores; Hamarikyu se deja para otro momento."
         },
         {
           "dayIndex": 22,
@@ -4054,25 +3952,8 @@ export const TRIP_DATA: TripItinerary = {
               "id": "act-22-1",
               "title": "Nakano Station",
               "locationQuery": "Nakano Station Tokyo",
-              "type": "transit"
-            },
-            {
-              "id": "act-22-2",
-              "title": "Renga Zaka",
-              "locationQuery": "Renga Zaka Nakano Tokyo",
-              "type": "sights"
-            },
-            {
-              "id": "act-22-3",
-              "title": "Fureai Road",
-              "locationQuery": "Fureai Road Nakano Tokyo",
-              "type": "sights"
-            },
-            {
-              "id": "act-22-4",
-              "title": "Hakusen Street",
-              "locationQuery": "Hakusen Street Nakano Tokyo",
-              "type": "sights"
+              "type": "transit",
+              "suggestedTime": "12:00"
             },
             {
               "id": "act-22-5",
@@ -4095,13 +3976,36 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "12:30"
+            },
+            {
+              "id": "act-22-2",
+              "title": "Renga Zaka",
+              "locationQuery": "Renga Zaka Nakano Tokyo",
+              "type": "sights",
+              "suggestedTime": "15:30"
+            },
+            {
+              "id": "act-22-3",
+              "title": "Fureai Road",
+              "locationQuery": "Fureai Road Nakano Tokyo",
+              "type": "sights",
+              "suggestedTime": "16:00"
+            },
+            {
+              "id": "act-22-4",
+              "title": "Hakusen Street",
+              "locationQuery": "Hakusen Street Nakano Tokyo",
+              "type": "sights",
+              "suggestedTime": "16:30"
             },
             {
               "id": "act-22-6",
               "title": "Shimo-Kitazawa Station",
               "locationQuery": "Shimokitazawa Station Tokyo",
-              "type": "transit"
+              "type": "transit",
+              "suggestedTime": "17:30"
             },
             {
               "id": "act-22-7",
@@ -4124,13 +4028,15 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "18:00"
             },
             {
               "id": "act-22-8",
               "title": "Mail Post",
               "locationQuery": "Mail Post Shimokitazawa",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "19:00"
             }
           ],
           "shops": [
@@ -4164,147 +4070,25 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Pasteles con forma de Totoro autorizados oficialmente por Studio Ghibli.",
               "locationQuery": "Shiro-Hige's Cream Puff Factory Daita"
             }
-          ]
+          ],
+          "planNote": "Lunes 11 de enero es festivo (Seijin no Hi): Nakano y Shimokitazawa abren, pero habrá más gente. Mandarake de Nakano Broadway abre sobre el mediodía; Shimokitazawa al final de la tarde."
         },
         {
           "dayIndex": 23,
           "date": "2027-01-12",
           "formattedDate": "Martes, 12 de Enero de 2027",
           "shortDate": "12 Ene",
-          "title": "Kamakura (Excursión)",
+          "title": "Kamakura optimizada (Hase y Tsurugaoka)",
           "location": "Kamakura",
           "accommodationId": "hotel-7",
           "weatherLocation": "Kamakura",
           "activities": [
             {
               "id": "act-23-1",
-              "title": "Kamakura Station",
+              "title": "Estación de Kamakura (Enoden a Hase)",
               "locationQuery": "Kamakura Station",
-              "type": "transit"
-            },
-            {
-              "id": "act-23-2",
-              "title": "Hongaku-ji",
-              "locationQuery": "Hongaku-ji Temple Kamakura",
-              "type": "sights"
-            },
-            {
-              "id": "act-23-3",
-              "title": "2nd Torii",
-              "locationQuery": "2nd Torii Kamakura",
-              "type": "sights"
-            },
-            {
-              "id": "act-23-4",
-              "title": "Myoryu-ji",
-              "locationQuery": "Myoryu-ji Temple Kamakura",
-              "type": "sights"
-            },
-            {
-              "id": "act-23-5",
-              "title": "Komachi Street",
-              "locationQuery": "Komachi Street Kamakura",
-              "type": "shopping",
-              "learnInfo": {
-                "title": "Calle Komachi-dori (Kamakura)",
-                "subtitle": "12 de Enero • Kamakura 🕊️",
-                "summary": "Concurrida calle peatonal llena de puestos de artesanía local, cerámica, aperitivos y dulces tradicionales.",
-                "pills": [
-                  {
-                    "label": "Píldora Gastronómica",
-                    "text": "En la calle Komachi-dori podéis probar las galletas Hato Sabure con forma de paloma y helados suaves de boniato púrpura.",
-                    "type": "funFact"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-23-6",
-              "title": "Hokai-ji",
-              "locationQuery": "Hokai-ji Temple Kamakura",
-              "type": "sights"
-            },
-            {
-              "id": "act-23-7",
-              "title": "Tsurugaoka Hachiman-gū",
-              "locationQuery": "Tsurugaoka Hachimangu Kamakura",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Gran Santuario Tsurugaoka Hachiman-gū",
-                "subtitle": "12 de Enero • Kamakura 🗡️",
-                "summary": "El corazón espiritual de los antiguos samuráis de Kamakura, fundado en 1063 por el clan Minamoto.",
-                "pills": [
-                  {
-                    "label": "Historia Samurái",
-                    "text": "Era el centro religioso y político de los guerreros samuráis durante el primer shogunato de Kamakura.",
-                    "type": "historical"
-                  },
-                  {
-                    "label": "Avenida Sagrada",
-                    "text": "El camino de acceso Dankazu está flanqueado por cientos de cerezos y faroles que conectan con la costa.",
-                    "type": "cultural"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-23-8",
-              "title": "Myohon-ji",
-              "locationQuery": "Myohon-ji Temple Kamakura",
-              "type": "sights"
-            },
-            {
-              "id": "act-23-9",
-              "title": "Jufukuji",
-              "locationQuery": "Jufukuji Temple Kamakura",
-              "type": "sights"
-            },
-            {
-              "id": "act-23-10",
-              "title": "Jokomyoji",
-              "locationQuery": "Jokomyoji Temple Kamakura",
-              "type": "sights"
-            },
-            {
-              "id": "act-23-11",
-              "title": "Templo Sugimoto-dera",
-              "locationQuery": "Sugimoto-dera Temple Kamakura",
-              "type": "sights"
-            },
-            {
-              "id": "act-23-12",
-              "title": "Templo Kotoku-in (Gran Buda)",
-              "locationQuery": "Kotoku-in Great Buddha Kamakura",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Gran Buda de Kamakura (Templo Kotoku-in)",
-                "subtitle": "12 de Enero • Kamakura 🧘‍♂️",
-                "summary": "Una monumental estatua de bronce de Buda sentado de 13 metros de altura y 121 toneladas, fundida en el año 1252.",
-                "pills": [
-                  {
-                    "label": "Dato Sorprendente",
-                    "text": "Originalmente estaba dentro de un gran hall de madera, pero un tsunami gigante destruyó el edificio en 1498. Desde entonces, el Buda permanece sentado al aire libre desafiando al tiempo.",
-                    "type": "historical"
-                  },
-                  {
-                    "label": "Misión para los Niños",
-                    "text": "¡Se puede entrar literalmente dentro del vientre del Buda por una pequeña puerta lateral por solo 50 yenes!",
-                    "type": "funFact"
-                  }
-                ]
-              }
-            },
-            {
-              "id": "act-23-13",
-              "title": "Playa de Yuigahama",
-              "locationQuery": "Yuigahama Beach Kamakura",
-              "type": "sights"
-            },
-            {
-              "id": "act-23-14",
-              "title": "Goryo Shrine",
-              "locationQuery": "Goryo Shrine Kamakura",
-              "type": "sights"
+              "type": "transit",
+              "suggestedTime": "09:00"
             },
             {
               "id": "act-23-15",
@@ -4327,7 +4111,92 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "geography"
                   }
                 ]
+              },
+              "suggestedTime": "09:15"
+            },
+            {
+              "id": "act-23-12",
+              "title": "Templo Kotoku-in (Gran Buda)",
+              "locationQuery": "Kotoku-in Great Buddha Kamakura",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Gran Buda de Kamakura (Templo Kotoku-in)",
+                "subtitle": "12 de Enero • Kamakura 🧘‍♂️",
+                "summary": "Una monumental estatua de bronce de Buda sentado de 13 metros de altura y 121 toneladas, fundida en el año 1252.",
+                "pills": [
+                  {
+                    "label": "Dato Sorprendente",
+                    "text": "Originalmente estaba dentro de un gran hall de madera, pero un tsunami gigante destruyó el edificio en 1498. Desde entonces, el Buda permanece sentado al aire libre desafiando al tiempo.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Misión para los Niños",
+                    "text": "¡Se puede entrar literalmente dentro del vientre del Buda por una pequeña puerta lateral por solo 50 yenes!",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "11:00"
+            },
+            {
+              "id": "act-23-16",
+              "title": "Cruce de Slam Dunk (Kamakurakōkō-mae)",
+              "locationQuery": "Kamakurakokomae Station Slam Dunk crossing",
+              "type": "sights",
+              "suggestedTime": "13:00",
+              "practical": {
+                "note": "Paso a nivel del Enoden con vistas al mar, muy conocido por el anime Slam Dunk."
               }
+            },
+            {
+              "id": "act-23-13",
+              "title": "Playa de Yuigahama",
+              "locationQuery": "Yuigahama Beach Kamakura",
+              "type": "sights",
+              "suggestedTime": "13:30"
+            },
+            {
+              "id": "act-23-5",
+              "title": "Komachi Street",
+              "locationQuery": "Komachi Street Kamakura",
+              "type": "shopping",
+              "learnInfo": {
+                "title": "Calle Komachi-dori (Kamakura)",
+                "subtitle": "12 de Enero • Kamakura 🕊️",
+                "summary": "Concurrida calle peatonal llena de puestos de artesanía local, cerámica, aperitivos y dulces tradicionales.",
+                "pills": [
+                  {
+                    "label": "Píldora Gastronómica",
+                    "text": "En la calle Komachi-dori podéis probar las galletas Hato Sabure con forma de paloma y helados suaves de boniato púrpura.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "14:15"
+            },
+            {
+              "id": "act-23-7",
+              "title": "Tsurugaoka Hachiman-gū",
+              "locationQuery": "Tsurugaoka Hachimangu Kamakura",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Gran Santuario Tsurugaoka Hachiman-gū",
+                "subtitle": "12 de Enero • Kamakura 🗡️",
+                "summary": "El corazón espiritual de los antiguos samuráis de Kamakura, fundado en 1063 por el clan Minamoto.",
+                "pills": [
+                  {
+                    "label": "Historia Samurái",
+                    "text": "Era el centro religioso y político de los guerreros samuráis durante el primer shogunato de Kamakura.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Avenida Sagrada",
+                    "text": "El camino de acceso Dankazu está flanqueado por cientos de cerezos y faroles que conectan con la costa.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "14:45"
             }
           ],
           "shops": [
@@ -4354,14 +4223,16 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Hamburguesas de tofu artesanal deliciosas y ligeras.",
               "locationQuery": "Kamakura Rokuyata"
             }
-          ]
+          ],
+          "planNote": "Ruta sin ir y venir: Hase-dera, Gran Buda, Slam Dunk, playa y luego Komachi y Tsurugaoka. Tren JR Yokosuka desde Tokyo Station sobre las 7:45 (1 h). Quitados los templos del este por estar alejados. Si el 13 de enero Tsukiji está cerrado, desayuno en Tsukiji el 12 a las 7:00 y salid hacia las 8:40.",
+          "planB": "Con lluvia, concentrad el día en Hase-dera, Kotoku-in y Komachi-dori."
         },
         {
           "dayIndex": 24,
           "date": "2027-01-13",
           "formattedDate": "Miércoles, 13 de Enero de 2027",
           "shortDate": "13 Ene",
-          "title": "Tokio (Tsukiji y Despedida)",
+          "title": "Tsukiji, Tokyo Station y compras (vuelo 23:30)",
           "location": "Tokyo",
           "accommodationId": "hotel-7",
           "activities": [
@@ -4391,6 +4262,57 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
+              },
+              "suggestedTime": "08:00"
+            },
+            {
+              "id": "act-24-2",
+              "title": "Tokyo Station: Character Street y Ramen Street",
+              "locationQuery": "Tokyo Station Character Street",
+              "type": "shopping",
+              "suggestedTime": "10:30",
+              "practical": {
+                "note": "Tiendas de Pokémon, Ghibli, Jump, Sanrio y más bajo las vías. Ramen Street para comer."
+              }
+            },
+            {
+              "id": "act-24-3",
+              "title": "KITTE Marunouchi (azotea con vistas a Tokyo Station)",
+              "locationQuery": "KITTE Marunouchi rooftop garden",
+              "type": "sights",
+              "suggestedTime": "12:30",
+              "practical": {
+                "note": "Jardín en la azotea con vistas de los trenes y la fachada de ladrillo. Comprobar horario."
+              }
+            },
+            {
+              "id": "act-24-4",
+              "title": "Nihonbashi (Takashimaya y Mitsukoshi)",
+              "locationQuery": "Nihonbashi Mitsukoshi Takashimaya",
+              "type": "shopping",
+              "suggestedTime": "15:00",
+              "practical": {
+                "note": "Grandes almacenes y la plaza con el león. Para souvenirs de despedida."
+              }
+            },
+            {
+              "id": "act-24-5",
+              "title": "Ginza: Muji, Itoya y últimos regalos",
+              "locationQuery": "Muji Ginza flagship",
+              "type": "shopping",
+              "suggestedTime": "16:30",
+              "practical": {
+                "note": "Muji de seis plantas, papelería Itoya y Uniqlo."
+              }
+            },
+            {
+              "id": "act-24-6",
+              "title": "Recoger maletas y salir hacia Haneda",
+              "locationQuery": "Hotel Vista Tokyo Tsukiji",
+              "type": "transit",
+              "suggestedTime": "18:30",
+              "practical": {
+                "note": "Salida del hotel hacia las 19:45 para llegar a Haneda sobre las 20:30."
               }
             }
           ],
@@ -4417,8 +4339,40 @@ export const TRIP_DATA: TripItinerary = {
               "specialty": "Tamagoyaki (Tortilla dulce japonesa ensartada)",
               "recommendation": "Brocheta de tortilla caliente por solo 150 yenes recién hecha.",
               "locationQuery": "Yamacho Tsukiji"
+            },
+            {
+              "id": "rest-24-v2-11",
+              "name": "Tokyo Ramen Street",
+              "specialty": "Ramen de ocho locales bajo la estación",
+              "recommendation": "Varios estilos de ramen en un mismo pasillo. Comprobar colas.",
+              "locationQuery": "Tokyo Ramen Street Tokyo Station"
             }
-          ]
+          ],
+          "planNote": "Último día con tiempo de sobra: desayuno en Tsukiji (a pie del hotel), Tokyo Station con Character Street y Ramen Street, KITTE y Nihonbashi/Ginza para los últimos regalos. Vuelo a las 23:30 desde Haneda.",
+          "planB": "Si el 13 de enero Tsukiji está cerrado (hay que mirar el calendario oficial), desayuno el 12 a las 7:00 y salid hacia Kamakura hacia las 8:40.",
+          "transport": {
+            "id": "transport-24",
+            "title": "Tsukiji → Aeropuerto de Haneda",
+            "status": "pending",
+            "passengers": "2 adultos y 2 niños",
+            "note": "Vuelo a las 23:30 desde Haneda. Salid del hotel o de la consigna hacia las 19:30–20:00 para estar en la terminal sobre las 20:30.",
+            "segments": [
+              {
+                "id": "transport-24-1",
+                "mode": "metro",
+                "label": "Metro Oedo → Toei Asakusa (directo a Haneda)",
+                "from": "Tsukijishijo",
+                "fromKanji": "築地市場駅",
+                "fromQuery": "Tsukijishijo Station",
+                "to": "Haneda Airport",
+                "toKanji": "羽田空港",
+                "toQuery": "Haneda Airport Terminal 3",
+                "depart": "19:45",
+                "arrive": "20:30",
+                "note": "Transbordo en Daimon a la línea Asakusa, que sigue hasta Haneda. Mirad la terminal internacional correcta."
+              }
+            ]
+          }
         }
       ]
     }
