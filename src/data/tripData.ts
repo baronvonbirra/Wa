@@ -2303,7 +2303,7 @@ export const TRIP_DATA: TripItinerary = {
           "date": "2027-01-02",
           "formattedDate": "Sábado, 2 de Enero de 2027",
           "shortDate": "2 Ene",
-          "title": "Llegada a Kioto, Toji y Nintendo",
+          "title": "Llegada a Kioto: Toji, Sanjūsangen-dō, Honganji y Nintendo",
           "location": "Kyoto",
           "accommodationId": "hotel-5",
           "transport": {
@@ -2363,24 +2363,83 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "12:15"
+              "suggestedTime": "12:00",
+              "practical": {
+                "note": "Está pegado al hotel (puerta este). Pagoda de cinco pisos, la más alta de Japón; el recinto exterior se ve gratis. Comprobar horario de las salas interiores el 2 de enero."
+              }
+            },
+            {
+              "id": "act-13-4",
+              "title": "Sanjūsangen-dō (1001 estatuas)",
+              "locationQuery": "Sanjusangendo Kyoto",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Templo Sanjūsangen-dō",
+                "subtitle": "02 de Enero • Kioto Sur",
+                "summary": "El edificio de madera más largo de Japón, que alberga en su interior 1.001 estatuas de tamaño real de Kannon (la diosa de la misericordia), talladas a mano en madera y cubiertas de pan de oro.",
+                "pills": [
+                  {
+                    "label": "Dato Sorprendente",
+                    "text": "¡No hay dos caras iguales! Se dice que si miras con atención, encontrarás una estatua que se parece a ti o a alguien que conoces.",
+                    "type": "historical"
+                  },
+                  {
+                    "label": "Arquitectura Mítica",
+                    "text": "Mide 120 metros de longitud y cuenta con 33 espacios entre columnas (Sanjūsangen) que representan las 33 manifestaciones de la diosa.",
+                    "type": "cultural"
+                  }
+                ]
+              },
+              "suggestedTime": "13:45",
+              "practical": {
+                "hours": "9:00–16:00 (última entrada 15:30)",
+                "closed": "Abre todos los días",
+                "note": "600 ¥. Desde Kyoto Station, bus 206 o 208 (unos 10 min). 1.001 estatuas de Kannon: unos 45 min."
+              }
+            },
+            {
+              "id": "act-13-3",
+              "title": "Opción · Templo Tōfuku-ji (Puerta Kusaka)",
+              "locationQuery": "Tofukuji Temple Kyoto",
+              "type": "sights",
+              "suggestedTime": "14:45",
+              "practical": {
+                "note": "Una parada en Keihan desde Shichijo. Cierra hacia las 16:00: comprobar. Si lo hacéis, saltad Higashi Honganji."
+              }
+            },
+            {
+              "id": "act-13-5",
+              "title": "Templo Higashi Honganji",
+              "locationQuery": "Higashi Honganji Kyoto",
+              "type": "sights",
+              "suggestedTime": "15:45",
+              "practical": {
+                "hours": "6:20–16:30 (nov–feb)",
+                "closed": "Abre todos los días",
+                "note": "Gratis. Goei-dō, el edificio de madera más grande de Kioto. Cierra a las 16:30: llegad antes de las 16:00."
+              }
+            },
+            {
+              "id": "act-13-6",
+              "title": "Templo Nishi-Honganji",
+              "locationQuery": "Nishi Honganji Kyoto",
+              "type": "sights",
+              "suggestedTime": "16:30",
+              "practical": {
+                "hours": "5:30–17:00",
+                "closed": "Abre todos los días",
+                "note": "Gratis. Patrimonio de la Humanidad; a esta hora hay poca gente y luz de atardecer."
+              }
             },
             {
               "id": "act-13-9",
               "title": "Nintendo KYOTO y Pokémon Center KYOTO (Daimaru Kioto)",
               "locationQuery": "Nintendo Kyoto Daimaru Kyoto",
               "type": "shopping",
-              "suggestedTime": "14:30",
+              "suggestedTime": "17:45",
               "practical": {
-                "note": "Está dentro del grande almacén Daimaru, en Shijo-Karasuma. Comprobar horario de enero (tiendas con ofertas de Año Nuevo)."
+                "note": "Dentro del almacén Daimaru, en Shijo-Karasuma. Comprobar horario del 2 de enero (rebajas de Año Nuevo)."
               }
-            },
-            {
-              "id": "act-13-7",
-              "title": "Torre de Kioto",
-              "locationQuery": "Kyoto Tower",
-              "type": "sights",
-              "suggestedTime": "16:45"
             }
           ],
           "shops": [
@@ -2413,26 +2472,43 @@ export const TRIP_DATA: TripItinerary = {
               "specialty": "Kaitenzushi (Sushi en cinta transportadora)",
               "recommendation": "Sushi fresco, rápido y sabroso dentro del pasillo de la estación.",
               "locationQuery": "Sushi no Musashi Kyoto Station"
+            },
+            {
+              "id": "rest-13-v3-1",
+              "name": "Kyoto Ramen Koji (10ª planta de Kyoto Station)",
+              "specialty": "Ramen de varias regiones en un pasillo",
+              "recommendation": "Varios locales en un mismo sitio, bueno para elegir con niños. Comprobar horario.",
+              "locationQuery": "Kyoto Ramen Koji Kyoto Station"
             }
           ],
-          "planNote": "Llegáis a las 11:15 tras un viaje largo: día suave. Dejad las maletas en el hotel (a unos 10 min de la estación) y Toji queda al lado. Fushimi Inari NO este día: del 1 al 3 de enero es el hatsumode y se llena; mejor el 5 a primera hora.",
-          "planB": "Si el hotel no deja entrar, solo consigna de equipaje; comed cerca de Kyoto Station y haced Toji y Daimaru con calma."
+          "planNote": "Llegáis a las 11:15. Dejad las maletas en el hotel (Toji queda pegado a su puerta este) y empezad por Toji. Luego Sanjūsangen-dō (abre todos los días, 9:00–16:00, 600 ¥), los dos Honganji (gratis; Higashi cierra a las 16:30 y Nishi a las 17:00) y de noche Nintendo KYOTO en Daimaru. Tofuku-ji es opcional: cierra pronto (comprobar) y obliga a recortar Higashi Honganji. Fushimi Inari NO este día: hatsumode con multitudes del 1 al 3.",
+          "planB": "Si estáis cansados del viaje: Toji, Sanjūsangen-dō y los Honganji (en ese orden) y cenar pronto; Nintendo se puede dejar para otro atardecer cerca de Shijo. Con lluvia, Daimaru y la estación de Kioto son cubiertos."
         },
         {
           "dayIndex": 14,
           "date": "2027-01-03",
           "formattedDate": "Domingo, 3 de Enero de 2027",
           "shortDate": "3 Ene",
-          "title": "Arashiyama (bambú y Togetsukyo) y templos del norte",
+          "title": "Arashiyama completo y el noroeste: Ninna-ji, Ryōan-ji y Kinkaku-ji",
           "location": "Kyoto",
           "accommodationId": "hotel-5",
           "activities": [
+            {
+              "id": "act-14-6",
+              "title": "Santuario Nonomiya",
+              "locationQuery": "Nonomiya Shrine Arashiyama",
+              "type": "sights",
+              "suggestedTime": "08:10",
+              "practical": {
+                "note": "Santuario junto al sendero del bosque; parada de 10 minutos."
+              }
+            },
             {
               "id": "act-14-14",
               "title": "Bosque de bambú de Arashiyama (Sagano)",
               "locationQuery": "Arashiyama Bamboo Grove",
               "type": "sights",
-              "suggestedTime": "08:10",
+              "suggestedTime": "08:20",
               "practical": {
                 "note": "Gratis y siempre abierto. A primera hora está casi vacío."
               }
@@ -2459,16 +2535,87 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "08:45"
+              "suggestedTime": "08:45",
+              "practical": {
+                "hours": "8:30–17:00 (última entrada 16:50)",
+                "note": "500 ¥ jardín + 300 ¥ edificios. Salida norte directa al bosque de bambú."
+              }
+            },
+            {
+              "id": "act-14-17",
+              "title": "Villa Ōkōchi Sansō (jardín y matcha)",
+              "locationQuery": "Okochi Sanso Villa Arashiyama",
+              "type": "sights",
+              "suggestedTime": "09:45",
+              "practical": {
+                "hours": "9:00–17:00",
+                "note": "1.000 ¥ incluye matcha y dulce. Jardín con vistas, poco concurrido: joya escondida de Arashiyama."
+              }
+            },
+            {
+              "id": "act-14-11",
+              "title": "Opcional · Templo Otagi Nenbutsu-ji (1.200 rakanes)",
+              "locationQuery": "Otagi Nenbutsu-ji Temple",
+              "type": "sights",
+              "learnInfo": {
+                "title": "Templo Otagi Nenbutsu-ji",
+                "subtitle": "03 de Enero • Arashiyama",
+                "summary": "Un templo escondido en la montaña con 1.200 estatuas de piedra de discípulos de Buda (Rakan).",
+                "pills": [
+                  {
+                    "label": "Dato Kawaii/Divertido",
+                    "text": "Las estatuas fueron esculpidas por ciudadanos normales en los años 80 y cada una tiene una expresión cómica o entrañable: una está bebiendo sake, otra sostiene una cámara de fotos y otra sonríe con un gato en brazos.",
+                    "type": "funFact"
+                  },
+                  {
+                    "label": "Misión para Lily y James",
+                    "text": "¡Buscad entre los musgos la figura esculpida del discípulo que sostiene felizmente a un gatito en brazos!",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "practical": {
+                "note": "Opcional, en el extremo norte de Arashiyama. Cierra miércoles y sábado; el domingo 3 está abierto. Se combina con Adashino Nenbutsu-ji si cambiáis el orden."
+              }
+            },
+            {
+              "id": "act-14-5",
+              "title": "Parque Kameyama",
+              "locationQuery": "Kameyama Park Arashiyama",
+              "type": "sights",
+              "suggestedTime": "10:25"
             },
             {
               "id": "act-14-15",
               "title": "Puente Togetsukyo (Arashiyama)",
               "locationQuery": "Togetsukyo Bridge Arashiyama",
               "type": "sights",
-              "suggestedTime": "10:30",
+              "suggestedTime": "10:45",
               "practical": {
-                "note": "Puente emblemático sobre el río Katsura, con las montañas de fondo."
+                "note": "Puente emblemático sobre el río Katsura. Parque a orillas del río."
+              }
+            },
+            {
+              "id": "act-14-18",
+              "title": "Parque de los Monos de Iwatayama (Arashiyama)",
+              "locationQuery": "Iwatayama Monkey Park Arashiyama",
+              "type": "sights",
+              "suggestedTime": "11:15",
+              "practical": {
+                "hours": "9:00–16:30 (última entrada 16:00)",
+                "note": "800 ¥. Subida a pie de unos 10 min; a los niños les encanta. Cierra con lluvia fuerte o nieve."
+              }
+            },
+            {
+              "id": "act-14-3",
+              "title": "Templo Ninna-ji",
+              "locationQuery": "Ninna-ji Temple Kyoto",
+              "type": "sights",
+              "suggestedTime": "14:30",
+              "practical": {
+                "hours": "9:00–16:30 (última entrada 16:00)",
+                "closed": "Abre todos los días",
+                "note": "Recinto gratis; palacio Goten 800 ¥. Tren Randen/Keifuku: Arashiyama → Katabiranotsuji (trasbordo) → Omuro-Ninnaji, a pocos pasos."
               }
             },
             {
@@ -2493,7 +2640,12 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "14:15"
+              "suggestedTime": "15:30",
+              "practical": {
+                "hours": "8:30–16:30",
+                "closed": "Abre todos los días",
+                "note": "600 ¥. Jardín zen de piedras. Se llega en un tramo de Randen o a pie (unos 10 min desde Ninna-ji)."
+              }
             },
             {
               "id": "act-14-1",
@@ -2517,7 +2669,12 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "15:30"
+              "suggestedTime": "16:15",
+              "practical": {
+                "hours": "9:00–17:00",
+                "closed": "Abre todos los días",
+                "note": "500 ¥. Entre Ryōan-ji y Kinkaku-ji, 20 min a pie o 5 min en bus. Vuelta: bus 205 (unos 40 min) a Kyoto Station."
+              }
             }
           ],
           "shops": [
@@ -2551,17 +2708,24 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Degustar soba fresco artesanal junto al río Oi y vistas al puente Togetsukyo, perfecto para descansar y comer tras pasear por el bosque de bambú.",
               "locationQuery": "Arashiyama Yoshimura Kyoto",
               "url": "https://maps.app.goo.gl/s4aEEwu7NM9Ez8NX9"
+            },
+            {
+              "id": "rest-14-v3-2",
+              "name": "Yudofu Sagano (Arashiyama)",
+              "specialty": "Tofu hervido tradicional (yudofu)",
+              "recommendation": "Opción suave para comer cerca de Tenryū-ji. Comprobar horario.",
+              "locationQuery": "Yudofu Sagano Arashiyama"
             }
           ],
-          "planNote": "Al bosque de bambú temprano para evitar a la gente, luego Tenryu-ji y el puente Togetsukyo. Después, tranvía Randen a Ryoan-ji y Kinkaku-ji, con luz dorada a última hora. Quitados los templos menores.",
-          "planB": "Con lluvia, el bosque de bambú sigue siendo bonito; Kinkaku-ji con nieve o lluvia es muy fotogénico, solo llevad paraguas."
+          "planNote": "Domingo largo pero lógico: Arashiyama por la mañana (bosque casi vacío a primera hora) y, en la tarde, Randen hacia Ninna-ji, Ryōan-ji y Kinkaku-ji, que cierra a las 17:00 y brilla con la luz de las 16:15. Kinkaku-ji, Ryōan-ji y Ninna-ji abren todos los días. Si hace falta recortar: Okōchi Sansō o Ninna-ji. Si sobran fuerzas o preferís cambiarlos: Gio-ji y Jōjakkō-ji (más tranquilos, en el monte) y Adashino Nenbutsu-ji (miles de estatuas de piedra).",
+          "planB": "Con lluvia o nieve: Tenryū-ji, Okōchi Sansō (con matcha, cubierto) y el noroeste con paraguas; el Parque de los Monos cierra con lluvia fuerte o nieve."
         },
         {
           "dayIndex": 15,
           "date": "2027-01-04",
           "formattedDate": "Lunes, 4 de Enero de 2027",
           "shortDate": "4 Ene",
-          "title": "Nijo a primera hora y Higashiyama norte",
+          "title": "Nijō primero y Higashiyama norte: Nanzen-ji → Paseo del Filósofo → Ginkaku-ji",
           "location": "Kyoto",
           "accommodationId": "hotel-5",
           "activities": [
@@ -2596,10 +2760,13 @@ export const TRIP_DATA: TripItinerary = {
             },
             {
               "id": "act-15-9",
-              "title": "Santuario Heian Jingu (opcional)",
+              "title": "Opción · Santuario Heian Jingū",
               "locationQuery": "Heian Shrine Kyoto",
               "type": "sights",
-              "suggestedTime": "11:15"
+              "suggestedTime": "10:55",
+              "practical": {
+                "note": "Solo si salís pronto de Nijō; a 10-15 min de Nanzen-ji. Comprobar horario."
+              }
             },
             {
               "id": "act-15-8",
@@ -2623,14 +2790,30 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "12:30"
+              "suggestedTime": "11:20",
+              "practical": {
+                "note": "Sanmon, acueducto Suirokaku y salas Hōjō (comprobar horario de enero)."
+              }
             },
             {
               "id": "act-15-7",
               "title": "Templo Eikan-dō (Zenrin-ji)",
               "locationQuery": "Eikan-do Zenrin-ji Kyoto",
               "type": "sights",
-              "suggestedTime": "14:00"
+              "suggestedTime": "13:20",
+              "practical": {
+                "note": "Famoso por el Mikaeri Amida. Comprobar horario y última entrada."
+              }
+            },
+            {
+              "id": "act-15-6",
+              "title": "Santuario Kumanonyakuōji",
+              "locationQuery": "Kumano Nyakuoji Shrine Kyoto",
+              "type": "sights",
+              "suggestedTime": "14:15",
+              "practical": {
+                "note": "Santuario al inicio sur del Paseo del Filósofo."
+              }
             },
             {
               "id": "act-15-2",
@@ -2654,14 +2837,35 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "14:45"
+              "suggestedTime": "14:25"
             },
             {
               "id": "act-15-3",
               "title": "Templo Hōnen-in",
               "locationQuery": "Honen-in Temple Kyoto",
               "type": "sights",
-              "suggestedTime": "15:15"
+              "suggestedTime": "15:00",
+              "practical": {
+                "note": "Cierra hacia las 16:00 (comprobar): es la parada que se puede saltar si vais justos."
+              }
+            },
+            {
+              "id": "act-15-5",
+              "title": "Templo Kōun-ji",
+              "locationQuery": "Koun-ji Temple Kyoto",
+              "type": "sights",
+              "practical": {
+                "note": "Parada breve, no imprescindible."
+              }
+            },
+            {
+              "id": "act-15-4",
+              "title": "Mausoleo del Emperador Reizei",
+              "locationQuery": "Emperor Reizei Tomb Kyoto",
+              "type": "sights",
+              "practical": {
+                "note": "Parada breve, no imprescindible."
+              }
             },
             {
               "id": "act-15-1",
@@ -2685,7 +2889,12 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "15:45"
+              "suggestedTime": "15:40",
+              "practical": {
+                "hours": "9:00–16:30",
+                "closed": "Abre todos los días",
+                "note": "1.000 ¥. Entrad antes de las 16:00 para no ir con prisas."
+              }
             }
           ],
           "shops": [
@@ -2713,8 +2922,8 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Okakita Kyoto"
             }
           ],
-          "planNote": "Nijo a primera hora (el lunes 4 el palacio está abierto; el martes 5 cierra). Luego metro Tozai a Higashiyama y ruta hacia el norte por Nanzen-ji, Eikan-do, Paseo del Filósofo, Honen-in y Ginkaku-ji (cierra hacia las 16:30). Heian Jingu solo si va bien de tiempo.",
-          "planB": "Con lluvia, quedaos en Nijo, Nanzen-ji y Eikan-do (interiores) y dejad el paseo para otro día."
+          "planNote": "Nijō a primera hora (lunes 4: palacio Ninomaru abierto; el 1–3 solo recinto). Luego en metro Tozai hasta Keage y ruta de sur a norte para llegar a Ginkaku-ji hacia las 15:30 (cierra a las 16:30; abre todos los días, 1.000 ¥): Nanzen-ji, Eikan-dō, Kumano Nyakuoji, Paseo del Filósofo, Hōnen-in y Ginkaku-ji. Koun-ji y la tumba del emperador Reizei son paradas breves de camino. Heian Jingū es opcional si salís pronto de Nijō. Si vais justos de tiempo, saltad Hōnen-in o Eikan-dō.",
+          "planB": "Con lluvia: Nijō, Nanzen-ji (galerías cubiertas) y Eikan-dō (interior) y dejad el paseo largo para otro momento."
         },
         {
           "dayIndex": 16,
@@ -2838,6 +3047,26 @@ export const TRIP_DATA: TripItinerary = {
                 ]
               },
               "suggestedTime": "14:00"
+            },
+            {
+              "id": "act-16-13",
+              "title": "Naramachi: templo Gangō-ji (opcional)",
+              "locationQuery": "Gango-ji Temple Nara",
+              "type": "sights",
+              "suggestedTime": "15:15",
+              "practical": {
+                "note": "Barrio antiguo de casas de comerciantes; paseo tranquilo hasta la estación."
+              }
+            },
+            {
+              "id": "act-16-12",
+              "title": "Naramachi: casa machiya Koshino Ie (opcional)",
+              "locationQuery": "Naramachi Koshi-no-Ie",
+              "type": "culture",
+              "suggestedTime": "15:45",
+              "practical": {
+                "note": "Casa tradicional abierta a visitas; comprobar horario."
+              }
             }
           ],
           "shops": [
@@ -2872,7 +3101,7 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Maguro Koya Nara"
             }
           ],
-          "planNote": "Fushimi a las 7:00, con muy poca gente, subiendo hasta el mirador de Yotsutsuji (1 h aprox. con niños). Luego la misma línea JR a Nara (unos 45 min). En Nara, orden geográfico: Kofuku-ji, parque, Todai-ji, Kasuga Taisha. Nijo ya no está en este día (el martes está cerrado).",
+          "planNote": "Fushimi a las 7:00, con muy poca gente, subiendo hasta el mirador de Yotsutsuji (1 h aprox. con niños). Luego la misma línea JR a Nara (unos 45 min). En Nara, orden geográfico: Kofuku-ji, parque, Todai-ji, Kasuga Taisha. Nijo ya no está en este día (el martes está cerrado). Si queda energía, Naramachi (el barrio antiguo) es el paseo tranquilo de vuelta a la estación.",
           "planB": "Con lluvia, Fushimi se puede subir menos y Nara se concentra en Todai-ji y el parque."
         },
         {
@@ -4078,17 +4307,46 @@ export const TRIP_DATA: TripItinerary = {
           "date": "2027-01-12",
           "formattedDate": "Martes, 12 de Enero de 2027",
           "shortDate": "12 Ene",
-          "title": "Kamakura optimizada (Hase y Tsurugaoka)",
+          "title": "Desayuno en Tsukiji y Kamakura (Hase y Tsurugaoka)",
           "location": "Kamakura",
           "accommodationId": "hotel-7",
           "weatherLocation": "Kamakura",
           "activities": [
             {
+              "id": "act-24-1",
+              "title": "Desayuno en Tsukiji Outer Market (a pie del hotel)",
+              "locationQuery": "Tsukiji Outer Market Tokyo",
+              "type": "food",
+              "practical": {
+                "hours": "Mejor 9:00–13:00; muchos puestos de desayuno abren desde las 7:00",
+                "closed": "Miércoles, domingos y festivos (verificado en gotokyo.org)",
+                "note": "Martes 12: abierto. Efectivo en yenes y comer en el sitio, no andando. El 13 (miércoles) cierra."
+              },
+              "learnInfo": {
+                "title": "Mercado Exterior de Tsukiji (Tsukiji Outer Market)",
+                "subtitle": "13 de Enero • Tsukiji 🐟",
+                "summary": "El histórico mercado callejero repleto de puestos donde desayunar brochetas de tortilla dulce japonesa recién hecha (Tamagoyaki), brochetas de atún marinado y frutas de temporada antes de tomar el transporte hacia el aeropuerto.",
+                "pills": [
+                  {
+                    "label": "Tradición Culinaria",
+                    "text": "A pesar del traslado del mercado mayorista a Toyosu, Tsukiji conserva la mejor atmósfera de puestos de comida marina fresca y tamagoyaki caliente.",
+                    "type": "cultural"
+                  },
+                  {
+                    "label": "Despedida del Viaje",
+                    "text": "Un rincón ideal para tomar un desayuno marinero tradicional y comprar recuerdos gastronómicos en nuestro último día en Japón.",
+                    "type": "funFact"
+                  }
+                ]
+              },
+              "suggestedTime": "07:30"
+            },
+            {
               "id": "act-23-1",
               "title": "Estación de Kamakura (Enoden a Hase)",
               "locationQuery": "Kamakura Station",
               "type": "transit",
-              "suggestedTime": "09:00"
+              "suggestedTime": "10:35"
             },
             {
               "id": "act-23-15",
@@ -4112,7 +4370,7 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "09:15"
+              "suggestedTime": "11:10"
             },
             {
               "id": "act-23-12",
@@ -4136,24 +4394,24 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "11:00"
+              "suggestedTime": "12:30"
             },
             {
               "id": "act-23-16",
               "title": "Cruce de Slam Dunk (Kamakurakōkō-mae)",
               "locationQuery": "Kamakurakokomae Station Slam Dunk crossing",
               "type": "sights",
-              "suggestedTime": "13:00",
+              "suggestedTime": "14:20",
               "practical": {
                 "note": "Paso a nivel del Enoden con vistas al mar, muy conocido por el anime Slam Dunk."
               }
             },
             {
               "id": "act-23-13",
-              "title": "Playa de Yuigahama",
+              "title": "Playa de Yuigahama (opcional)",
               "locationQuery": "Yuigahama Beach Kamakura",
               "type": "sights",
-              "suggestedTime": "13:30"
+              "suggestedTime": "14:45"
             },
             {
               "id": "act-23-5",
@@ -4172,7 +4430,7 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "14:15"
+              "suggestedTime": "15:15"
             },
             {
               "id": "act-23-7",
@@ -4196,7 +4454,7 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "14:45"
+              "suggestedTime": "15:40"
             }
           ],
           "shops": [
@@ -4209,6 +4467,20 @@ export const TRIP_DATA: TripItinerary = {
             }
           ],
           "restaurants": [
+            {
+              "id": "rest-24-1",
+              "name": "Tsukiji Kagura",
+              "specialty": "Kaisen Donburi (Bol de marisco y sushi fresco)",
+              "recommendation": "Desayuno / Almuerzo de despedida con atún fresco y erizo de mar.",
+              "locationQuery": "Tsukiji Kagura Tokyo"
+            },
+            {
+              "id": "rest-24-2",
+              "name": "Tamagoyaki Yamachō",
+              "specialty": "Tamagoyaki (Tortilla dulce japonesa ensartada)",
+              "recommendation": "Brocheta de tortilla caliente por solo 150 yenes recién hecha.",
+              "locationQuery": "Yamacho Tsukiji"
+            },
             {
               "id": "rest-23-1",
               "name": "Wasai Yakura Komachidori",
@@ -4224,53 +4496,48 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Kamakura Rokuyata"
             }
           ],
-          "planNote": "Ruta sin ir y venir: Hase-dera, Gran Buda, Slam Dunk, playa y luego Komachi y Tsurugaoka. Tren JR Yokosuka desde Tokyo Station sobre las 7:45 (1 h). Quitados los templos del este por estar alejados. Si el 13 de enero Tsukiji está cerrado, desayuno en Tsukiji el 12 a las 7:00 y salid hacia las 8:40.",
-          "planB": "Con lluvia, concentrad el día en Hase-dera, Kotoku-in y Komachi-dori."
+          "planNote": "Tsukiji se pasa a este martes porque el miércoles 13 el mercado cierra (miércoles, domingos y festivos). Desayuno a las 7:30, salida a pie a Shimbashi hacia las 9:45 y JR Yokosuka directo a Kamakura (unos 50 min). Ruta sin ir y venir: Hase-dera, Gran Buda, cruce de Slam Dunk, Komachi y Tsurugaoka, para terminar con el atardecer a las 16:50. Si apretáis, se pierde la playa de Yuigahama.",
+          "planB": "Con lluvia: Tsukiji (cubierto en parte), Hase-dera y Kotoku-in; Slam Dunk y playa se omiten."
         },
         {
           "dayIndex": 24,
           "date": "2027-01-13",
           "formattedDate": "Miércoles, 13 de Enero de 2027",
           "shortDate": "13 Ene",
-          "title": "Tsukiji, Tokyo Station y compras (vuelo 23:30)",
+          "title": "Último día: teamLab Planets, Tokyo Station y compras (vuelo 23:30)",
           "location": "Tokyo",
           "accommodationId": "hotel-7",
           "activities": [
             {
-              "id": "act-24-1",
-              "title": "Fish Market Tsukiji Outer Market",
-              "locationQuery": "Tsukiji Outer Market Tokyo",
-              "type": "food",
+              "id": "act-24-7",
+              "title": "Templo Tsukiji Hongan-ji (junto al hotel)",
+              "locationQuery": "Tsukiji Hongwanji Temple Tokyo",
+              "type": "culture",
+              "suggestedTime": "08:30",
               "practical": {
-                "hours": "Mejor entre 9:00 y 13:00",
-                "closed": "Miércoles, domingos y festivos (buena parte de las tiendas)",
-                "warning": "El 13 de enero es miércoles: gran parte del mercado exterior está cerrado. Conviene ir otro día o comprobar qué puestos abren."
-              },
-              "learnInfo": {
-                "title": "Mercado Exterior de Tsukiji (Tsukiji Outer Market)",
-                "subtitle": "13 de Enero • Tsukiji 🐟",
-                "summary": "El histórico mercado callejero repleto de puestos donde desayunar brochetas de tortilla dulce japonesa recién hecha (Tamagoyaki), brochetas de atún marinado y frutas de temporada antes de tomar el transporte hacia el aeropuerto.",
-                "pills": [
-                  {
-                    "label": "Tradición Culinaria",
-                    "text": "A pesar del traslado del mercado mayorista a Toyosu, Tsukiji conserva la mejor atmósfera de puestos de comida marina fresca y tamagoyaki caliente.",
-                    "type": "cultural"
-                  },
-                  {
-                    "label": "Despedida del Viaje",
-                    "text": "Un rincón ideal para tomar un desayuno marinero tradicional y comprar recuerdos gastronómicos en nuestro último día en Japón.",
-                    "type": "funFact"
-                  }
-                ]
-              },
-              "suggestedTime": "08:00"
+                "note": "Templo de estilo indio a 5 min del hotel. Comprobar horario."
+              }
+            },
+            {
+              "id": "act-24-8",
+              "title": "Opción · teamLab Planets (Toyosu)",
+              "locationQuery": "teamLab Planets TOKYO Toyosu",
+              "type": "culture",
+              "suggestedTime": "09:30",
+              "practical": {
+                "hours": "8:00–22:00 (última entrada una hora antes)",
+                "closed": "Abre el miércoles 13; cierra el jueves 14 de enero",
+                "reservation": "required",
+                "note": "Niños de 4 a 12 años: 1.500 ¥. Entrada con hora comprada online, sin reembolso. Se recorre descalzo con agua hasta la rodilla: llevad ropa de recambio. Metro Oedo + Yurikamome, unos 25 min.",
+                "bookingUrl": "https://teamlabplanets.dmm.com/en/ticket"
+              }
             },
             {
               "id": "act-24-2",
               "title": "Tokyo Station: Character Street y Ramen Street",
               "locationQuery": "Tokyo Station Character Street",
               "type": "shopping",
-              "suggestedTime": "10:30",
+              "suggestedTime": "13:30",
               "practical": {
                 "note": "Tiendas de Pokémon, Ghibli, Jump, Sanrio y más bajo las vías. Ramen Street para comer."
               }
@@ -4280,7 +4547,7 @@ export const TRIP_DATA: TripItinerary = {
               "title": "KITTE Marunouchi (azotea con vistas a Tokyo Station)",
               "locationQuery": "KITTE Marunouchi rooftop garden",
               "type": "sights",
-              "suggestedTime": "12:30",
+              "suggestedTime": "15:15",
               "practical": {
                 "note": "Jardín en la azotea con vistas de los trenes y la fachada de ladrillo. Comprobar horario."
               }
@@ -4290,7 +4557,7 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Nihonbashi (Takashimaya y Mitsukoshi)",
               "locationQuery": "Nihonbashi Mitsukoshi Takashimaya",
               "type": "shopping",
-              "suggestedTime": "15:00",
+              "suggestedTime": "16:00",
               "practical": {
                 "note": "Grandes almacenes y la plaza con el león. Para souvenirs de despedida."
               }
@@ -4300,7 +4567,7 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Ginza: Muji, Itoya y últimos regalos",
               "locationQuery": "Muji Ginza flagship",
               "type": "shopping",
-              "suggestedTime": "16:30",
+              "suggestedTime": "17:00",
               "practical": {
                 "note": "Muji de seis plantas, papelería Itoya y Uniqlo."
               }
@@ -4327,20 +4594,6 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-24-1",
-              "name": "Tsukiji Kagura",
-              "specialty": "Kaisen Donburi (Bol de marisco y sushi fresco)",
-              "recommendation": "Desayuno / Almuerzo de despedida con atún fresco y erizo de mar.",
-              "locationQuery": "Tsukiji Kagura Tokyo"
-            },
-            {
-              "id": "rest-24-2",
-              "name": "Tamagoyaki Yamachō",
-              "specialty": "Tamagoyaki (Tortilla dulce japonesa ensartada)",
-              "recommendation": "Brocheta de tortilla caliente por solo 150 yenes recién hecha.",
-              "locationQuery": "Yamacho Tsukiji"
-            },
-            {
               "id": "rest-24-v2-11",
               "name": "Tokyo Ramen Street",
               "specialty": "Ramen de ocho locales bajo la estación",
@@ -4348,8 +4601,8 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Tokyo Ramen Street Tokyo Station"
             }
           ],
-          "planNote": "Último día con tiempo de sobra: desayuno en Tsukiji (a pie del hotel), Tokyo Station con Character Street y Ramen Street, KITTE y Nihonbashi/Ginza para los últimos regalos. Vuelo a las 23:30 desde Haneda.",
-          "planB": "Si el 13 de enero Tsukiji está cerrado (hay que mirar el calendario oficial), desayuno el 12 a las 7:00 y salid hacia Kamakura hacia las 8:40.",
+          "planNote": "Tsukiji no funciona hoy: cierra los miércoles, así que el desayuno pasó al 12. Con tiempo de sobra: Tsukiji Hongan-ji a pie del hotel, teamLab Planets en Toyosu (opcional, entrada con hora comprada de antemano), Tokyo Station con Character Street y Ramen Street, KITTE, Nihonbashi y Ginza para los últimos regalos. Salida hacia Haneda hacia las 19:45 (vuelo a las 23:30).",
+          "planB": "Sin teamLab: más tiempo en Tokyo Station y en Ginza (Muji, Itoya, Uniqlo) y comida tranquila antes de recoger maletas.",
           "transport": {
             "id": "transport-24",
             "title": "Tsukiji → Aeropuerto de Haneda",

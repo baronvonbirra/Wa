@@ -379,6 +379,36 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-13-9')
   },
   {
+    id: 'sanjusangendo-badge',
+    name: 'Sello Mil y Una Manos',
+    achievementName: '1.001 Kannon',
+    icon: '🙏',
+    stage: 'Etapa 3 • Sanjūsangen-dō',
+    stageGroup: 'Etapa 3',
+    description: 'Sanjūsangen-dō, el salón de las 1.001 estatuas.',
+    isUnlocked: (ids) => ids.includes('act-13-4')
+  },
+  {
+    id: 'iwatayama-badge',
+    name: 'Sello Reino de los Monos',
+    achievementName: 'Subida a Iwatayama',
+    icon: '🐒',
+    stage: 'Etapa 3 • Arashiyama',
+    stageGroup: 'Etapa 3',
+    description: 'Parque de los Monos de Iwatayama.',
+    isUnlocked: (ids) => ids.includes('act-14-18')
+  },
+  {
+    id: 'ryoanji-badge',
+    name: 'Sello Jardín del Silencio',
+    achievementName: '15 Piedras, 1 Misterio',
+    icon: '🪨',
+    stage: 'Etapa 3 • Ryōan-ji',
+    stageGroup: 'Etapa 3',
+    description: 'Jardín zen de Ryōan-ji.',
+    isUnlocked: (ids) => ids.includes('act-14-2')
+  },
+  {
     id: 'ginkakuji-badge',
     name: 'Sello Pabellón de Plata',
     achievementName: 'Paseo del Filósofo',
@@ -387,6 +417,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stageGroup: 'Etapa 3',
     description: 'Ginkaku-ji / Paseo del Filósofo.',
     isUnlocked: (ids) => ids.includes('act-15-1') || ids.includes('act-15-2')
+  },
+  {
+    id: 'eikando-badge',
+    name: 'Sello Buda que Mira Atrás',
+    achievementName: 'Mikaeri Amida',
+    icon: '🍁',
+    stage: 'Etapa 3 • Eikan-dō',
+    stageGroup: 'Etapa 3',
+    description: 'Templo Eikan-dō (Zenrin-ji).',
+    isUnlocked: (ids) => ids.includes('act-15-7')
   },
   {
     id: 'nara-deer-badge',
@@ -549,6 +589,16 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stageGroup: 'Etapa 5',
     description: 'Tokyo Station: Character Street.',
     isUnlocked: (ids) => ids.includes('act-24-2')
+  },
+  {
+    id: 'teamlab-badge',
+    name: 'Sello Mundo de Luz',
+    achievementName: 'Descalzos en el Arte',
+    icon: '✨',
+    stage: 'Etapa 5 • teamLab Planets',
+    stageGroup: 'Etapa 5',
+    description: 'teamLab Planets en Toyosu (opción del 13 de enero).',
+    isUnlocked: (ids) => ids.includes('act-24-8')
   },
   {
     id: 'tsukiji-badge',
