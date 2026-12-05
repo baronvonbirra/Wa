@@ -340,121 +340,167 @@ export const TRIP_DATA: TripItinerary = {
             },
             {
               "id": "act-2-2",
-              "title": "Enchanted Tale of Beauty and the Beast",
-              "locationQuery": "Enchanted Tale of Beauty and the Beast Tokyo Disneyland",
+              "title": "Jungle Cruise (Adventureland)",
+              "locationQuery": "Jungle Cruise Tokyo Disneyland",
               "type": "theme_park",
               "suggestedTime": "09:00",
               "practical": {
-                "hours": "Desde la apertura (9:00)",
-                "note": "Primera atracción del día: según las guías es de las más pedidas del parque, y a primera hora hay menos cola. Premier Access en la app: unos ¥2.500 (precio orientativo). Si la cola pasa de 60 minutos, usadlo."
+                "note": "Primera parada, nada más entrar. Sin altura mínima."
               }
             },
             {
               "id": "act-2-3",
-              "title": "Pooh's Hunny Hunt",
-              "locationQuery": "Pooh's Hunny Hunt Tokyo Disneyland",
+              "title": "Big Thunder Mountain (Westernland)",
+              "locationQuery": "Big Thunder Mountain Tokyo Disneyland",
               "type": "theme_park",
-              "suggestedTime": "09:50",
+              "suggestedTime": "09:35",
               "practical": {
-                "note": "Mejor antes de las 10:30. Premier Access: unos ¥1.500 (orientativo)."
+                "note": "Altura mínima: unos 102 cm. Medid a James antes de ir. Premier Access: ¥1.500 por persona."
               }
             },
             {
               "id": "act-2-4",
-              "title": "Fantasyland con calma",
-              "locationQuery": "Fantasyland Tokyo Disneyland",
+              "title": "Splash Mountain (Critter Country)",
+              "locationQuery": "Splash Mountain Tokyo Disneyland",
               "type": "theme_park",
-              "suggestedTime": "10:40",
+              "suggestedTime": "10:20",
               "practical": {
-                "hours": "Mickey's Magical Music World: 10:50, 12:15, 13:40, 15:45 y 17:10",
-                "note": "Dumbo, Peter Pan y los carruseles mientras la cola es corta. Mickey's Magical Music World es opcional: pedid gratis un Entry Request en la app antes de pagar Premier Access (unos ¥2.500)."
+                "note": "Altura mínima: unos 89 cm. Moja un poco y a esta hora hace más frío: llevad poncho y ropa seca. Si no os apetece mojaros, dejadla para después de comer. Premier Access: ¥1.500 por persona."
               }
             },
             {
               "id": "act-2-5",
+              "title": "Beaver Brothers Explorer Canoes (Critter Country)",
+              "locationQuery": "Beaver Brothers Explorer Canoes Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "10:55",
+              "practical": {
+                "note": "Se rema entre todos. Sin altura mínima. Comprobad en la app que está operando: puede cerrar por viento o frío."
+              }
+            },
+            {
+              "id": "act-2-6",
               "title": "Comida temprana",
               "locationQuery": "Tokyo Disneyland restaurants",
               "type": "food",
-              "suggestedTime": "11:45",
+              "suggestedTime": "11:35",
               "practical": {
                 "note": "Comed antes de las 12:00 para evitar la hora punta. Mirad el restaurante recomendado en la ficha del día."
               }
             },
             {
-              "id": "act-2-6",
-              "title": "Desfile Toys Wondrous Christmas!",
-              "locationQuery": "Toys Wondrous Christmas Tokyo Disneyland parade route",
-              "type": "theme_park",
-              "suggestedTime": "12:45",
-              "practical": {
-                "hours": "12:45 (unos 45 min)",
-                "note": "Desfile de Navidad. Premier Access para verlo: unos ¥3.500 (desfile de temporada). Mientras pasa, las colas de Tomorrowland y Adventureland suelen bajar: aprovechad para Monsters, Inc."
-              }
-            },
-            {
               "id": "act-2-7",
-              "title": "Monsters, Inc. Ride & Go Seek!",
-              "locationQuery": "Monsters Inc Ride and Go Seek Tokyo Disneyland",
+              "title": "Pooh's Hunny Hunt (Fantasyland)",
+              "locationQuery": "Pooh's Hunny Hunt Tokyo Disneyland",
               "type": "theme_park",
-              "suggestedTime": "13:30",
+              "suggestedTime": "12:30",
               "practical": {
-                "note": "Hora tranquila si habéis aprovechado el desfile. Premier Access: unos ¥1.000 (orientativo)."
+                "note": "Sin altura mínima. A estas horas suele tener cola: si pasa de 60 minutos, Premier Access ¥1.500 por persona."
               }
             },
             {
               "id": "act-2-8",
-              "title": "Disney Harmony in Color",
-              "locationQuery": "Disney Harmony in Color Tokyo Disneyland",
+              "title": "Enchanted Tale of Beauty and the Beast (Fantasyland)",
+              "locationQuery": "Enchanted Tale of Beauty and the Beast Tokyo Disneyland",
               "type": "theme_park",
-              "suggestedTime": "15:30",
+              "suggestedTime": "13:20",
               "practical": {
-                "hours": "15:30",
-                "note": "Desfile con carrozas de colores. Premier Access: unos ¥2.500 (orientativo)."
+                "note": "Opcional. A esta hora la cola suele ser larga: si pasa de 60 minutos, saltadla. Sin altura mínima. Premier Access: ¥2.500 por persona."
               }
             },
             {
               "id": "act-2-9",
-              "title": "Big Thunder Mountain y Splash Mountain",
-              "locationQuery": "Big Thunder Mountain Tokyo Disneyland",
+              "title": "it's a small world (Fantasyland)",
+              "locationQuery": "it's a small world Tokyo Disneyland",
               "type": "theme_park",
-              "suggestedTime": "16:30",
+              "suggestedTime": "14:10",
               "practical": {
-                "note": "Premier Access: unos ¥1.500 cada una (orientativo). Comprobad en la web el requisito de altura de James (5 años) antes de hacer cola. Splash Mountain es opcional si hace frío."
+                "note": "Cola corta casi todo el día. Sin altura mínima."
               }
             },
             {
               "id": "act-2-10",
-              "title": "Haunted Mansion Holiday Nightmare",
+              "title": "Haunted Mansion Holiday Nightmare (Fantasyland)",
               "locationQuery": "Haunted Mansion Tokyo Disneyland",
               "type": "theme_park",
-              "suggestedTime": "17:30",
+              "suggestedTime": "14:40",
               "practical": {
-                "note": "Versión navideña de la Haunted Mansion, solo en estas fechas del año. Premier Access: unos ¥1.000 (orientativo)."
+                "note": "Versión navideña, solo hasta el 7 de enero de 2027. Sin altura mínima. Premier Access: ¥1.000 por persona."
               }
             },
             {
               "id": "act-2-11",
-              "title": "Cena y sitio para el desfile",
-              "locationQuery": "Tokyo Disneyland restaurants",
-              "type": "food",
-              "suggestedTime": "18:00",
+              "title": "Roger Rabbit's Car Toon Spin (Toontown)",
+              "locationQuery": "Roger Rabbit's Car Toon Spin Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "15:30",
               "practical": {
-                "note": "Cenad pronto y sentaos en la ruta hacia las 18:15–18:30: en Japón se espera sentado en el suelo. Con Premier Access (unos ¥2.500) hay zona reservada."
+                "note": "Sin altura mínima. A las 15:30 pasa el desfile Harmony in Color: no lo he incluido para ganar tiempo."
               }
             },
             {
               "id": "act-2-12",
+              "title": "Gadget's Go Coaster (Toontown)",
+              "locationQuery": "Gadget's Go Coaster Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "16:00",
+              "practical": {
+                "note": "Altura mínima: unos 89 cm."
+              }
+            },
+            {
+              "id": "act-2-13",
+              "title": "Goofy's Paint 'n' Play House (Toontown)",
+              "locationQuery": "Goofy's Paint n Play House Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "16:30",
+              "practical": {
+                "note": "Sin altura mínima. Se puede recortar si vais justos de tiempo."
+              }
+            },
+            {
+              "id": "act-2-14",
+              "title": "Monsters, Inc. Ride & Go Seek! (Tomorrowland)",
+              "locationQuery": "Monsters Inc Ride and Go Seek Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "17:00",
+              "practical": {
+                "note": "Sin altura mínima. Premier Access: ¥1.000 por persona."
+              }
+            },
+            {
+              "id": "act-2-15",
+              "title": "The Happy Ride with Baymax (Tomorrowland)",
+              "locationQuery": "The Happy Ride with Baymax Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "17:30",
+              "practical": {
+                "note": "Sin altura mínima. Suele tener cola: Premier Access ¥1.500 por persona."
+              }
+            },
+            {
+              "id": "act-2-16",
+              "title": "Cena y sitio para el desfile",
+              "locationQuery": "Tokyo Disneyland restaurants",
+              "type": "food",
+              "suggestedTime": "17:55",
+              "practical": {
+                "note": "Cenad pronto. Sentaos en la ruta hacia las 18:30: en Japón se espera sentado en el suelo."
+              }
+            },
+            {
+              "id": "act-2-17",
               "title": "Tokyo Disneyland Electrical Parade Dreamlights",
               "locationQuery": "Tokyo Disneyland Electrical Parade Dreamlights",
               "type": "theme_park",
               "suggestedTime": "19:00",
               "practical": {
                 "hours": "19:00 (unos 45 min)",
-                "note": "Versión especial de Navidad, una vez al día."
+                "note": "Versión especial de Navidad, una vez al día. Premier Access (zona reservada): ¥2.500 por persona."
               }
             },
             {
-              "id": "act-2-13",
+              "id": "act-2-18",
               "title": "Fuegos «Starbright Christmas» y cierre del parque",
               "locationQuery": "Tokyo Disneyland",
               "type": "theme_park",
@@ -483,8 +529,8 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Queen of Hearts Banquet Hall Tokyo Disneyland"
             }
           ],
-          "planNote": "Parque 9:00–21:00 con Happy Entry por el Toy Story Hotel. La mañana está pensada para lo más pedido (Bella y la Bestia y Pooh antes de las 10:00), la tarde para desfiles y atracciones tranquilas, y la noche para Dreamlights y los fuegos. Las horas de atracciones son estimaciones de guías, no colas oficiales: ajustad con la app. Los horarios de desfiles y espectáculos son los del calendario oficial del 22 de diciembre. Cerradas temporalmente: Swiss Family Treehouse y Cinderella's Fairy Tale Hall.",
-          "planB": "Si llueve: poncho y atracciones cubiertas (Bella y la Bestia, Pooh, Monsters, Inc., Haunted Mansion). Los desfiles pueden cancelarse con lluvia fuerte o viento: consultad la app."
+          "planNote": "Parque 9:00–21:00 con Happy Entry por el Toy Story Hotel. Recorrido en un solo sentido, sin retroceder: Adventureland (Jungle Cruise), Westernland (Big Thunder), Critter Country (Splash y canoas), Fantasyland (Pooh, Bella y la Bestia, Small World, Haunted Mansion), Toontown y Tomorrowland. Las horas son estimaciones, no colas oficiales: ajustad con la app. Bella y la Bestia queda como opcional dentro de Fantasyland. He dejado fuera los desfiles de las 12:45 (Toys Wondrous Christmas!) y las 15:30 (Harmony in Color); Dreamlights y los fuegos sí están. Premier Access (de pago, por persona, un pase cada 60 minutos): no compréis ninguno de entrada. El que más compensa es el de Pooh si a mediodía la cola pasa de 60 minutos. Cerradas temporalmente: Swiss Family Treehouse y Cinderella's Fairy Tale Hall.",
+          "planB": "Si vais justos de tiempo, recortad por este orden: Goofy's Paint 'n' Play House, Bella y la Bestia, Beaver Brothers Canoes y Small World. Si llueve: Jungle Cruise, Big Thunder, Splash y las canoas quedan al aire libre; dejad Haunted Mansion, Monsters, Inc., Baymax y Roger Rabbit para esas horas."
         },
         {
           "dayIndex": 3,
@@ -521,113 +567,112 @@ export const TRIP_DATA: TripItinerary = {
             },
             {
               "id": "act-3-3",
-              "title": "Anna and Elsa's Frozen Journey",
-              "locationQuery": "Anna and Elsa's Frozen Journey Tokyo DisneySea Fantasy Springs",
+              "title": "Toy Story Mania! (American Waterfront)",
+              "locationQuery": "Toy Story Mania Tokyo DisneySea",
               "type": "theme_park",
-              "suggestedTime": "09:00",
+              "suggestedTime": "09:15",
               "practical": {
-                "note": "Comprad el Premier Access (unos ¥2.500) en la app nada más entrar: suele agotarse hacia las 9:15–9:30. Comprobad en la app si Fantasy Springs pide además un Standby Pass."
+                "note": "Id directos al abrir: es la que más cola acumula con el día. Sin altura mínima. Si ya hay más de 60 minutos, Premier Access: ¥2.000 por persona."
               }
             },
             {
               "id": "act-3-4",
-              "title": "Soaring: Fantastic Flight",
-              "locationQuery": "Soaring Fantastic Flight Tokyo DisneySea",
+              "title": "Journey to the Center of the Earth (Mysterious Island)",
+              "locationQuery": "Journey to the Center of the Earth Tokyo DisneySea",
               "type": "theme_park",
-              "suggestedTime": "09:15",
+              "suggestedTime": "10:45",
               "practical": {
-                "note": "Cola en pie a primera hora o Premier Access (unos ¥2.500), que suele agotarse a media mañana. Comprobad el requisito de altura de James."
+                "note": "Altura mínima: unos 117 cm. Lily sube seguro; si James no llega, un adulto se queda con él y vais por turnos (contad el doble de tiempo). Premier Access: ¥2.000 por persona."
               }
             },
             {
               "id": "act-3-5",
-              "title": "Journey to the Center of the Earth",
-              "locationQuery": "Journey to the Center of the Earth Tokyo DisneySea",
-              "type": "theme_park",
-              "suggestedTime": "10:30",
+              "title": "Comida",
+              "locationQuery": "Vulcania Restaurant Tokyo DisneySea",
+              "type": "food",
+              "suggestedTime": "12:00",
               "practical": {
-                "note": "Mejor temprano. Premier Access: unos ¥2.000 (orientativo). Tiene altura mínima: comprobadla antes de hacer cola. Alternativa sin prisas: 20,000 Leagues Under the Sea."
+                "note": "Vulcania Restaurant está en Mysterious Island, justo en la ruta. Mirad el restaurante recomendado en la ficha del día."
               }
             },
             {
               "id": "act-3-6",
-              "title": "Port Discovery: Aquatopia y Nemo & Friends SeaRider",
-              "locationQuery": "Aquatopia Tokyo DisneySea",
+              "title": "Indiana Jones Adventure (Lost River Delta)",
+              "locationQuery": "Indiana Jones Adventure Temple of the Crystal Skull Tokyo DisneySea",
               "type": "theme_park",
-              "suggestedTime": "11:30",
+              "suggestedTime": "13:00",
               "practical": {
-                "note": "A media mañana las colas de esta zona suelen ser asumibles. Con tiempo, Dreams Take Flight (11:00, 12:25, 13:50, 15:55, 17:20) pide Entry Request."
+                "note": "Reabrió el 30 de noviembre de 2026 tras unos 15 meses cerrada, así que esperad colas largas. Altura mínima: unos 117 cm, como Journey: si James no llega, id por turnos. Premier Access: ¥1.500 por persona."
               }
             },
             {
               "id": "act-3-7",
-              "title": "Comida antes de la hora punta",
-              "locationQuery": "Tokyo DisneySea restaurants",
-              "type": "food",
-              "suggestedTime": "12:15",
+              "title": "Rapunzel's Lantern Festival (Fantasy Springs)",
+              "locationQuery": "Rapunzel's Lantern Festival Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "14:30",
               "practical": {
-                "note": "Mirad el restaurante recomendado en la ficha del día."
+                "note": "Se entra a Fantasy Springs por el camino entre Lost River Delta y Arabian Coast. Sin altura mínima. Premier Access: ¥2.000 por persona."
               }
             },
             {
               "id": "act-3-8",
-              "title": "Fantasy Springs: Peter Pan y Rapunzel",
-              "locationQuery": "Fantasy Springs Tokyo DisneySea",
+              "title": "Peter Pan's Never Land Adventure (Fantasy Springs)",
+              "locationQuery": "Peter Pan's Never Land Adventure Tokyo DisneySea",
               "type": "theme_park",
-              "suggestedTime": "13:00",
+              "suggestedTime": "15:15",
               "practical": {
-                "note": "A mediodía el resto del parque está más lleno, y Fantasy Springs funciona con pases. Premier Access: Peter Pan y Rapunzel, unos ¥2.000 cada una (orientativo); el de Rapunzel suele durar hasta la tarde. Usad aquí vuestra franja de Frozen."
+                "note": "Sin altura mínima. Premier Access: ¥2.000 por persona."
               }
             },
             {
               "id": "act-3-9",
-              "title": "Sparkling Jubilee Celebration",
-              "locationQuery": "Tokyo DisneySea Mediterranean Harbor",
+              "title": "Fairy Tinker Bell's Busy Buggies (Fantasy Springs)",
+              "locationQuery": "Fairy Tinker Bell's Busy Buggies Tokyo DisneySea",
               "type": "theme_park",
-              "suggestedTime": "14:00",
+              "suggestedTime": "16:00",
               "practical": {
-                "hours": "10:35 y 14:00. Disney Christmas Greeting: 11:40 y 15:15",
-                "note": "Desfile del 25 aniversario. Opcional si preferís aprovechar las colas."
+                "note": "Sin altura mínima. La web de Fantasy Springs dice que solo se entra con un Standby Pass gratuito, aunque la página actual de Standby Pass no lo menciona: abrid la app por la mañana y, si lo pide, cogedlo."
               }
             },
             {
               "id": "act-3-10",
-              "title": "Toy Story Mania!",
-              "locationQuery": "Toy Story Mania Tokyo DisneySea",
+              "title": "Jumpin' Jellyfish (Mermaid Lagoon)",
+              "locationQuery": "Jumpin' Jellyfish Tokyo DisneySea",
               "type": "theme_park",
-              "suggestedTime": "15:30",
+              "suggestedTime": "16:40",
               "practical": {
-                "note": "Tiene cola larga durante casi todo el día (según guías). Premier Access: unos ¥2.000 (orientativo)."
+                "note": "Se llega pasando por Arabian Coast. Sin altura mínima. Mermaid Lagoon es casi todo interior."
               }
             },
             {
               "id": "act-3-11",
-              "title": "Tower of Terror",
-              "locationQuery": "Tower of Terror Tokyo DisneySea",
+              "title": "Flounder's Flying Fish Coaster (Mermaid Lagoon)",
+              "locationQuery": "Flounder's Flying Fish Coaster Tokyo DisneySea",
               "type": "theme_park",
-              "suggestedTime": "16:30",
+              "suggestedTime": "17:10",
               "practical": {
-                "note": "Premier Access: unos ¥1.500 (orientativo). Tiene altura mínima: comprobad la de James."
+                "note": "Altura mínima: unos 89 cm."
               }
             },
             {
               "id": "act-3-12",
-              "title": "Cena temprana en Mediterranean Harbor",
-              "locationQuery": "Mediterranean Harbor Tokyo DisneySea",
-              "type": "food",
-              "suggestedTime": "17:30",
+              "title": "Blowfish Balloon Race (Mermaid Lagoon)",
+              "locationQuery": "Blowfish Balloon Race Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "17:40",
               "practical": {
-                "note": "Cenad antes de que se llene para los espectáculos nocturnos."
+                "note": "Sin altura mínima. Se puede recortar si vais justos de tiempo."
               }
             },
             {
               "id": "act-3-13",
-              "title": "Paseo en góndola (Venetian Gondolas)",
-              "locationQuery": "Venetian Gondolas Tokyo DisneySea",
-              "type": "theme_park",
-              "suggestedTime": "18:30",
+              "title": "Cena temprana en Mediterranean Harbor",
+              "locationQuery": "Mediterranean Harbor Tokyo DisneySea",
+              "type": "food",
+              "suggestedTime": "18:05",
               "practical": {
-                "note": "Paseo tranquilo con las luces del puerto."
+                "note": "Cenad pronto y buscad sitio para Believe! hacia las 18:50."
               }
             },
             {
@@ -638,7 +683,7 @@ export const TRIP_DATA: TripItinerary = {
               "suggestedTime": "19:30",
               "practical": {
                 "hours": "19:30",
-                "note": "Colocaos 45 minutos antes en Mediterranean Harbor o en el puente a Mysterious Island. Hay Premier Access, pero las guías no recomiendan pagarlo."
+                "note": "Colocaos en Mediterranean Harbor o en el puente a Mysterious Island. Hay Premier Access (¥2.500), pero las guías no recomiendan pagarlo."
               }
             },
             {
@@ -649,7 +694,7 @@ export const TRIP_DATA: TripItinerary = {
               "suggestedTime": "20:15",
               "practical": {
                 "hours": "Sparkling Jubilee Night: 20:15 y 20:55. Starbright Christmas: 20:30 (unos 5 min). Cierre 21:00",
-                "note": "Starbright se cancela si hay viento. Podéis salir tras los fuegos para evitar la aglomeración: os esperan 1 hora hasta el hotel."
+                "note": "Starbright se cancela si hay viento. Podéis salir tras los fuegos para evitar la aglomeración: os esperan unos 60 minutos hasta el hotel."
               }
             },
             {
@@ -693,8 +738,8 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Vulcania Restaurant Tokyo DisneySea"
             }
           ],
-          "planNote": "Parque 9:00–21:00 sin entrada anticipada (vuestro Toy Story Hotel no la da en DisneySea). Prioridad de la mañana: Premier Access de Frozen nada más entrar (se agota hacia las 9:15–9:30), Soaring y Journey con cola corta. Toy Story Mania y Tower of Terror suelen tener cola larga todo el día: mejor con pase. Las horas son estimaciones de guías, no colas oficiales; los espectáculos son los del calendario oficial del 23 de diciembre. Cerradas temporalmente: Big City Vehicles y Mermaid Lagoon Theater.",
-          "planB": "Si Frozen se agota: Peter Pan y Rapunzel en Fantasy Springs. Si llueve: Journey, 20,000 Leagues, Aquatopia y Toy Story Mania. Con viento se cancelan los fuegos de Starbright."
+          "planNote": "Parque 9:00–21:00 sin entrada anticipada (vuestro Toy Story Hotel no la da en DisneySea). Recorrido en un solo sentido, siguiendo los puertos del parque: American Waterfront (Toy Story Mania), Mysterious Island (Journey), Lost River Delta (Indiana Jones), Fantasy Springs (Rapunzel, Peter Pan, Tinker Bell, a la que se entra entre Lost River Delta y Arabian Coast) y Mermaid Lagoon. Termináis cerca de Mediterranean Harbor para Believe!. Las horas son estimaciones, no colas oficiales: ajustad con la app. Premier Access (de pago, por persona, un pase cada 60 minutos): el que más compensa es Toy Story Mania si hay cola larga al abrir; Indiana Jones también si tiene mucha cola. Atracciones del parque que no están en vuestra lista: Frozen Journey, Soaring, Tower of Terror y Raging Spirits. Cerradas temporalmente: Big City Vehicles y Mermaid Lagoon Theater.",
+          "planB": "Si Fantasy Springs tiene mucha cola por la tarde, comprad Premier Access solo para Rapunzel o Peter Pan. Si recortáis, quitad Blowfish Balloon Race y Tinker Bell. Con viento se cancelan los fuegos de Starbright."
         },
         {
           "dayIndex": 4,

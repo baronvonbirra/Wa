@@ -74,12 +74,12 @@ export const DAILY_MASCOT_MESSAGES: Record<string, MascotMessage> = {
     panko: "¡Misión de bienvenida al Konbini! En 7-Eleven o Lawson probad los onigiri de salmón (Sake) o atún con mayonesa (Tuna Mayo) nada más llegar."
   },
   '2026-12-22': {
-    koji: "¡Sois de los primeros! Con el Happy Entry del hotel entráis hacia las 8:45. Id directos a Bella y la Bestia y luego a Pooh: a primera hora hay menos cola.",
+    koji: "¡Sois de los primeros! Con el Happy Entry del hotel entráis hacia las 8:45. Id al oeste: Jungle Cruise, Big Thunder y Splash. En Splash, ¡poncho puesto!",
     tama: "Rinde culto al civismo japonés en los desfiles: todos los espectadores se sientan pacíficamente en el suelo para no tapar la vista a los de atrás.",
     panko: "¡Misión palomitas! Buscad los carritos con sabores locos: las de mantequilla con salsa de soja y las de miel son auténticos manjares."
   },
   '2026-12-23': {
-    koji: "Hoy no hay entrada anticipada: llegad a las 8:15 y comprad el Premier Access de Frozen nada más entrar, que se agota hacia las 9:30.",
+    koji: "Hoy no hay entrada anticipada: llegad a las 8:15 y corred a Toy Story Mania al abrir. Luego seguid el parque en un solo sentido, sin dar vueltas atrás.",
     tama: "Admirad el diseño del parque: es el único Disney del mundo ambientado en leyendas náuticas, Julio Verne y el misterio del océano.",
     panko: "Para cenar al llegar al hotel de Asakusabashi, un bol de arroz caliente con cerdo empanado (Katsudon) nos devolverá toda la energía."
   },
