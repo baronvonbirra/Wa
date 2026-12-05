@@ -311,12 +311,13 @@ export const TRIP_DATA: TripItinerary = {
           "activities": [
             {
               "id": "act-2-1",
-              "title": "Día completo en Tokyo Disneyland",
+              "title": "Tokyo Disneyland: entrada anticipada (Happy Entry) y apertura",
               "locationQuery": "Tokyo Disneyland",
               "type": "theme_park",
               "practical": {
                 "reservation": "required",
-                "note": "Entrada con fecha obligatoria. Se compra con antelación (ver Reservas en Pre-Viaje)."
+                "hours": "Parque 9:00–21:00 (22 dic)",
+                "note": "Entrada con fecha obligatoria. Con el Toy Story Hotel tenéis Happy Entry: entrada especial hacia las 8:45, unos 15 minutos antes que el resto (no está garantizado). Recoged antes en recepción el Special Entrance Pass de cada persona de 4 años o más: solo vale el día impreso. Dejad instalada la app Tokyo Disney Resort con una tarjeta guardada (algunas necesitan 3D Secure) para comprar Premier Access al entrar."
               },
               "learnInfo": {
                 "title": "Tokyo Disneyland",
@@ -334,6 +335,133 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
+              },
+              "suggestedTime": "08:45"
+            },
+            {
+              "id": "act-2-2",
+              "title": "Enchanted Tale of Beauty and the Beast",
+              "locationQuery": "Enchanted Tale of Beauty and the Beast Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "09:00",
+              "practical": {
+                "hours": "Desde la apertura (9:00)",
+                "note": "Primera atracción del día: según las guías es de las más pedidas del parque, y a primera hora hay menos cola. Premier Access en la app: unos ¥2.500 (precio orientativo). Si la cola pasa de 60 minutos, usadlo."
+              }
+            },
+            {
+              "id": "act-2-3",
+              "title": "Pooh's Hunny Hunt",
+              "locationQuery": "Pooh's Hunny Hunt Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "09:50",
+              "practical": {
+                "note": "Mejor antes de las 10:30. Premier Access: unos ¥1.500 (orientativo)."
+              }
+            },
+            {
+              "id": "act-2-4",
+              "title": "Fantasyland con calma",
+              "locationQuery": "Fantasyland Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "10:40",
+              "practical": {
+                "hours": "Mickey's Magical Music World: 10:50, 12:15, 13:40, 15:45 y 17:10",
+                "note": "Dumbo, Peter Pan y los carruseles mientras la cola es corta. Mickey's Magical Music World es opcional: pedid gratis un Entry Request en la app antes de pagar Premier Access (unos ¥2.500)."
+              }
+            },
+            {
+              "id": "act-2-5",
+              "title": "Comida temprana",
+              "locationQuery": "Tokyo Disneyland restaurants",
+              "type": "food",
+              "suggestedTime": "11:45",
+              "practical": {
+                "note": "Comed antes de las 12:00 para evitar la hora punta. Mirad el restaurante recomendado en la ficha del día."
+              }
+            },
+            {
+              "id": "act-2-6",
+              "title": "Desfile Toys Wondrous Christmas!",
+              "locationQuery": "Toys Wondrous Christmas Tokyo Disneyland parade route",
+              "type": "theme_park",
+              "suggestedTime": "12:45",
+              "practical": {
+                "hours": "12:45 (unos 45 min)",
+                "note": "Desfile de Navidad. Premier Access para verlo: unos ¥3.500 (desfile de temporada). Mientras pasa, las colas de Tomorrowland y Adventureland suelen bajar: aprovechad para Monsters, Inc."
+              }
+            },
+            {
+              "id": "act-2-7",
+              "title": "Monsters, Inc. Ride & Go Seek!",
+              "locationQuery": "Monsters Inc Ride and Go Seek Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "13:30",
+              "practical": {
+                "note": "Hora tranquila si habéis aprovechado el desfile. Premier Access: unos ¥1.000 (orientativo)."
+              }
+            },
+            {
+              "id": "act-2-8",
+              "title": "Disney Harmony in Color",
+              "locationQuery": "Disney Harmony in Color Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "15:30",
+              "practical": {
+                "hours": "15:30",
+                "note": "Desfile con carrozas de colores. Premier Access: unos ¥2.500 (orientativo)."
+              }
+            },
+            {
+              "id": "act-2-9",
+              "title": "Big Thunder Mountain y Splash Mountain",
+              "locationQuery": "Big Thunder Mountain Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "16:30",
+              "practical": {
+                "note": "Premier Access: unos ¥1.500 cada una (orientativo). Comprobad en la web el requisito de altura de James (5 años) antes de hacer cola. Splash Mountain es opcional si hace frío."
+              }
+            },
+            {
+              "id": "act-2-10",
+              "title": "Haunted Mansion Holiday Nightmare",
+              "locationQuery": "Haunted Mansion Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "17:30",
+              "practical": {
+                "note": "Versión navideña de la Haunted Mansion, solo en estas fechas del año. Premier Access: unos ¥1.000 (orientativo)."
+              }
+            },
+            {
+              "id": "act-2-11",
+              "title": "Cena y sitio para el desfile",
+              "locationQuery": "Tokyo Disneyland restaurants",
+              "type": "food",
+              "suggestedTime": "18:00",
+              "practical": {
+                "note": "Cenad pronto y sentaos en la ruta hacia las 18:15–18:30: en Japón se espera sentado en el suelo. Con Premier Access (unos ¥2.500) hay zona reservada."
+              }
+            },
+            {
+              "id": "act-2-12",
+              "title": "Tokyo Disneyland Electrical Parade Dreamlights",
+              "locationQuery": "Tokyo Disneyland Electrical Parade Dreamlights",
+              "type": "theme_park",
+              "suggestedTime": "19:00",
+              "practical": {
+                "hours": "19:00 (unos 45 min)",
+                "note": "Versión especial de Navidad, una vez al día."
+              }
+            },
+            {
+              "id": "act-2-13",
+              "title": "Fuegos «Starbright Christmas» y cierre del parque",
+              "locationQuery": "Tokyo Disneyland",
+              "type": "theme_park",
+              "suggestedTime": "20:30",
+              "practical": {
+                "hours": "20:30 (unos 5 min). Cierre 21:00",
+                "note": "Se cancela si hay viento. Ese día no hay otros fuegos artificiales. Marchad en cuanto acaben para evitar la aglomeración de salida."
               }
             }
           ],
@@ -354,7 +482,9 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Probar la tarta de queso de la Reina de Corazones y el bistec.",
               "locationQuery": "Queen of Hearts Banquet Hall Tokyo Disneyland"
             }
-          ]
+          ],
+          "planNote": "Parque 9:00–21:00 con Happy Entry por el Toy Story Hotel. La mañana está pensada para lo más pedido (Bella y la Bestia y Pooh antes de las 10:00), la tarde para desfiles y atracciones tranquilas, y la noche para Dreamlights y los fuegos. Las horas de atracciones son estimaciones de guías, no colas oficiales: ajustad con la app. Los horarios de desfiles y espectáculos son los del calendario oficial del 22 de diciembre. Cerradas temporalmente: Swiss Family Treehouse y Cinderella's Fairy Tale Hall.",
+          "planB": "Si llueve: poncho y atracciones cubiertas (Bella y la Bestia, Pooh, Monsters, Inc., Haunted Mansion). Los desfiles pueden cancelarse con lluvia fuerte o viento: consultad la app."
         },
         {
           "dayIndex": 3,
@@ -367,12 +497,13 @@ export const TRIP_DATA: TripItinerary = {
           "activities": [
             {
               "id": "act-3-1",
-              "title": "Día completo en Tokyo DisneySea",
+              "title": "Tokyo DisneySea: llegada a la puerta (sin entrada anticipada)",
               "locationQuery": "Tokyo DisneySea",
               "type": "theme_park",
               "practical": {
                 "reservation": "required",
-                "note": "Entrada con fecha obligatoria. Se compra con antelación (ver Reservas en Pre-Viaje)."
+                "hours": "Parque 9:00–21:00 (23 dic)",
+                "note": "Entrada con fecha obligatoria. El Happy Entry del Toy Story Hotel vale solo para Disneyland: en DisneySea no tenéis acceso temprano. Llegad hacia las 8:15 a la cola de seguridad (el parque puede admitir antes de la apertura sin aviso). Es día de check-out: dejad las maletas en la consigna del hotel o enviadlas, y comprobadlo antes con el hotel."
               },
               "learnInfo": {
                 "title": "Tokyo DisneySea",
@@ -385,6 +516,140 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
+              },
+              "suggestedTime": "08:15"
+            },
+            {
+              "id": "act-3-3",
+              "title": "Anna and Elsa's Frozen Journey",
+              "locationQuery": "Anna and Elsa's Frozen Journey Tokyo DisneySea Fantasy Springs",
+              "type": "theme_park",
+              "suggestedTime": "09:00",
+              "practical": {
+                "note": "Comprad el Premier Access (unos ¥2.500) en la app nada más entrar: suele agotarse hacia las 9:15–9:30. Comprobad en la app si Fantasy Springs pide además un Standby Pass."
+              }
+            },
+            {
+              "id": "act-3-4",
+              "title": "Soaring: Fantastic Flight",
+              "locationQuery": "Soaring Fantastic Flight Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "09:15",
+              "practical": {
+                "note": "Cola en pie a primera hora o Premier Access (unos ¥2.500), que suele agotarse a media mañana. Comprobad el requisito de altura de James."
+              }
+            },
+            {
+              "id": "act-3-5",
+              "title": "Journey to the Center of the Earth",
+              "locationQuery": "Journey to the Center of the Earth Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "10:30",
+              "practical": {
+                "note": "Mejor temprano. Premier Access: unos ¥2.000 (orientativo). Tiene altura mínima: comprobadla antes de hacer cola. Alternativa sin prisas: 20,000 Leagues Under the Sea."
+              }
+            },
+            {
+              "id": "act-3-6",
+              "title": "Port Discovery: Aquatopia y Nemo & Friends SeaRider",
+              "locationQuery": "Aquatopia Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "11:30",
+              "practical": {
+                "note": "A media mañana las colas de esta zona suelen ser asumibles. Con tiempo, Dreams Take Flight (11:00, 12:25, 13:50, 15:55, 17:20) pide Entry Request."
+              }
+            },
+            {
+              "id": "act-3-7",
+              "title": "Comida antes de la hora punta",
+              "locationQuery": "Tokyo DisneySea restaurants",
+              "type": "food",
+              "suggestedTime": "12:15",
+              "practical": {
+                "note": "Mirad el restaurante recomendado en la ficha del día."
+              }
+            },
+            {
+              "id": "act-3-8",
+              "title": "Fantasy Springs: Peter Pan y Rapunzel",
+              "locationQuery": "Fantasy Springs Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "13:00",
+              "practical": {
+                "note": "A mediodía el resto del parque está más lleno, y Fantasy Springs funciona con pases. Premier Access: Peter Pan y Rapunzel, unos ¥2.000 cada una (orientativo); el de Rapunzel suele durar hasta la tarde. Usad aquí vuestra franja de Frozen."
+              }
+            },
+            {
+              "id": "act-3-9",
+              "title": "Sparkling Jubilee Celebration",
+              "locationQuery": "Tokyo DisneySea Mediterranean Harbor",
+              "type": "theme_park",
+              "suggestedTime": "14:00",
+              "practical": {
+                "hours": "10:35 y 14:00. Disney Christmas Greeting: 11:40 y 15:15",
+                "note": "Desfile del 25 aniversario. Opcional si preferís aprovechar las colas."
+              }
+            },
+            {
+              "id": "act-3-10",
+              "title": "Toy Story Mania!",
+              "locationQuery": "Toy Story Mania Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "15:30",
+              "practical": {
+                "note": "Tiene cola larga durante casi todo el día (según guías). Premier Access: unos ¥2.000 (orientativo)."
+              }
+            },
+            {
+              "id": "act-3-11",
+              "title": "Tower of Terror",
+              "locationQuery": "Tower of Terror Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "16:30",
+              "practical": {
+                "note": "Premier Access: unos ¥1.500 (orientativo). Tiene altura mínima: comprobad la de James."
+              }
+            },
+            {
+              "id": "act-3-12",
+              "title": "Cena temprana en Mediterranean Harbor",
+              "locationQuery": "Mediterranean Harbor Tokyo DisneySea",
+              "type": "food",
+              "suggestedTime": "17:30",
+              "practical": {
+                "note": "Cenad antes de que se llene para los espectáculos nocturnos."
+              }
+            },
+            {
+              "id": "act-3-13",
+              "title": "Paseo en góndola (Venetian Gondolas)",
+              "locationQuery": "Venetian Gondolas Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "18:30",
+              "practical": {
+                "note": "Paseo tranquilo con las luces del puerto."
+              }
+            },
+            {
+              "id": "act-3-14",
+              "title": "Believe! Sea of Dreams",
+              "locationQuery": "Believe Sea of Dreams Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "19:30",
+              "practical": {
+                "hours": "19:30",
+                "note": "Colocaos 45 minutos antes en Mediterranean Harbor o en el puente a Mysterious Island. Hay Premier Access, pero las guías no recomiendan pagarlo."
+              }
+            },
+            {
+              "id": "act-3-15",
+              "title": "Starbright Christmas y Sparkling Jubilee Night",
+              "locationQuery": "Tokyo DisneySea",
+              "type": "theme_park",
+              "suggestedTime": "20:15",
+              "practical": {
+                "hours": "Sparkling Jubilee Night: 20:15 y 20:55. Starbright Christmas: 20:30 (unos 5 min). Cierre 21:00",
+                "note": "Starbright se cancela si hay viento. Podéis salir tras los fuegos para evitar la aglomeración: os esperan 1 hora hasta el hotel."
               }
             },
             {
@@ -403,6 +668,10 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "cultural"
                   }
                 ]
+              },
+              "suggestedTime": "21:15",
+              "practical": {
+                "note": "Desde Maihama hay aproximadamente 1 hora hasta Asakusabashi: comprobad la ruta en el móvil."
               }
             }
           ],
@@ -423,7 +692,9 @@ export const TRIP_DATA: TripItinerary = {
               "recommendation": "Menú en la cueva volcánica del Capitán Nemo.",
               "locationQuery": "Vulcania Restaurant Tokyo DisneySea"
             }
-          ]
+          ],
+          "planNote": "Parque 9:00–21:00 sin entrada anticipada (vuestro Toy Story Hotel no la da en DisneySea). Prioridad de la mañana: Premier Access de Frozen nada más entrar (se agota hacia las 9:15–9:30), Soaring y Journey con cola corta. Toy Story Mania y Tower of Terror suelen tener cola larga todo el día: mejor con pase. Las horas son estimaciones de guías, no colas oficiales; los espectáculos son los del calendario oficial del 23 de diciembre. Cerradas temporalmente: Big City Vehicles y Mermaid Lagoon Theater.",
+          "planB": "Si Frozen se agota: Peter Pan y Rapunzel en Fantasy Springs. Si llueve: Journey, 20,000 Leagues, Aquatopia y Toy Story Mania. Con viento se cancelan los fuegos de Starbright."
         },
         {
           "dayIndex": 4,
@@ -4175,13 +4446,14 @@ export const TRIP_DATA: TripItinerary = {
           "activities": [
             {
               "id": "act-19-1",
-              "title": "Universal Studios Japan",
+              "title": "Universal Studios Japan: llegada antes de la apertura",
               "locationQuery": "Universal Studios Japan",
               "type": "theme_park",
               "practical": {
                 "reservation": "required",
-                "note": "Entrada con fecha y Express Pass (ver Reservas en Pre-Viaje). El horario cambia cada día: consultad el calendario oficial.",
-                "bookingUrl": "https://www.usj.co.jp/web/en/us"
+                "note": "Entrada con fecha y Express Pass 5 (ver Reservas en Pre-Viaje). La apertura suele estar entre las 8:30 y las 9:30: confirmadla en el calendario oficial. En enero hay pocos desfiles y espectáculos.",
+                "bookingUrl": "https://www.usj.co.jp/web/en/us",
+                "hours": "Horario del 8 ene: pendiente en el calendario oficial"
               },
               "learnInfo": {
                 "title": "Universal Studios Japan: Super Nintendo World & Harry Potter",
@@ -4199,6 +4471,62 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "cultural"
                   }
                 ]
+              },
+              "suggestedTime": "08:45"
+            },
+            {
+              "id": "act-19-2",
+              "title": "Express Pass: Mario Kart: Koopa's Challenge",
+              "locationQuery": "Mario Kart Koopa's Challenge Universal Studios Japan",
+              "type": "theme_park",
+              "suggestedTime": "10:50",
+              "practical": {
+                "hours": "10:50–11:20",
+                "note": "Franja de entrada a Super Nintendo World: 10:50–11:50. Comprobad el requisito de altura de James (5 años) en la web de USJ."
+              }
+            },
+            {
+              "id": "act-19-3",
+              "title": "Express Pass: Yoshi's Adventure",
+              "locationQuery": "Yoshi's Adventure Universal Studios Japan",
+              "type": "theme_park",
+              "suggestedTime": "11:20",
+              "practical": {
+                "hours": "11:20–11:50",
+                "note": "Segunda atracción de la franja de Super Nintendo World (10:50–11:50)."
+              }
+            },
+            {
+              "id": "act-19-4",
+              "title": "Express Pass: Despicable Me: Minion Mayhem",
+              "locationQuery": "Minion Mayhem Universal Studios Japan",
+              "type": "theme_park",
+              "suggestedTime": "12:30",
+              "practical": {
+                "hours": "Sin hora asignada",
+                "note": "Esta atracción no tiene franja asignada en vuestra lista: confirmad en el pase si se puede usar a cualquier hora y entrad por la fila Express."
+              }
+            },
+            {
+              "id": "act-19-5",
+              "title": "Express Pass: Illumination's Villain-Con Minion Blast",
+              "locationQuery": "Villain-Con Minion Blast Universal Studios Japan",
+              "type": "theme_park",
+              "suggestedTime": "16:00",
+              "practical": {
+                "hours": "16:00–16:30",
+                "note": "Franja fija del Express Pass 5."
+              }
+            },
+            {
+              "id": "act-19-6",
+              "title": "Express Pass: Flight of the Hippogriff",
+              "locationQuery": "Flight of the Hippogriff Universal Studios Japan",
+              "type": "theme_park",
+              "suggestedTime": "18:30",
+              "practical": {
+                "hours": "18:30–19:00",
+                "note": "Franja fija del Express Pass 5, en el Wizarding World of Harry Potter."
               }
             }
           ],
@@ -4227,7 +4555,7 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Osaka Takoyaki Park"
             }
           ],
-          "planNote": "Día completo en USJ. Reservad con tiempo la entrada con hora de Super Nintendo World y valorad el Express Pass. Tren: Namba → Nishikujo → JR Yumesaki Line hasta Universal City. El Pokémon Café del día 9 está en el Daimaru de Shinsaibashi, junto al hotel."
+          "planNote": "Día completo en USJ con Express Pass 5 y franjas fijas: 10:50 Mario Kart y 11:20 Yoshi (franja de Super Nintendo World 10:50–11:50), 16:00 Villain-Con Minion Blast y 18:30 Flight of the Hippogriff. Minion Mayhem no tiene hora asignada. Antes de las 10:50 hay casi dos horas libres: Wizarding World o Minion Park. Entre las 11:50 y las 16:00 queda margen para comer y atracciones sin cola larga. Tren: Namba → Nishikujo → JR Yumesaki Line hasta Universal City. El Pokémon Café del día 9 está en el Daimaru de Shinsaibashi, junto al hotel."
         },
         {
           "dayIndex": 20,

@@ -74,12 +74,12 @@ export const DAILY_MASCOT_MESSAGES: Record<string, MascotMessage> = {
     panko: "¡Misión de bienvenida al Konbini! En 7-Eleven o Lawson probad los onigiri de salmón (Sake) o atún con mayonesa (Tuna Mayo) nada más llegar."
   },
   '2026-12-22': {
-    koji: "¡En Disneyland Tokio el ritmo es alegre! Para montarnos en las atracciones más concurridas, consultad los tiempos de espera en la app oficial nada más entrar.",
+    koji: "¡Sois de los primeros! Con el Happy Entry del hotel entráis hacia las 8:45. Id directos a Bella y la Bestia y luego a Pooh: a primera hora hay menos cola.",
     tama: "Rinde culto al civismo japonés en los desfiles: todos los espectadores se sientan pacíficamente en el suelo para no tapar la vista a los de atrás.",
     panko: "¡Misión palomitas! Buscad los carritos con sabores locos: las de mantequilla con salsa de soja y las de miel son auténticos manjares."
   },
   '2026-12-23': {
-    koji: "¡Atracción estrella: 'Journey to the Center of the Earth'! Si os gustan las emociones fuertes dentro del volcán, os va a encantar.",
+    koji: "Hoy no hay entrada anticipada: llegad a las 8:15 y comprad el Premier Access de Frozen nada más entrar, que se agota hacia las 9:30.",
     tama: "Admirad el diseño del parque: es el único Disney del mundo ambientado en leyendas náuticas, Julio Verne y el misterio del océano.",
     panko: "Para cenar al llegar al hotel de Asakusabashi, un bol de arroz caliente con cerdo empanado (Katsudon) nos devolverá toda la energía."
   },
@@ -159,7 +159,7 @@ export const DAILY_MASCOT_MESSAGES: Record<string, MascotMessage> = {
     panko: "¡Misión gastronómica! Comer Takoyaki recién hechos en los puestos callejeros de Dōtonbori. ¡Soplad bien antes de morder!"
   },
   '2027-01-08': {
-    koji: "¡A poner rumbo directo a Super Nintendo World nada más entrar para exprimir cada atracción del parque al máximo!",
+    koji: "Hoy mandan las horas del Express Pass: 10:50 Mario Kart, 11:20 Yoshi, 16:00 Villain-Con y 18:30 Hippogriff. ¡Mirad el reloj!",
     tama: "Sincronizad la pulsera Power-Up Band con la aplicación para ir registrando cada bloque '?' que golpeéis durante el día.",
     panko: "En la zona de Harry Potter, la Butterbeer (cerveza de mantequilla sin alcohol) espumosa servida helada está riquísima."
   },
