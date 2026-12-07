@@ -4213,12 +4213,12 @@ export const TRIP_DATA: TripItinerary = {
             "title": "Kioto → Osaka",
             "status": "pending",
             "passengers": "2 adultos y 2 niños",
-            "note": "Reserva opcional en smartEX (7 dic). Sin reserva podéis ir en JR Special Rapid, unos 30 min.",
+            "note": "Sin reserva: JR Special Rapid de Kioto a Osaka en unos 30 min, ¥580 por adulto (Lily paga la mitad y James, con 5 años, viaja gratis). Salid de Kyoto Station hacia las 9:15–9:30 para evitar la hora punta de las 7:30 a las 9:00 con maletas y niños. El Shinkansen ahorra solo unos 15 min y cuesta más del doble: no compensa, así que no hace falta reservar en smartEX.",
             "segments": [
               {
                 "id": "transport-18-1",
                 "mode": "train",
-                "label": "JR Special Rapid (o Shinkansen)",
+                "label": "JR Special Rapid",
                 "from": "Kioto",
                 "fromKanji": "京都駅",
                 "fromQuery": "Kyoto Station",
@@ -4241,6 +4241,16 @@ export const TRIP_DATA: TripItinerary = {
             ]
           },
           "activities": [
+            {
+              "id": "act-18-12",
+              "title": "Dejar las maletas en el hotel Henn na",
+              "locationQuery": "Henn na Hotel Osaka Shinsaibashi",
+              "type": "hotel",
+              "suggestedTime": "10:15",
+              "practical": {
+                "note": "Llegaréis hacia las 10:00 a Osaka Station y unos 10 min en metro Midōsuji hasta Shinsaibashi. Preguntad en la reserva si guardan el equipaje antes del check-in: no he podido confirmarlo para este hotel. Si no, usad consigna en la estación."
+              }
+            },
             {
               "id": "act-18-1",
               "title": "Castillo Osaka",
@@ -4268,14 +4278,24 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "09:30"
+              "suggestedTime": "11:15"
+            },
+            {
+              "id": "act-18-13",
+              "title": "Comida tranquila cerca del castillo",
+              "locationQuery": "Osaka Castle Park restaurants",
+              "type": "food",
+              "suggestedTime": "13:15",
+              "practical": {
+                "note": "Comed antes de ir a la opción de la tarde: Kaiyukan queda a unos 25 min en metro."
+              }
             },
             {
               "id": "act-18-11",
               "title": "Opción A · Acuario Kaiyukan (Osaka)",
               "locationQuery": "Osaka Aquarium Kaiyukan",
               "type": "culture",
-              "suggestedTime": "12:30",
+              "suggestedTime": "14:30",
               "practical": {
                 "hours": "10:00–20:00 (última entrada una hora antes)",
                 "closed": "Enero tiene 2 días de cierre irregulares: comprobar el calendario oficial",
@@ -4323,7 +4343,10 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "13:00"
+              "suggestedTime": "14:30",
+              "practical": {
+                "note": "Comprobad el horario de invierno del templo antes de ir: suele cerrar antes que en verano."
+              }
             },
             {
               "id": "act-18-6",
@@ -4477,7 +4500,7 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Okonomiyaki Houzenji Sanpei"
             }
           ],
-          "planNote": "Castillo por la mañana y luego, a elegir sobre la marcha, la Opción A (Kaiyukan) o la Opción B (Shitennoji). El acuario no está frente al templo: está en la bahía, a unos 35 min de Tennoji. Cerrad en Dotonbori al anochecer.",
+          "planNote": "Salid de Kioto hacia las 9:15–9:30 en JR Special Rapid, sin reservar. Dejad las maletas en el hotel de Shinsaibashi y subid al castillo hacia las 11:15. Después comida y, a elegir sobre la marcha, la Opción A (Kaiyukan) o la Opción B (Shitennoji). El acuario no está frente al templo: está en la bahía, a unos 35 min de Tennoji. Cerrad en Dotonbori al anochecer.",
           "planB": "Con lluvia, el acuario es la mejor opción; con buen tiempo, Shitennoji y paseo por Tennoji."
         },
         {
