@@ -306,3 +306,50 @@ export async function bulkUpdateInteractiveItems(
     return false;
   }
 }
+
+// ---------- Wishlist de compras (tabla wishlist_items) ----------
+export interface WishlistRow {
+  id: string;
+  name: string;
+  bought: boolean;
+  deleted: boolean;
+  sort_order: number;
+  updated_at: string;
+}
+
+// Devuelve null si no hay conexión/tabla (para no confundirlo con "lista vacía")
+export async function fetchWishlistRows(): Promise<WishlistRow[] | null> {
+  const client = getSupabaseClient();
+  if (!client) return null;
+  try {
+    const { data, error } = await client
+      .from('wishlist_items')
+      .select('id, name, bought, deleted, sort_order, updated_at');
+    if (error) {
+      console.warn('[Supabase] Error al consultar wishlist_items:', error.message);
+      return null;
+    }
+    return (data as WishlistRow[]) || [];
+  } catch (err) {
+    console.warn('[Supabase] Excepción durante fetchWishlistRows:', err);
+    return null;
+  }
+}
+
+export async function upsertWishlistRows(rows: WishlistRow[], ignoreDuplicates = false): Promise<boolean> {
+  const client = getSupabaseClient();
+  if (!client || rows.length === 0) return !!client;
+  try {
+    const { error } = await client
+      .from('wishlist_items')
+      .upsert(rows, { onConflict: 'id', ignoreDuplicates });
+    if (error) {
+      console.warn('[Supabase] Error al guardar wishlist_items:', error.message);
+      return false;
+    }
+    return true;
+  } catch (err) {
+    console.warn('[Supabase] Excepción durante upsertWishlistRows:', err);
+    return false;
+  }
+}

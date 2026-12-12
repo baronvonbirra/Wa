@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React, { useCallback, useState } from 'react';
 import { TODO_CATEGORIES } from '../data/todoData';
 import { useTodoState } from '../hooks/useTodoState';
+import { WishlistSection } from './WishlistSection';
 import {
   CheckCircle2,
   Circle,
@@ -9,12 +10,18 @@ import {
   Bus,
   ShieldCheck,
   Sparkles,
+  ShoppingBag,
   Database,
   HardDrive
 } from 'lucide-react';
 
+const WISHLIST_TAB_ID = 'wishlist-compras';
+
 export const TodoModule: React.FC = () => {
   const [activeCategoryId, setActiveCategoryId] = useState<string>(TODO_CATEGORIES[0]?.id || 'entradas-parques');
+  const [wishCounts, setWishCounts] = useState<{ bought: number; total: number }>({ bought: 0, total: 0 });
+  const handleWishCounts = useCallback((bought: number, total: number) => setWishCounts({ bought, total }), []);
+  const isWishlist = activeCategoryId === WISHLIST_TAB_ID;
   const { completedTodos, toggleTodo, syncError, isSupabaseConfigured } = useTodoState();
 
   const getCategoryIcon = (id: string) => {
@@ -25,8 +32,6 @@ export const TodoModule: React.FC = () => {
         return Bus;
       case 'documentacion-logistica':
         return ShieldCheck;
-      case 'reservas-visitas':
-        return Sparkles;
       default:
         return FileText;
     }
@@ -119,9 +124,29 @@ export const TodoModule: React.FC = () => {
             </button>
           );
         })}
+        <button
+          onClick={() => setActiveCategoryId(WISHLIST_TAB_ID)}
+          className={`p-3.5 rounded-2xl flex flex-col items-center text-center justify-between min-h-[68px] transition-all active:scale-95 ${
+            isWishlist
+              ? 'bg-rose-600 text-white shadow-lg shadow-rose-900/30'
+              : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700'
+          }`}
+        >
+          <ShoppingBag className={`w-5 h-5 mb-1 ${isWishlist ? 'scale-110' : ''}`} />
+          <span className="text-xs font-black leading-tight">Wishlist de compras</span>
+          <span className={`text-[10px] font-bold mt-1 ${isWishlist ? 'text-rose-200' : 'text-slate-400'}`}>
+            {wishCounts.bought}/{wishCounts.total}
+          </span>
+        </button>
       </nav>
 
+      {/* Wishlist (siempre montada para mantener el contador y la sincronización) */}
+      <div className={isWishlist ? '' : 'hidden'}>
+        <WishlistSection onCounts={handleWishCounts} />
+      </div>
+
       {/* Active Category Tasks Card */}
+      {!isWishlist && (
       <article className="bg-white dark:bg-slate-800 border-2 border-slate-200 dark:border-slate-700 rounded-3xl p-5 shadow-sm space-y-4">
         <div className="border-b border-slate-100 dark:border-slate-700 pb-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <div>
@@ -166,6 +191,7 @@ export const TodoModule: React.FC = () => {
           })}
         </div>
       </article>
+      )}
 
       {/* Sync Error Toast Notification */}
       {syncError && (

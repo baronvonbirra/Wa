@@ -4926,33 +4926,38 @@ export const TRIP_DATA: TripItinerary = {
           "transport": {
             "id": "transport-21",
             "title": "Osaka → Tokio",
-            "status": "pending",
+            "status": "confirmed",
             "passengers": "2 adultos y 2 niños",
-            "note": "Pendiente de reservar en smartEX (10 dic). El hotel de Tsukiji está en la misma ciudad: dejad maletas antes de empezar el día.",
+            "note": "Billete comprado: Nozomi 82 con asientos reservados en coche ordinario (no fumadores) y tarifa básica de la zona de Osaka a la de Tokio, válida del 10 al 13 de enero. Salida de Osaka a las 8:40, con 13 min de margen en Shin-Osaka. Llegada a Tokio a las 11:24: dejad las maletas en el hotel de Tsukiji antes de empezar el día. Por seguridad, los números de reserva no se guardan en la app.",
             "segments": [
               {
                 "id": "transport-21-1",
-                "mode": "metro",
-                "label": "Metro línea Midōsuji hasta Shin-Osaka",
-                "from": "Shinsaibashi",
-                "fromKanji": "心斎橋駅",
-                "fromQuery": "Shinsaibashi Station",
+                "mode": "train",
+                "label": "JR línea Tōkaidō–San'yō: Osaka → Shin-Osaka",
+                "from": "Osaka",
+                "fromKanji": "大阪駅",
+                "fromQuery": "Osaka Station",
                 "to": "Shin-Osaka",
                 "toKanji": "新大阪駅",
                 "toQuery": "Shin-Osaka Station",
-                "note": "Línea directa, sin transbordos."
+                "depart": "08:40",
+                "arrive": "08:44",
+                "note": "Tren de 4 minutos. Con las maletas, salid del hotel con tiempo para estar en la estación de Osaka antes de las 8:30."
               },
               {
                 "id": "transport-21-2",
                 "mode": "shinkansen",
-                "label": "Shinkansen Shin-Osaka → Tokio",
+                "label": "Shinkansen Nozomi 82: Shin-Osaka → Tokio",
                 "from": "Shin-Osaka",
                 "fromKanji": "新大阪駅",
                 "fromQuery": "Shin-Osaka Station",
                 "to": "Tokio",
                 "toKanji": "東京駅",
                 "toQuery": "Tokyo Station",
-                "note": "Unas 2 h 30 min con el Nozomi."
+                "depart": "08:57",
+                "arrive": "11:24",
+                "detail": "Coche 5, asientos 4-D, 4-E, 5-D y 5-E",
+                "note": "Los asientos E son los del lado del Monte Fuji (a la derecha según la marcha) y se ve mejor poco después de Shizuoka. Con 13 min de transbordo, id directos al andén de Shin-Osaka."
               },
               {
                 "id": "transport-21-3",
