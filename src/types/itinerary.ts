@@ -85,6 +85,14 @@ export interface RestaurantItem {
   recommendation?: string;
   locationQuery: string;
   url?: string;
+  meal?: 'desayuno' | 'comida' | 'merienda' | 'cena';
+  top?: boolean; // primera opción recomendada de esa comida
+  reservation?: 'required' | 'recommended' | 'none';
+  reserveHow?: string; // cómo reservar o cuánta cola esperar
+  price?: string; // precio aproximado por persona, p.ej. "¥1.000-1.500"
+  kidFriendly?: boolean;
+  suggestedTime?: string; // hora orientativa, p.ej. "12:45"
+  verify?: boolean; // datos por confirmar (horario, cierre) antes de ir
 }
 
 export interface DayItinerary {

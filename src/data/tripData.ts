@@ -292,11 +292,16 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-1-1",
-              "name": "Ikspiari Food Court",
-              "specialty": "Variedad Gastronómica",
-              "recommendation": "Ideal para cenar rápido al llegar cerca de Maihama Station.",
-              "locationQuery": "Ikspiari Shopping Mall Maihama"
+              "id": "rest-1221-r1",
+              "name": "Tonkatsu Wako (Ikspiari)",
+              "specialty": "Tonkatsu clásico en cadena seria",
+              "recommendation": "Opción sencilla y segura para la noche de llegada (lunes): lomo o filete empanado con arroz, col y miso a voluntad. A los niños les encaja. No es una joya gastronómica, pero es comida honesta a 5 min del hotel. Precio orientativo ¥1.500-2.200.",
+              "locationQuery": "Tonkatsu Wako Ikspiari Maihama",
+              "meal": "cena",
+              "top": true,
+              "price": "¥1.500-2.200",
+              "suggestedTime": "19:00",
+              "verify": true
             }
           ]
         },
@@ -526,7 +531,39 @@ export const TRIP_DATA: TripItinerary = {
               "name": "Queen of Hearts Banquet Hall",
               "specialty": "Comida Temática Alicia en el País de las Maravillas",
               "recommendation": "Probar la tarta de queso de la Reina de Corazones y el bistec.",
-              "locationQuery": "Queen of Hearts Banquet Hall Tokyo Disneyland"
+              "locationQuery": "Queen of Hearts Banquet Hall Tokyo Disneyland",
+              "meal": "comida"
+            },
+            {
+              "id": "rest-1222-r2",
+              "name": "Jolly Food Plaza (Shepherd's Pie y Chunk Cookie navideños)",
+              "specialty": "Snacks navideños del parque",
+              "recommendation": "Puesto en la explanada del castillo con productos solo de Navidad: shepherd's pie (¥900), galleta tipo stollen (¥700) y donuts. Churros de chocolate (¥600) y Hot Yuzu Matcha (¥750) se venden en varios puntos. Bueno para el hueco de media tarde entre Toontown y Tomorrowland.",
+              "locationQuery": "Jolly Food Plaza Tokyo Disneyland",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥600-900",
+              "suggestedTime": "15:00"
+            },
+            {
+              "id": "rest-1222-r3",
+              "name": "Ice Cream Cones (Special Sundae navideño)",
+              "specialty": "Helado con churros de chocolate",
+              "recommendation": "Sundae especial de Navidad (soft de chocolate con churros, ¥900). Alternativa dulce para los niños.",
+              "locationQuery": "Ice Cream Cones Tokyo Disneyland",
+              "meal": "merienda",
+              "price": "¥900"
+            },
+            {
+              "id": "rest-1222-r1",
+              "name": "Camp Woodchuck Kitchen (Holiday Party Bucket)",
+              "specialty": "Cubo de pollo y acompañamientos",
+              "recommendation": "Cena rápida dentro del parque antes del desfile: el Holiday Party Bucket navideño cuesta ¥2.800 y se comparte entre los cuatro (verificado en guía de menús navideños 2026). Fácil para niños, se come de pie o en mesas exteriores. Disponible durante el evento (hasta el 25 dic).",
+              "locationQuery": "Camp Woodchuck Kitchen Tokyo Disneyland",
+              "meal": "cena",
+              "top": true,
+              "price": "¥700-1.000 (cubo ¥2.800 para compartir)",
+              "suggestedTime": "17:55"
             }
           ],
           "planNote": "Parque 9:00–21:00 con Happy Entry por el Toy Story Hotel. Recorrido en un solo sentido, sin retroceder: Adventureland (Jungle Cruise), Westernland (Big Thunder), Critter Country (Splash y canoas), Fantasyland (Pooh, Bella y la Bestia, Small World, Haunted Mansion), Toontown y Tomorrowland. Las horas son estimaciones, no colas oficiales: ajustad con la app. Bella y la Bestia queda como opcional dentro de Fantasyland. He dejado fuera los desfiles de las 12:45 (Toys Wondrous Christmas!) y las 15:30 (Harmony in Color); Dreamlights y los fuegos sí están. Premier Access (de pago, por persona, un pase cada 60 minutos): no compréis ninguno de entrada. El que más compensa es el de Pooh si a mediodía la cola pasa de 60 minutos. Cerradas temporalmente: Swiss Family Treehouse y Cinderella's Fairy Tale Hall.",
@@ -735,7 +772,42 @@ export const TRIP_DATA: TripItinerary = {
               "name": "Vulcania Restaurant",
               "specialty": "Comida China Temática Mysterious Island",
               "recommendation": "Menú en la cueva volcánica del Capitán Nemo.",
-              "locationQuery": "Vulcania Restaurant Tokyo DisneySea"
+              "locationQuery": "Vulcania Restaurant Tokyo DisneySea",
+              "meal": "comida"
+            },
+            {
+              "id": "rest-1223-r3",
+              "name": "Chocolate Churros y Hot Yuzu Matcha (puestos del parque)",
+              "specialty": "Churros navideños y bebida caliente",
+              "recommendation": "Churros de chocolate ¥600 en varios puntos de DisneySea; Hot Yuzu Matcha ¥750 en Hudson River Harvest, Bayside Takeout y Yucatan Base Camp Grill. Buen snack para el frío entre Fantasy Springs y Mermaid Lagoon.",
+              "locationQuery": "Hudson River Harvest Tokyo DisneySea",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥600-750",
+              "suggestedTime": "16:30"
+            },
+            {
+              "id": "rest-1223-r1",
+              "name": "Lookout Cookout (Holiday Party Bucket)",
+              "specialty": "Cubo de pollo estilo BBQ",
+              "recommendation": "Cubo navideño ¥2.800 (salsa BBQ y guarniciones distintas al de Disneyland). Rápido, apto para niños, ideal si queréis cenar sin perder atracciones. Sitio en Mermaid Lagoon/Mysterious Island zona (confirmar en app).",
+              "locationQuery": "Lookout Cookout Tokyo DisneySea",
+              "meal": "cena",
+              "top": true,
+              "price": "¥700-1.000 (cubo ¥2.800 para compartir)",
+              "suggestedTime": "18:05"
+            },
+            {
+              "id": "rest-1223-r2",
+              "name": "Ristorante di Canaletto",
+              "specialty": "Italiano en Mediterranean Harbor",
+              "recommendation": "Opción sentada y con más calidad: Special Pasta Set navideño ¥4.200 (set ¥6.200). Requiere reserva por prioridad en la app/web de Disney. Solo si queréis cena más pausada.",
+              "locationQuery": "Ristorante di Canaletto Tokyo DisneySea",
+              "meal": "cena",
+              "reservation": "required",
+              "reserveHow": "Reserva de restaurante en la web/app oficial de Tokyo Disney Resort (se abre 60 días antes).",
+              "price": "¥4.200-6.200",
+              "suggestedTime": "18:05"
             }
           ],
           "planNote": "Parque 9:00–21:00 sin entrada anticipada (vuestro Toy Story Hotel no la da en DisneySea). Recorrido en un solo sentido, siguiendo los puertos del parque: American Waterfront (Toy Story Mania), Mysterious Island (Journey), Lost River Delta (Indiana Jones), Fantasy Springs (Rapunzel, Peter Pan, Tinker Bell, a la que se entra entre Lost River Delta y Arabian Coast) y Mermaid Lagoon. Termináis cerca de Mediterranean Harbor para Believe!. Las horas son estimaciones, no colas oficiales: ajustad con la app. Premier Access (de pago, por persona, un pase cada 60 minutos): el que más compensa es Toy Story Mania si hay cola larga al abrir; Indiana Jones también si tiene mucha cola. Atracciones del parque que no están en vuestra lista: Frozen Journey, Soaring, Tower of Terror y Raging Spirits. Cerradas temporalmente: Big City Vehicles y Mermaid Lagoon Theater.",
@@ -1147,46 +1219,76 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-4-1",
-              "name": "Ichiran Shibuya",
-              "specialty": "Tonkotsu Ramen",
-              "recommendation": "Ramen individual personalizado en cabinas icónicas.",
-              "locationQuery": "Ichiran Shibuya"
-            },
-            {
-              "id": "rest-4-2",
-              "name": "Gyukatsu Motomura Shibuya",
-              "specialty": "Filete de Ternera Empanado (Gyukatsu)",
-              "recommendation": "Se cocina en la piedra caliente personal de tu mesa.",
-              "locationQuery": "Gyukatsu Motomura Shibuya"
-            },
-            {
-              "id": "rest-4-3",
-              "name": "Crepes de Harajuku (Marion Crepes)",
-              "specialty": "Postres / Crepes",
-              "recommendation": "Probar el crepe caliente de nata y fresa en Takeshita Street.",
-              "locationQuery": "Marion Crepes Harajuku"
-            },
-            {
-              "id": "rest-4-v2-1",
-              "name": "Genki Sushi Shibuya",
-              "specialty": "Sushi en cinta con pedido por tableta",
-              "recommendation": "Cómodo con niños: piden con la pantalla y comen a su ritmo. Comprobar horario.",
-              "locationQuery": "Genki Sushi Shibuya"
-            },
-            {
               "id": "rest-4-v2-2",
               "name": "Maisen Aoyama Honten",
               "specialty": "Tonkatsu en un antiguo baño público",
               "recommendation": "Cerca de Omotesando, buena parada de merienda o cena temprana. Comprobar horario.",
-              "locationQuery": "Maisen Aoyama Honten Tonkatsu"
+              "locationQuery": "Maisen Aoyama Honten Tonkatsu",
+              "meal": "comida",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Puede haber cola al mediodía; probar llegar antes de las 12:00 o por la tarde.",
+              "price": "¥2.000-3.000",
+              "suggestedTime": "13:30",
+              "verify": true
             },
             {
-              "id": "rest-4-v2-3",
-              "name": "Tsurutontan Roppongi",
-              "specialty": "Udon en cuencos enormes",
-              "recommendation": "Para la cena de Nochebuena en Roppongi; reservar. Comprobar horario.",
-              "locationQuery": "Tsurutontan Roppongi"
+              "id": "rest-1224-r1",
+              "name": "AFURI Harajuku",
+              "specialty": "Ramen ligero de yuzu",
+              "recommendation": "Ramen suave de caldo claro con yuzu, abierto todos los días, incluso festivos, 10:00-23:00. Sin reserva y no fumadores. Valoración moderada (Tabelog 3.24), pero rápido y cerca del santuario Meiji.",
+              "locationQuery": "AFURI Harajuku",
+              "meal": "comida",
+              "price": "¥1.000-1.999",
+              "suggestedTime": "13:30"
+            },
+            {
+              "id": "rest-1224-r4",
+              "name": "Mizuho (Harajuku)",
+              "specialty": "Daifuku tradicional",
+              "recommendation": "Tienda de dulces japoneses de Harajuku con 3.79 en Tabelog, especialidad daifuku. Para llevar y comer en la calle. Alternativa menos tópica que los crepes de Takeshita.",
+              "locationQuery": "Mizuho daifuku Harajuku",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥300-1.000",
+              "suggestedTime": "15:00",
+              "verify": true
+            },
+            {
+              "id": "rest-1224-r5",
+              "name": "HIGASHIYA man",
+              "specialty": "Bollos al vapor y dulces",
+              "recommendation": "Dulce tradicional moderno en Omotesando (Tabelog 3.70); cierra los martes, así que abre el 24. Va bien al pasear por Omotesando a las 16:45.",
+              "locationQuery": "HIGASHIYA man Omotesando",
+              "meal": "merienda",
+              "price": "¥500-1.000",
+              "suggestedTime": "16:45",
+              "verify": true
+            },
+            {
+              "id": "rest-1224-r2",
+              "name": "Nagasaka Sarashina Nunoya Tahei Azabu Sohonten",
+              "specialty": "Soba sarashina histórico (1789)",
+              "recommendation": "Casa histórica de soba blanco de Azabu-Juban, abierto diario 11:00-21:00 incluso domingos según Bento. Soba fría y tempura; los niños comen soba y tempura sin problema. Menú completo ~¥3.500. Para Nochebuena reservar por teléfono.",
+              "locationQuery": "Nagasaka Sarashina Nunoya Tahei Azabu Sohonten",
+              "meal": "cena",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Llamar por teléfono o a través del conserje; no hay reserva online verificada.",
+              "price": "¥2.500-4.000",
+              "suggestedTime": "20:15"
+            },
+            {
+              "id": "rest-1224-r3",
+              "name": "Tonkatsu Nishiazabu Butagumi",
+              "specialty": "Tonkatsu de cerdo premium",
+              "recommendation": "Tonkatsu de cerdos seleccionados en Nishi-Azabu. Horario Mar-Dom 11:30-15:00 y 18:00-22:00 (último pedido 21:00); cierra lunes, abre el 24 (jueves). Reserva imprescindible en Nochebuena; llegar de la Torre de Tokio en taxi puede ir justo para el último pedido.",
+              "locationQuery": "Tonkatsu Nishiazabu Butagumi",
+              "meal": "cena",
+              "reservation": "required",
+              "reserveHow": "Reserva por Gurunavi/teléfono; reservar ya.",
+              "price": "¥3.000-5.000",
+              "suggestedTime": "20:00"
             }
           ],
           "planNote": "Ruta en una sola dirección, sin volver atrás: Shibuya por la mañana, Harajuku por la tarde y Roppongi al anochecer. Reservad la cena de Nochebuena con antelación y las entradas de Shibuya Sky. Si el día pesa, lo recortable es Harry Potter Shop y Kiddy Land.",
@@ -1345,25 +1447,64 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-5-1",
-              "name": "Utsunomiya Minmin (Gyozakai)",
-              "specialty": "Gyozas de Utsunomiya",
-              "recommendation": "La capital japonesa del gyoza. Pedir variados al vapor, fritos y a la plancha.",
-              "locationQuery": "Utsunomiya Minmin Station"
+              "id": "rest-1225-r1",
+              "name": "Nikko Yubamaki ZEN",
+              "specialty": "Yuba y cocina de tofu de Nikko",
+              "recommendation": "El mejor valorado de Nikko en su categoría (Tabelog 3.49). Comida 11:00-15:00 (último pedido 14:30), cierra los martes, abre el viernes 25. Menús desde ¥2.000. Los niños pueden comer yuba frita o arroz; la cena es solo con reserva.",
+              "locationQuery": "Nikko Yubamaki ZEN Nikko",
+              "meal": "comida",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Teléfono 0288-53-3470 (los asientos se pueden reservar).",
+              "price": "¥2.000-3.500",
+              "suggestedTime": "12:30"
             },
             {
               "id": "rest-5-2",
               "name": "Hippari Dako Nikko",
               "specialty": "Soba & Noodles",
               "recommendation": "Local acogedor famoso entre viajeros cerca de Shinkyo Bridge.",
-              "locationQuery": "Hippari Dako Nikko"
+              "locationQuery": "Hippari Dako Nikko",
+              "meal": "comida",
+              "price": "¥1.000-1.500",
+              "suggestedTime": "12:00",
+              "verify": true
             },
             {
-              "id": "rest-5-v2-4",
-              "name": "Yuba en el pueblo de Nikko",
-              "specialty": "Yuba (nata de soja), especialidad de Nikko",
-              "recommendation": "Pedid un set de yuba para probarla. Comprobar horario.",
-              "locationQuery": "Nikko yuba restaurant Nikko"
+              "id": "rest-1225-r2",
+              "name": "Hongu Cafe",
+              "specialty": "Café con dulces japoneses",
+              "recommendation": "Café junto a la entrada de la zona de templos (Tabelog 3.39). Pudin de matcha ¥550 y dumplings de artemisa ¥500; sopa de almejas en pan ¥1.200 si hay hambre. Cierra los jueves, abre el viernes.",
+              "locationQuery": "Hongu Cafe Nikko",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥1.000-1.999",
+              "suggestedTime": "14:15",
+              "verify": true
+            },
+            {
+              "id": "rest-1225-r3",
+              "name": "Gyoza Kaikan Honten",
+              "specialty": "Gyoza de Utsunomiya",
+              "recommendation": "Gyozas de Utsunomiya en una casa histórica. Horario Mar-Sáb 17:00-20:00 (último pedido 19:30), acepta reservas; abre el viernes 25. Unos ¥1.500 por persona. Cenar entre 17:00 y 18:15 para el shinkansen de las 19:00.",
+              "locationQuery": "Gyoza Kaikan Utsunomiya Koshido",
+              "meal": "cena",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Teléfono +81 28-663-0947; reservar para las 17:00.",
+              "price": "¥1.200-1.800",
+              "suggestedTime": "17:00"
+            },
+            {
+              "id": "rest-1225-r4",
+              "name": "Orion Gyoza Utsunomiya Ekimae Dori",
+              "specialty": "Gyoza y cocina china casera",
+              "recommendation": "Plan B a unos 150 m de la estación, abierto a diario: comida 11:30-15:00 y cena 17:00-23:00 según fuente de usuarios. Opción segura si el otro está lleno.",
+              "locationQuery": "Orion Gyoza Utsunomiya Ekimae",
+              "meal": "cena",
+              "price": "¥1.500-2.500",
+              "suggestedTime": "17:00",
+              "verify": true
             }
           ],
           "planNote": "Salid temprano: Toshogu abre hacia las 8:00 y cierra en invierno hacia las 16:00. Primero el puente y Toshogu con los tres monos y el gato durmiente, luego Rinno-ji y Taiyu-in, comida de yuba y, si hay luz y no hay hielo, el abismo Kanmangafuchi. Vuelta con gyozas en Utsunomiya.",
@@ -1515,7 +1656,7 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Escaleras de \"Your Name\" (Your Name Stairs / Kimi no Na wa)",
               "locationQuery": "Your Name Stairs Suga Shrine Yotsuya",
               "type": "sights",
-              "suggestedTime": "16:00",
+              "suggestedTime": "15:40",
               "learnInfo": {
                 "title": "Escaleras de «Your Name»",
                 "subtitle": "Yotsuya",
@@ -1606,14 +1747,14 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "19:00"
+              "suggestedTime": "20:15"
             },
             {
               "id": "act-7-10",
               "title": "Shinjuku Golden-Gai (solo paseo, hay bares para adultos)",
               "locationQuery": "Shinjuku Golden Gai",
               "type": "sights",
-              "suggestedTime": "20:00",
+              "suggestedTime": "20:45",
               "learnInfo": {
                 "title": "Golden Gai",
                 "subtitle": "Shinjuku",
@@ -1648,45 +1789,82 @@ export const TRIP_DATA: TripItinerary = {
               "name": "Curry Bondy Jinbocho",
               "specialty": "Curry Japonés Tradicional",
               "recommendation": "Famosísimo curry al estilo japonés servido con patatas cocidas con mantequilla.",
-              "locationQuery": "Curry Bondy Jinbocho"
+              "locationQuery": "Curry Bondy Jinbocho",
+              "meal": "comida",
+              "top": true,
+              "price": "¥1.700-2.200",
+              "suggestedTime": "12:45"
             },
             {
               "id": "rest-7-2",
               "name": "Udon Maruka",
               "specialty": "Sanuki Udon",
               "recommendation": "Considerado uno de los mejores restaurantes de udon artesanal de todo Tokio.",
-              "locationQuery": "Udon Maruka Jinbocho"
+              "locationQuery": "Udon Maruka Jinbocho",
+              "meal": "comida",
+              "suggestedTime": "12:45"
+            },
+            {
+              "id": "rest-1226-r1",
+              "name": "Kanda Matsuya",
+              "specialty": "Soba clásico de Kanda",
+              "recommendation": "Soba artesana de casa antigua. Sábado cierra a las 19:30 (último pedido 19:00) y los domingos cierra, así que va el 26 y no el 27. A unos 15 min a pie o un par de paradas de metro.",
+              "locationQuery": "Kanda Matsuya Kanda Sudacho",
+              "meal": "comida",
+              "price": "¥1.000-2.000",
+              "suggestedTime": "12:45"
+            },
+            {
+              "id": "rest-1226-r2",
+              "name": "Taiyaki Wakaba",
+              "specialty": "Taiyaki tradicional",
+              "recommendation": "Taiyaki clásico de Yotsuya (Tabelog 3.79), a unos 4 min a pie de la estación. Se agota; ir pronto por la tarde. Suele haber cola.",
+              "locationQuery": "Taiyaki Wakaba Yotsuya",
+              "meal": "merienda",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Tabelog indica teléfono 03-3351-4396; si no, cola.",
+              "price": "¥200-500",
+              "suggestedTime": "16:20",
+              "verify": true
+            },
+            {
+              "id": "rest-1226-r3",
+              "name": "Saboru (Jimbocho)",
+              "specialty": "Kissaten clásico",
+              "recommendation": "Kissaten histórico de Jimbocho: 11:00-19:30, cierra domingos. Ojo: en kissaten antiguos puede haber humo; comprobar al entrar. Mejor para adultos.",
+              "locationQuery": "Saboru Jimbocho",
+              "meal": "merienda",
+              "price": "¥800-1.500",
+              "kidFriendly": false,
+              "suggestedTime": "16:20"
             },
             {
               "id": "rest-7-3",
               "name": "Tempura Shinjuku Tsunahachi Souhonten",
               "specialty": "Tempura Tradicional",
               "recommendation": "Famoso restaurante de tempura crujiente artesanal desde 1924.",
-              "locationQuery": "Tempura Tsunahachi Shinjuku"
+              "locationQuery": "Tempura Tsunahachi Shinjuku",
+              "meal": "cena",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Reservar por teléfono para ~19:00.",
+              "price": "¥2.500-4.000",
+              "suggestedTime": "19:00",
+              "verify": true
             },
             {
-              "id": "rest-7-4",
-              "name": "YAKITORI Torikizoku Shinjuku Yasukuni Dori",
-              "specialty": "Izakaya & Brochetas Yakitori",
-              "recommendation": "Taberna japonesa tradicional con brochetas de pollo al carbón.",
-              "locationQuery": "YAKITORI Torikizoku Shinjuku Yasukuni Dori"
-            },
-            {
-              "id": "rest-7-5",
-              "name": "Gyopao Gyoza Shinjuku",
-              "specialty": "Gyoza & Asian Craft Beer",
-              "recommendation": "Gyozas jugosas estilo xiao long bao muy populares en Shinjuku.",
-              "locationQuery": "Gyopao Gyoza Shinjuku"
-            },
-            {
-              "id": "rest-7-6",
-              "name": "Café La Bohème Shinjuku Gyoen",
-              "specialty": "Cafetería & Gastronomía",
-              "recommendation": "Escenario emblemático que inspiró la cafetería donde trabaja Taki en 'Your Name'.",
-              "locationQuery": "Cafe La Boheme Shinjuku Gyoen"
+              "id": "rest-1226-r4",
+              "name": "Sangokuichi Nishiguchi",
+              "specialty": "Udon casero",
+              "recommendation": "Udon casero en Shinjuku oeste, Lun-Sáb 11:00-22:00 (último pedido 21:30); cierra domingos y festivos, así que abre el sábado 26. Niños bienvenidos, mesas muy juntas. Plan B sencillo y barato.",
+              "locationQuery": "Sangokuichi Nishiguchi Shinjuku",
+              "meal": "cena",
+              "price": "¥1.000-1.500",
+              "suggestedTime": "19:00"
             }
           ],
-          "planNote": "Intercambiado con el 27: Jimbocho cierra muchas librerías los domingos, y los Jardines Este del Palacio abren sábado y domingo (cierran lunes y viernes). Recortable si el día pesa: Yasukuni o Yotsuya. Entra directo en metro a Otemachi, sin pasar por Tokyo Station (la veréis el 13).",
+          "planNote": "Intercambiado con el 27: Jimbocho cierra muchas librerías los domingos, y los Jardines Este del Palacio abren sábado y domingo (cierran lunes y viernes). Recortable si el día pesa: Yasukuni o Yotsuya. Entra directo en metro a Otemachi, sin pasar por Tokyo Station (la veréis el 13). Horario orientativo: Palacio 9:00, Yasukuni 11:45, comida en Jimbocho hacia las 12:45, Yotsuya a las 15:15, merienda hacia las 16:20, mirador del Ayuntamiento 17:15, Godzilla a las 18:00 (ruge cada hora), cena en Shinjuku hacia las 19:00 y paseo por Omoide Yokochō y Golden-Gai después de las 20:15.",
           "planB": "Con lluvia: más tiempo en las librerías de Jimbocho (cubiertas) y en Shinjuku; Yotsuya se deja para otro momento."
         },
         {
@@ -1979,39 +2157,92 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-6-1",
-              "name": "Kanda Matsuya",
-              "specialty": "Soba & Tempura Tradicional",
-              "recommendation": "Restaurante histórico cerca de Akihabara especializado en fideos de trigo sarraceno.",
-              "locationQuery": "Kanda Matsuya Tokyo"
+              "id": "rest-1227-r1",
+              "name": "Asakusa Kagetsudo Honten",
+              "specialty": "Melon pan jumbo",
+              "recommendation": "Melon pan jumbo (~¥300), recién hecho; solo efectivo. Abre 9:00 según una fuente de usuarios. Ideal para desayunar tras Sensō-ji.",
+              "locationQuery": "Asakusa Kagetsudo Honten",
+              "meal": "desayuno",
+              "top": true,
+              "price": "¥300-600",
+              "suggestedTime": "09:30",
+              "verify": true
             },
             {
-              "id": "rest-6-2",
-              "name": "Asakusa Unatoto",
-              "specialty": "Unadon (Anguila a la parrilla sobre arroz)",
-              "recommendation": "Anguila deliciosa y asequible cerca de Sensō-ji.",
-              "locationQuery": "Unatoto Asakusa"
+              "id": "rest-1227-r2",
+              "name": "Ponta Honke",
+              "specialty": "Tonkatsu clásico (1905)",
+              "recommendation": "Tonkatsu clásico de 1905. Comida 11:00-14:00 los domingos; cierra los lunes. Los niños comen tonkatsu sin problema.",
+              "locationQuery": "Ponta Honke Ueno",
+              "meal": "comida",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Puede haber cola; llegar antes de las 12:00.",
+              "price": "¥2.500-4.000",
+              "suggestedTime": "12:30"
             },
             {
-              "id": "rest-6-3",
-              "name": "Maidreamin Akihabara",
-              "specialty": "Maid Cafe Experiencia Temática",
-              "recommendation": "Vivencia icónica de la cultura otaku con tortillas dibujadas.",
-              "locationQuery": "Maidreamin Akihabara"
+              "id": "rest-1227-r3",
+              "name": "Unagi Kappo Izuei (Ueno Park)",
+              "specialty": "Anguila a la parrilla",
+              "recommendation": "Casa de anguila de unos 300 años. El domingo abre 11:00-20:00; cierra lunes. Unaju para adultos, arroz y otros platos para niños.",
+              "locationQuery": "Izuei Ueno Park unagi",
+              "meal": "comida",
+              "reservation": "recommended",
+              "reserveHow": "Reservar para evitar espera.",
+              "price": "¥3.000-5.000",
+              "suggestedTime": "12:30"
             },
             {
-              "id": "rest-7-v2-7",
-              "name": "Daikokuya Tempura Asakusa",
-              "specialty": "Tempura de gambas sobre arroz (tendon)",
-              "recommendation": "Clásico de Asakusa con cola larga; ir pronto. Comprobar horario.",
-              "locationQuery": "Daikokuya Tempura Asakusa"
+              "id": "rest-1227-r4",
+              "name": "Anmitsu Mihashi (Ueno Main Store)",
+              "specialty": "Anmitsu y oshiruko",
+              "recommendation": "Anmitsu y oshiruko; abierto 10:30-21:00 (último pedido 20:30), sin cierre fijo. Unos ¥1.000.",
+              "locationQuery": "Anmitsu Mihashi Ueno Main Store",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥1.000",
+              "suggestedTime": "14:30"
             },
             {
               "id": "rest-7-v2-8",
               "name": "Ameyoko (comida callejera)",
               "specialty": "Brochetas, frutas y mariscos",
               "recommendation": "Para picar mientras recorréis la calle. Comprobar qué puestos abren.",
-              "locationQuery": "Ameyoko Ueno street food"
+              "locationQuery": "Ameyoko Ueno street food",
+              "meal": "merienda"
+            },
+            {
+              "id": "rest-1227-r5",
+              "name": "Usagiya",
+              "specialty": "Dorayaki",
+              "recommendation": "Dorayaki clásico; 9:00-18:00, cierra los miércoles (el 27 es domingo, abre). Sin sitio para sentarse y solo efectivo.",
+              "locationQuery": "Usagiya Ueno dorayaki",
+              "meal": "merienda",
+              "price": "¥300-1.000",
+              "suggestedTime": "16:00"
+            },
+            {
+              "id": "rest-1227-r6",
+              "name": "Sekai no Yamachan Akihabara Showa-dori",
+              "specialty": "Alitas de pollo estilo Nagoya",
+              "recommendation": "Izakaya casual de alitas (tebasaki) de Nagoya, en el sótano. Domingo 17:00-23:00. Es un izakaya con alcohol; comprobar con los niños.",
+              "locationQuery": "Sekai no Yamachan Akihabara Showadori",
+              "meal": "cena",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Reserva por byFood o teléfono.",
+              "price": "¥2.000-3.500",
+              "kidFriendly": false,
+              "suggestedTime": "19:00"
+            },
+            {
+              "id": "rest-6-3",
+              "name": "Maidreamin Akihabara",
+              "specialty": "Maid Cafe Experiencia Temática",
+              "recommendation": "Vivencia icónica de la cultura otaku con tortillas dibujadas. Lo habéis elegido vosotros: id sin prisa y reservad o llegad pronto, porque en fin de semana suele haber espera.",
+              "locationQuery": "Maidreamin Akihabara",
+              "meal": "merienda"
             }
           ],
           "planNote": "Cerráis el día en Akihabara, a unos 10 min andando del hotel. El lunes el tren sale a las 8:30 de Shinjuku: no os alarguéis demasiado. Los domingos suelen cortar al tráfico la avenida Chuo-dori por la tarde (comprobar). Kappabashi cierra casi todo en domingo, por eso no está en el plan.",
@@ -2113,19 +2344,22 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "12:45"
             },
             {
               "id": "act-8-2",
               "title": "Santuario Yama",
               "locationQuery": "Yama Shrine Kawaguchiko",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "13:05"
             },
             {
               "id": "act-8-3",
               "title": "Santuario Homi",
               "locationQuery": "Homi Shrine Kawaguchiko",
-              "type": "sights"
+              "type": "sights",
+              "suggestedTime": "13:20"
             },
             {
               "id": "act-8-4",
@@ -2148,7 +2382,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "13:50"
             },
             {
               "id": "act-8-5",
@@ -2171,7 +2406,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "14:45"
             },
             {
               "id": "act-8-6",
@@ -2194,7 +2430,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "15:45"
             },
             {
               "id": "act-8-7",
@@ -2217,7 +2454,8 @@ export const TRIP_DATA: TripItinerary = {
                     "type": "funFact"
                   }
                 ]
-              }
+              },
+              "suggestedTime": "16:30"
             }
           ],
           "shops": [
@@ -2245,7 +2483,7 @@ export const TRIP_DATA: TripItinerary = {
               "locationQuery": "Oishi Park Cafe Kawaguchiko"
             }
           ],
-          "planNote": "Día tranquilo de llegada: Shinjuku 8:30 → Otsuki 9:35 → Fujikyu hasta Kawaguchiko. Dejad las maletas en el hotel si aún no se puede entrar y comed houtou antes de pasear por el lago."
+          "planNote": "Día tranquilo de llegada: Shinjuku 8:30 → Otsuki 9:35 → Fujikyu hasta Kawaguchiko. Dejad las maletas en el hotel si aún no se puede entrar y comed houtou antes de pasear por el lago. Horario orientativo: llegada a Kawaguchiko hacia las 11:00, comida de houtou hacia las 11:30, santuarios y Torii del Cielo desde las 12:45, cascada Haha-no-Shirataki a las 14:45, parque Nagasaki a las 15:45 y parque Oishi al atardecer (hacia las 16:30), con el Fuji de frente."
         },
         {
           "dayIndex": 9,

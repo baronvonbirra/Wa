@@ -843,17 +843,56 @@ export const ItineraryModule: React.FC = () => {
                         className="pt-2 flex items-start justify-between gap-3"
                       >
                         <div className="space-y-0.5">
-                          <div className="flex items-center gap-2">
+                          <div className="flex flex-wrap items-center gap-1.5">
+                            {rest.meal && (
+                              <span className="text-[10px] font-black uppercase bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-2 py-0.5 rounded-full">
+                                {rest.meal}{rest.suggestedTime ? ` ~${rest.suggestedTime}` : ''}
+                              </span>
+                            )}
                             <span className="text-xs font-black text-slate-900 dark:text-white">
-                              {rest.name}
+                              {rest.top ? '⭐ ' : ''}{rest.name}
                             </span>
                             <span className="text-[10px] font-black uppercase bg-amber-50 dark:bg-amber-950 text-amber-700 dark:text-amber-300 px-2 py-0.5 rounded-full border border-amber-200 dark:border-amber-900">
                               {rest.specialty}
                             </span>
                           </div>
+                          {(rest.reservation === 'required' || rest.reservation === 'recommended' || rest.price || rest.kidFriendly === false || rest.verify) && (
+                            <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
+                              {rest.reservation === 'required' && (
+                                <span className="text-[10px] font-black bg-rose-50 dark:bg-rose-950 text-rose-700 dark:text-rose-300 px-2 py-0.5 rounded-full border border-rose-200 dark:border-rose-900">
+                                  Reserva obligatoria
+                                </span>
+                              )}
+                              {rest.reservation === 'recommended' && (
+                                <span className="text-[10px] font-black bg-orange-50 dark:bg-orange-950 text-orange-700 dark:text-orange-300 px-2 py-0.5 rounded-full border border-orange-200 dark:border-orange-900">
+                                  Reserva recomendada
+                                </span>
+                              )}
+                              {rest.price && (
+                                <span className="text-[10px] font-black bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300 px-2 py-0.5 rounded-full border border-slate-200 dark:border-slate-700">
+                                  {rest.price} p.p.
+                                </span>
+                              )}
+                              {rest.kidFriendly === false && (
+                                <span className="text-[10px] font-black bg-slate-100 dark:bg-slate-900 text-slate-600 dark:text-slate-300 px-2 py-0.5 rounded-full border border-slate-200 dark:border-slate-700">
+                                  Mejor sin niños
+                                </span>
+                              )}
+                              {rest.verify && (
+                                <span className="text-[10px] font-black bg-yellow-50 dark:bg-yellow-950 text-yellow-700 dark:text-yellow-300 px-2 py-0.5 rounded-full border border-yellow-200 dark:border-yellow-900">
+                                  Confirmar horario
+                                </span>
+                              )}
+                            </div>
+                          )}
                           {rest.recommendation && (
                             <p className="text-xs text-slate-600 dark:text-slate-400 font-medium leading-relaxed">
                               💡 {rest.recommendation}
+                            </p>
+                          )}
+                          {rest.reserveHow && (
+                            <p className="text-[11px] text-slate-500 dark:text-slate-400 font-bold leading-relaxed">
+                              🗓️ {rest.reserveHow}
                             </p>
                           )}
                         </div>
