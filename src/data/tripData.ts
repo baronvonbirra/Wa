@@ -1111,7 +1111,7 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "16:45"
+              "suggestedTime": "16:30"
             },
             {
               "id": "act-4-6",
@@ -1135,7 +1135,7 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "17:30"
+              "suggestedTime": "20:00"
             },
             {
               "id": "act-4-14",
@@ -1163,7 +1163,7 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "20:15"
+              "suggestedTime": "21:00"
             }
           ],
           "shops": [
@@ -1267,21 +1267,21 @@ export const TRIP_DATA: TripItinerary = {
             },
             {
               "id": "rest-1224-booked",
-              "name": "Yakitori Shouchan Roppongi",
-              "specialty": "Yakitori al carbón (binchotan)",
-              "recommendation": "CENA DE NOCHEBUENA YA RESERVADA para 4, jueves 18:30. Yakitori de brochetas variadas con cerveza en el 5.º piso del Coco Roppongi Building (junto a la salida 5 del metro de Roppongi, 3-11-10 Roppongi). Precio medio de unos ¥4.500–5.000 por persona, con cargo de mesa de ¥770 si no es menú cerrado. Ojo con los niños: Tabelog indica que no admite menores y permiten fumar tabaco calentado en todas las mesas. Llamad al 03-5843-1222 para confirmar que a las 18:30 podéis entrar con James y Lily y pedid mesa sin humo si se puede.",
-              "locationQuery": "Yakitori Shouchan Roppongi Coco Roppongi Building",
+              "name": "Maruyama (てしごと料理 まる山)",
+              "specialty": "Cocina japonesa casera, pescado y tofu",
+              "recommendation": "CENA DE NOCHEBUENA YA RESERVADA para 4, jueves 24 dic a las 18:00. Cocina japonesa casera con foco en el pescado, y platos de tofu y verduras. Minami-Aoyama 2-14-15 (edificio Igarashi, planta baja), a 2 min de la estación de Gaienmae (línea Ginza, salida 4A). Cena de 17:30 a 22:00 (último pedido 21:00) de lunes a viernes; cierra sábados, domingos y festivos. Precio de unos ¥8.000–15.000 por persona más 10% de cargo de mesa. Con niños os dan una sala privada: es tranquilo, pero piden no hacer ruido. Reserva por teléfono (050-5596-2273). Para tu mujer vegetariana no hay información publicada: avisad por teléfono (sin carne ni pescado, el dashi no importa).",
+              "locationQuery": "Teshigoto Ryori Maruyama Minamiaoyama 2-14-15 Minato City Tokyo",
               "meal": "cena",
               "top": true,
               "booked": true,
               "reservation": "required",
-              "reserveHow": "Reservado para 4 a las 18:30. Teléfono del local: 03-5843-1222.",
-              "price": "¥4.500-5.000",
-              "suggestedTime": "18:30",
+              "reserveHow": "Reservado para 4 a las 18:00. Teléfono: 050-5596-2273.",
+              "price": "¥8.000-15.000",
+              "suggestedTime": "18:00",
               "verify": true
             }
           ],
-          "planNote": "Ruta en una sola dirección, sin volver atrás: Shibuya por la mañana, Harajuku por la tarde y Roppongi al anochecer. Cena de Nochebuena ya reservada a las 18:30 en Yakitori Shouchan (Roppongi), así que Roppongi Hills y sus luces van antes de cenar (17:30) y la Torre de Tokio después (20:15). Reservad también las entradas de Shibuya Sky. Si el día pesa, lo recortable es Harry Potter Shop y Kiddy Land.",
+          "planNote": "Ruta en una sola dirección, sin volver atrás: Shibuya por la mañana, Harajuku por la tarde y Roppongi al anochecer. Cena de Nochebuena ya reservada a las 18:00 en Maruyama (Aoyama, cerca de Gaienmae), así que cerráis Omotesandō hacia las 16:30 y cenáis antes de ver las luces de Roppongi Hills (hacia las 20:00, con la iluminación hasta el 25 dic). La Torre de Tokio a las 21:00 es opcional si los niños aguantan: comprobad su horario ese día y volved al hotel de Asakusabashi en metro. Reservad también las entradas de Shibuya Sky. Si el día pesa, lo recortable es Harry Potter Shop y Kiddy Land.",
           "planB": "Si llueve: más tiempo dentro de Shibuya PARCO y Shibuya Sky (reservada), y en Roppongi Hills las galerías cubiertas."
         },
         {
@@ -5101,18 +5101,74 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-18-1",
-              "name": "Takoyaki Wanaka Dotonbori",
-              "specialty": "Takoyaki (Bolas de pulpo)",
-              "recommendation": "El takoyaki más famoso y crujiente de Osaka.",
-              "locationQuery": "Takoyaki Wanaka Dotonbori"
+              "id": "rest-0107-r1",
+              "name": "Trattoria & Pizzeria BEATO",
+              "specialty": "Pizza y pasta italiana local",
+              "recommendation": "Trattoria de barrio en Yariyamachi (Tanimachi 4-chome), a pocos minutos del castillo en metro. Menú de comida alrededor de ¥1.000 según la fuente, cómodo para niños (pizza, pasta) y con opciones sin carne ni pescado (pizza margarita, pasta de verduras: inferido). Abre comida L-V y sábado 11:30-14:00; cierra domingos, el jueves 7 ene abre. Vegetariano: Sí (pizza margarita/verduras, inferido).",
+              "locationQuery": "Trattoria & Pizzeria BEATO Yariyamachi Chuo Ward Osaka",
+              "meal": "comida",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Reservar por teléfono o llegar a las 11:30-12:00; a las 13:15 puede estar al final del servicio (cocina hasta ~14:00).",
+              "price": "¥1.000-1.500 (comida)",
+              "suggestedTime": "13:15"
             },
             {
-              "id": "rest-18-2",
-              "name": "Kukuru Dotonbori",
-              "specialty": "Takoyaki gigante",
-              "recommendation": "Famoso por el pulpo gigante saliendo de la fachada.",
-              "locationQuery": "Takoyaki Dotonbori Kukuru"
+              "id": "rest-0107-r2",
+              "name": "Unagidokoro Umami",
+              "specialty": "Anguila a la parrilla (unagi)",
+              "recommendation": "Unagi junto al Parque del Castillo (Morinomiya), abierto desde 2023. Comida ~¥3.000; L-V 11:00-14:30 y S-D 11:00-20:30. Opción adulta/cuando haya ganas de algo especial; los niños suelen comer arroz con anguila. No apta para vegetariana (pescado); solo para el resto. Vegetariano: No.",
+              "locationQuery": "Unagidokoro Umami Morinomiya Osaka",
+              "meal": "comida",
+              "reservation": "recommended",
+              "reserveHow": "Sin dato; probar teléfono o llegar a la apertura.",
+              "price": "¥3.000",
+              "suggestedTime": "13:15"
+            },
+            {
+              "id": "rest-0107-r3",
+              "name": "Arabiya Coffee",
+              "specialty": "Kissaten clásico, café y sándwich",
+              "recommendation": "Kissaten histórico a 2 min de Namba (salida 14 del Midosuji), Tabelog 100 Kissaten en 2021, 2022 y 2026. Café, sándwiches y tarta; no fuma. L-V 12:00-18:00 (jueves 7 ene OK). Aprox. ¥1.000-2.000. Ideal antes de Dotonbori. Vegetariano: Sí (café, tarta, sándwich de huevo/verduras según carta).",
+              "locationQuery": "Arabiya Coffee Namba Osaka",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥1.000-1.500",
+              "suggestedTime": "16:30"
+            },
+            {
+              "id": "rest-0107-r4",
+              "name": "Rikuro Ojisan no Mise Namba Honten",
+              "specialty": "Cheesecake japonés recién horneado",
+              "recommendation": "Clásico de Osaka: cheesecake esponjoso recién salido del horno, a pocos pasos del eje Namba. Tabelog 3.52. Para llevar, apto para todos. Sin horarios verificados; suele haber cola corta tras cada hornada. Vegetariano: Sí.",
+              "locationQuery": "Rikuro Ojisan no Mise Namba Main Store Osaka",
+              "meal": "merienda",
+              "price": "¥800-1.000",
+              "suggestedTime": "17:00",
+              "verify": true
+            },
+            {
+              "id": "rest-0107-r5",
+              "name": "Dotonbori Imai Honten",
+              "specialty": "Udon de Osaka, kitsune udon",
+              "recommendation": "Udon clásico de Dotonbori, Tabelog 3.58 (n=2.442): pide el kitsune udon (tofu frito dulce), muy apto para niños y para vegetariana (el dashi no importa). Ambiente tranquilo, no es trampa de turistas pese a la zona. L-M y J-D 11:30-21:30 (última comida 20:45); cierra miércoles; jueves 7 ene abre. Aprox. ¥1.500-2.500. Vegetariano: Sí (kitsune udon, udon simple).",
+              "locationQuery": "Dotonbori Imai Honten Osaka",
+              "meal": "cena",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Reserva disponible (Tabelog/teléfono); sin reserva espera 15-30 min en cena.",
+              "price": "¥1.500-2.500",
+              "suggestedTime": "19:00"
+            },
+            {
+              "id": "rest-0107-r6",
+              "name": "Hozenji Sanpei",
+              "specialty": "Okonomiyaki clásico de Osaka",
+              "recommendation": "Okonomiyaki en la calle de Hozenji (Tabelog 3.48, n=341). Hay cola habitual en cena. Pide el mixto o de verduras/queso; para vegetariana pedir sin carne ni marisco (inferido, preguntar). Fuentes discrepan en el cierre: martes; el jueves 7 ene debería abrir (L-V desde 17:00). Vegetariano: Posible (okonomiyaki sin carne; confirmar).",
+              "locationQuery": "Hozenji Sanpei Dotonbori Osaka",
+              "meal": "cena",
+              "price": "¥1.500-3.000",
+              "suggestedTime": "20:00"
             },
             {
               "id": "rest-18-3",
@@ -5231,18 +5287,54 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
+              "id": "rest-0108-r1",
+              "name": "Lost World Restaurant",
+              "specialty": "Carne y platos internacionales (USJ)",
+              "recommendation": "Menos saturado que Discovery. Con ventanas a la atracción de Jurassic Park; ideal para comer ~13:30-14:00 tras Minion Mayhem (12:30). Ejemplo: bocadillo de cerdo ~¥1.600. Pide por app Universal para saltar parte de la espera. Para vegetariana: opciones limitadas, revisar menú (inferido). Vegetariano: Limitado (confirmar menú en app).",
+              "locationQuery": "Lost World Restaurant Universal Studios Japan",
+              "meal": "comida",
+              "top": true,
+              "price": "¥1.600-2.200",
+              "suggestedTime": "13:30"
+            },
+            {
+              "id": "rest-0108-r2",
+              "name": "Amity Landing Restaurant",
+              "specialty": "Fast food en Amity Village (USJ)",
+              "recommendation": "Comida rápida con muchos asientos y terraza, rápida de servir. Buena para niños pequeños. Para vegetariana: ensaladas/papas; opciones limitadas. En enero hace frío: preferir interior. Vegetariano: Limitado.",
+              "locationQuery": "Amity Landing Restaurant Universal Studios Japan",
+              "meal": "comida",
+              "price": "¥1.500-2.200",
+              "suggestedTime": "13:30"
+            },
+            {
+              "id": "rest-0108-r3",
+              "name": "Snoopy's Backlot Cafe",
+              "specialty": "Tartas y dulces de Snoopy",
+              "recommendation": "Se vacía hacia las 13:30; tartas y bebidas temáticas de Snoopy de temporada. Buena parada tras la comida para los niños. Alternativa: Beverly Hills Boulangerie (tartas grandes). Vegetariano: Sí (dulces).",
+              "locationQuery": "Snoopy's Backlot Cafe Universal Studios Japan",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥800-1.500",
+              "suggestedTime": "14:30"
+            },
+            {
+              "id": "rest-0108-r4",
+              "name": "Fukutarou Honten",
+              "specialty": "Okonomiyaki de Osaka, teppan",
+              "recommendation": "Okonomiyaki de verdad de Sennichimae: Tabelog 3.70 (n=2.867). Ideal para la cena tras USJ: abre viernes desde 17:00 hasta 23:30 (última comida 22:45); no reserva, cola probable pero rápida a las 21:00. Acepta tarjeta y no fuma. Okonomiyaki de verduras o de queso para vegetariana (inferido). ~¥2.000-3.500. Vegetariano: Posible (de verduras/queso; confirmar).",
+              "locationQuery": "Fukutarou Honten Sennichimae Namba Osaka",
+              "meal": "cena",
+              "top": true,
+              "price": "¥2.000-3.500",
+              "suggestedTime": "21:00"
+            },
+            {
               "id": "rest-19-1",
               "name": "Kinopio's Cafe (Toadstool Cafe)",
               "specialty": "Comida Temática Super Mario",
               "recommendation": "Hamburguesa de champiñón y tarta de la Princesa Peach.",
               "locationQuery": "Kinopio's Cafe USJ"
-            },
-            {
-              "id": "rest-19-2",
-              "name": "Osaka Takoyaki Park (CityWalk)",
-              "specialty": "Colección de los mejores Takoyakis de Osaka",
-              "recommendation": "Probar 5 puestos famosos de takoyaki en un solo lugar al salir del parque.",
-              "locationQuery": "Osaka Takoyaki Park"
             }
           ],
           "planNote": "Día completo en USJ con Express Pass 5 y franjas fijas: 10:50 Mario Kart y 11:20 Yoshi (franja de Super Nintendo World 10:50–11:50), 16:00 Villain-Con Minion Blast y 18:30 Flight of the Hippogriff. Minion Mayhem no tiene hora asignada. Antes de las 10:50 hay casi dos horas libres: Wizarding World o Minion Park. Entre las 11:50 y las 16:00 queda margen para comer y atracciones sin cola larga. Tren: Namba → Nishikujo → JR Yumesaki Line hasta Universal City. El Pokémon Café del día 9 está en el Daimaru de Shinsaibashi, junto al hotel."
@@ -5491,11 +5583,58 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
+              "id": "rest-0109-r1",
+              "name": "Usami Tei Matsubaya",
+              "specialty": "Udon de Osaka, kitsune udon",
+              "recommendation": "Cuna del kitsune udon, en Minami-Senba, a unos pasos del hotel. Tabelog 3.66 (n=926). Abre L-S 11:00-18:00, cierra domingos y festivos (sábado 9 ene OK). Solo efectivo, sin reserva, no fuma. Ideal para niños y vegetariana (el dashi no importa). ~¥1.000-1.500. Vegetariano: Sí (kitsune udon).",
+              "locationQuery": "Usami Tei Matsubaya Minamisenba Osaka",
+              "meal": "comida",
+              "top": true,
+              "price": "¥1.000-1.500",
+              "suggestedTime": "12:30"
+            },
+            {
+              "id": "rest-0109-r2",
+              "name": "Chitose Honten",
+              "specialty": "Udon y niku-sui de Namba",
+              "recommendation": "Udon/soba clásico en Sennichimae, Tabelog 3.72 (n=2.345), 100 Udon WEST 2022 y 2024. Abre 10:30-14:30; cierra martes y viernes (sábado OK). Solo efectivo, sin reserva. Sabor a base de caldo y carne (niku-sui); para vegetariana pedir kitsune/udon simple. Vegetariano: Posible (udon sin carne).",
+              "locationQuery": "Chitose Honten Sennichimae Namba Osaka",
+              "meal": "comida",
+              "price": "¥1.000-1.500",
+              "suggestedTime": "12:00"
+            },
+            {
+              "id": "rest-0109-r3",
+              "name": "Arabiya Coffee",
+              "specialty": "Kissaten clásico de Namba",
+              "recommendation": "Café, tarta y sándwich; Tabelog 3.67 (n=1.129). Sábado 10:00-19:00, no fuma. ~¥1.000-1.500. Parada tranquila tras Nipponbashi o antes de America-mura. Vegetariano: Sí.",
+              "locationQuery": "Arabiya Coffee Namba Osaka",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥1.000-1.500",
+              "suggestedTime": "13:30"
+            },
+            {
+              "id": "rest-0109-r4",
+              "name": "Sekai no Yamachan Sennichimae",
+              "specialty": "Alitas de pollo picantes estilo Nagoya",
+              "recommendation": "Alitas estilo Nagoya, 3 min de Namba. Sábado abre 12:00-24:00. Ambiente izakaya, quizás con zona de fumadores (información antigua): pedir mesa en no fumadores. Para niños pedir sin picante; vegetariana: pocas opciones. ~¥2.000-3.000. Vegetariano: Poco (ensaladas, patatas).",
+              "locationQuery": "Sekai no Yamachan Sennichimae Namba Osaka",
+              "meal": "merienda",
+              "price": "¥2.000-3.000",
+              "kidFriendly": false
+            },
+            {
               "id": "rest-20-1",
               "name": "Kushikatsu Daruma Shinsekai",
               "specialty": "Kushikatsu (Brochetas empanadas fritas)",
-              "recommendation": "Icono de Shinsekai. Recordar la regla de oro: ¡No mochar la salsa dos veces!",
-              "locationQuery": "Kushikatsu Daruma Shinsekai"
+              "recommendation": "Icono de Shinsekai. Recordar la regla de oro: ¡No mochar la salsa dos veces! Vegetariano: Sí (verduras, queso).",
+              "locationQuery": "Kushikatsu Daruma Shinsekai",
+              "meal": "cena",
+              "top": true,
+              "price": "¥1.500-3.000",
+              "suggestedTime": "18:30",
+              "verify": true
             },
             {
               "id": "rest-20-2",
@@ -5503,13 +5642,6 @@ export const TRIP_DATA: TripItinerary = {
               "specialty": "Omurice (Arroz envuelto en tortilla suave)",
               "recommendation": "El restaurante donde se inventó el Omurice en Japón.",
               "locationQuery": "Hokkyokusei Shinsaibashi"
-            },
-            {
-              "id": "rest-20-3",
-              "name": "Kōgaryū Amerika-mura",
-              "specialty": "Takoyaki estilo moderno",
-              "recommendation": "Probar el takoyaki cubierto con salsa cebolleta y mayonesa.",
-              "locationQuery": "Kogaryu Amerikamura"
             }
           ],
           "planNote": "Reserva en el Pokémon Café a las 16:10 (llegar a las 16:00). Mañana de Kuromon y Nipponbashi, tarde en Amerikamura y Shinsaibashi, café, y noche en Shinsekai con kushikatsu. Quitados Namba Walk y el mercado de America-mura.",
@@ -5815,11 +5947,47 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
+              "id": "rest-0110-r1",
+              "name": "Nair's Restaurant",
+              "specialty": "Curry indio de Kerala (clásico 1949)",
+              "recommendation": "Clásico de Ginza pegado al Kabuki-za (Higashi-Ginza, salida A2). El curry 'Murugi' lleva pollo, así que la persona vegetariana debe pedir un curry de verduras/dal (preguntar, no está confirmado en la fuente). Abre el domingo, pero cierra los martes y el domingo cierra a las 20:30. Unos ¥1.500-2.800 por persona. Vegetariano: Posible: curry indio, preguntar por verduras/dal sin carne.",
+              "locationQuery": "Nair's Restaurant Ginza Tokyo",
+              "meal": "comida",
+              "top": true,
+              "price": "¥1.500-2.800",
+              "suggestedTime": "12:00"
+            },
+            {
+              "id": "rest-0110-r3",
+              "name": "Nakajima no Ochaya (Hamarikyu Gardens)",
+              "specialty": "Matcha y wagashi en casa de té",
+              "recommendation": "Casa de té sobre el estanque del jardín Hamarikyu: matcha espumoso con dulce japonés (~¥1.000). Abre 9:00-16:45, último pedido 16:30, así que hay que entrar antes de las 16:30. Entrada al jardín ¥300 adultos, niños de primaria gratis. Vegetariano: Sí: matcha y wagashi de anko, sin carne ni pescado.",
+              "locationQuery": "Nakajima no Ochaya Hamarikyu Gardens Tokyo",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥1.000",
+              "suggestedTime": "16:00"
+            },
+            {
+              "id": "rest-0110-r2",
+              "name": "Ginza Bairin Honten",
+              "specialty": "Tonkatsu clásico de Ginza",
+              "recommendation": "Tonkatsu histórico, abre todos los días 11:30-20:45, también domingo. Pedir el hirekatsu o el katsudon especial; los niños se lo comen sin problema. Está a ~10 min a pie del Kabuki-za, algo más lejos que Nair's. Vegetariano: Posible: poco. Fritos de verdura o set de verduras sin carne no confirmados; preguntar.",
+              "locationQuery": "Ginza Bairin Honten Ginza Tokyo",
+              "meal": "merienda",
+              "price": "¥300-900",
+              "suggestedTime": "15:00"
+            },
+            {
               "id": "rest-21-1",
               "name": "Tsukishima Monja Moheji Honten",
               "specialty": "Monjayaki de Tsukishima",
-              "recommendation": "Plato típico crujiente a la plancha de la bahía de Tokio.",
-              "locationQuery": "Tsukishima Monja Moheji Honten"
+              "recommendation": "Plato típico crujiente a la plancha de la bahía de Tokio. Vegetariano: Posible: monja de verduras/queso/maíz; la masa lleva dashi, no importa. Evitar mentaiko y panceta.",
+              "locationQuery": "Tsukishima Monja Moheji Honten",
+              "meal": "cena",
+              "top": true,
+              "price": "¥2.500-3.500",
+              "suggestedTime": "18:00"
             },
             {
               "id": "rest-21-2",
@@ -5950,18 +6118,79 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
+              "id": "rest-0111-r1",
+              "name": "Sarashina Sohonten Kitaguchi",
+              "specialty": "Soba artesano de barrio",
+              "recommendation": "Soba tradicional a 4 min a pie de la salida norte de Nakano, abre 10:45-20:30 y no se fuma. Pedir zaru soba y tempura de verduras; los niños comen soba y tenpura sin problema. Cierra algunos días sin avisar, comprobar el festivo. Vegetariano: Posible: zaru soba, tempura de verduras (el caldo lleva dashi, no importa).",
+              "locationQuery": "Sarashina Sohonten Nakano Kitaguchi Tokyo",
+              "meal": "comida",
+              "top": true,
+              "price": "¥1.000-2.000",
+              "suggestedTime": "12:00",
+              "verify": true
+            },
+            {
+              "id": "rest-0111-r2",
+              "name": "Chuka Soba Aoba Nakano Honten",
+              "specialty": "Ramen chuka soba y tsukemen",
+              "recommendation": "Cuna del tsukemen de caldo doble pescado y cerdo, junto a Nakano Broadway (5-58-1 Nakano). Abre 10:30-21:00. Chuka soba básico ¥830. Muy local y barato, pero poco apto para vegetariana. Vegetariano: No: caldo de cerdo y pescado.",
+              "locationQuery": "Chuka Soba Aoba Nakano Honten Tokyo",
+              "meal": "comida",
+              "price": "¥900-1.300",
+              "suggestedTime": "12:00",
+              "verify": true
+            },
+            {
+              "id": "rest-0111-r3",
+              "name": "Daily Chico",
+              "specialty": "Torres de helado en Nakano Broadway",
+              "recommendation": "Clásico de Nakano Broadway, sótano (B1F): helado soft en torre de hasta 8 sabores. Abre 10:00-19:30 (vie-dom hasta 20:00). Plan ideal con niños. Vegetariano: Sí: helado.",
+              "locationQuery": "Daily Chico Nakano Broadway B1F",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥300-800",
+              "suggestedTime": "15:00",
+              "verify": true
+            },
+            {
+              "id": "rest-0111-r4",
+              "name": "Oyakidokoro Refutei",
+              "specialty": "Imagawayaki (pastelitos rellenos)",
+              "recommendation": "Puesto frente a la salida norte de Nakano, abre 11:00-20:00 a diario. Imagawayaki de anko, anko con mochi, crema y boniato, ninguno pasa de ¥200. Barato y rápido. Vegetariano: Sí: anko, crema, queso o boniato (evitar salchicha con mayonesa).",
+              "locationQuery": "Oyakidokoro Refutei Nakano Tokyo",
+              "meal": "merienda",
+              "price": "¥200-600"
+            },
+            {
+              "id": "rest-0111-r5",
+              "name": "Coffee Zingaro",
+              "specialty": "Kissaten retro en Nakano Broadway",
+              "recommendation": "Café de estilo showa de Murakami en la planta 2 de Nakano Broadway: melon float, pudin y pancakes; abre 12:00-19:00 pero cierra martes y miércoles (el lunes festivo abre salvo cierres irregulares). Mejor mirar su Instagram. Vegetariano: Sí: café, melon float, pudin, pancakes.",
+              "locationQuery": "Coffee Zingaro Nakano Broadway 2F",
+              "meal": "merienda",
+              "price": "¥800-1.500",
+              "suggestedTime": "14:30"
+            },
+            {
+              "id": "rest-0111-r6",
+              "name": "Namban Tei Shimokitazawa",
+              "specialty": "Okonomiyaki cuadrado de barrio",
+              "recommendation": "Okonomiyaki en plancha 2 min al suroeste de la estación, 2ª planta, no se fuma y reciben niños y cochecitos. Su okonomiyaki cuadrado va por ¥550-1.200. Tabelog 3.59, la mejor de la zona para la familia. Vegetariano: Sí: okonomiyaki de verduras, queso y aguacate (lleva katsuobushi/dashi, no importa).",
+              "locationQuery": "Namban Tei Shimokitazawa Kitazawa 2-12-3",
+              "meal": "cena",
+              "top": true,
+              "price": "¥2.000-3.500",
+              "suggestedTime": "18:30"
+            },
+            {
               "id": "rest-22-1",
               "name": "Rojiura Curry SAMURAI. Shimokitazawa",
               "specialty": "Soup Curry estilo Hokkaido",
-              "recommendation": "Curry en sopa repleto de verduras frescas crujientes.",
-              "locationQuery": "Rojiura Curry SAMURAI Shimokitazawa"
-            },
-            {
-              "id": "rest-22-2",
-              "name": "Shiro-Hige's Cream Puff Factory",
-              "specialty": "Dulces & Choux de Totoro",
-              "recommendation": "Pasteles con forma de Totoro autorizados oficialmente por Studio Ghibli.",
-              "locationQuery": "Shiro-Hige's Cream Puff Factory Daita"
+              "recommendation": "Curry en sopa repleto de verduras frescas crujientes. Vegetariano: Posible: pedir el curry de verduras, preguntar si el caldo lleva pollo.",
+              "locationQuery": "Rojiura Curry SAMURAI Shimokitazawa",
+              "meal": "cena",
+              "price": "¥1.500-2.200",
+              "suggestedTime": "18:00"
             }
           ],
           "planNote": "Lunes 11 de enero es festivo (Seijin no Hi): Nakano y Shimokitazawa abren, pero habrá más gente. Mandarake de Nakano Broadway abre sobre el mediodía; Shimokitazawa al final de la tarde."
@@ -6149,11 +6378,68 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-24-1",
-              "name": "Tsukiji Kagura",
-              "specialty": "Kaisen Donburi (Bol de marisco y sushi fresco)",
-              "recommendation": "Desayuno / Almuerzo de despedida con atún fresco y erizo de mar.",
-              "locationQuery": "Tsukiji Kagura Tokyo"
+              "id": "rest-0112-r1",
+              "name": "Tsukiji Yamacho",
+              "specialty": "Tamagoyaki a la brocheta",
+              "recommendation": "Tortilla dulce japonesa recién hecha desde 1949, en la calle Namiyoke. Abre ~6:50-15:30 sin cierre semanal conocido, pero sólo efectivo o PayPay. Martes abierto. Comer en la calle, sin sentarse. Vegetariano: Sí: tortilla de huevo (dashi, no importa).",
+              "locationQuery": "Tsukiji Yamacho Tamagoyaki Tsukiji Outer Market",
+              "meal": "desayuno",
+              "top": true,
+              "price": "¥200-600",
+              "suggestedTime": "07:30"
+            },
+            {
+              "id": "rest-0112-r2",
+              "name": "Choseian",
+              "specialty": "Soba con tempura",
+              "recommendation": "Soba tradicional en 4-14-1 Tsukiji: abre lun-vie 7:00-20:00, sábado hasta 15:30, domingo cerrado. Ebiten soba ¥1.950 (tempura de gamba y verduras). Buen desayuno contundente o cena de martes. Vegetariano: Posible: zaru soba y tempura de verduras (la gamba no).",
+              "locationQuery": "Choseian Tsukiji Tokyo soba",
+              "meal": "desayuno",
+              "price": "¥1.500-2.200",
+              "suggestedTime": "07:30"
+            },
+            {
+              "id": "rest-0112-r4",
+              "name": "Shirasuya Umibata Kamakura Hase",
+              "specialty": "Shirasu don y donburis",
+              "recommendation": "A 1 min de la zona de Hase (1-16-24 Hase), 10:00-17:00 (último pedido 16:30), abre todos los días. Shirasu don y otros donburi; ¥1.500 aprox. Es la opción rápida de pescado de Kamakura. Vegetariano: Posible: poco (tendon, oyakodon); preguntar por plato de verdura.",
+              "locationQuery": "Shirasuya Umibata Kamakura Hase",
+              "meal": "comida",
+              "price": "¥1.200-1.800",
+              "suggestedTime": "12:00"
+            },
+            {
+              "id": "rest-0112-r3",
+              "name": "Kamakura Matsubara-an",
+              "specialty": "Soba artesano en casa antigua",
+              "recommendation": "Soba en Yuigahama, entre el Gran Buda y la playa. Abre 11:00-21:30 todos los días, no se fuma, aceptan niños y cochecitos. Pedir soba frío con tempura de verduras y dashimaki. Unos ¥2.500-4.000. Vegetariano: Posible: soba frío, tempura de verduras (preguntar menú vegetariano).",
+              "locationQuery": "Kamakura Matsubara An Yuigahama Kamakura",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥200-700",
+              "suggestedTime": "15:15"
+            },
+            {
+              "id": "rest-0112-r5",
+              "name": "Chikara Mochi-ya",
+              "specialty": "Mochi tradicionales (Tabelog 100)",
+              "recommendation": "Tienda de dulces tradicional en Sakanoshita, en la lista Tabelog 100 de dulces. Gongoro chikara-mochi con anko y daifuku. Abierto 9:00-18:00, cierra los miércoles y el 3er martes (12 ene es 2º martes, abre). Vegetariano: Sí: mochi y anko.",
+              "locationQuery": "Chikara Mochi-ya Sakanoshita Kamakura",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥400-900",
+              "suggestedTime": "14:00"
+            },
+            {
+              "id": "rest-0112-r6",
+              "name": "Rengatei",
+              "specialty": "Yoshoku: omurice (desde 1895)",
+              "recommendation": "Cuna del omurice y del tonkatsu en Ginza (3-5-16 Ginza). Martes abierto 17:30-21:00 (último pedido 20:00). Pedir omurice y hayashi rice; los niños lo adoran. Cierra los domingos. Ginza a 2 paradas de Tsukiji; mejor llegar a las 17:30 si vuelven pronto, si no justo. Vegetariano: Posible: omurice mezclado con huevo; el arroz puede llevar jamón, preguntar. Hay ensalada y fritos de verdura.",
+              "locationQuery": "Rengatei Ginza Tokyo",
+              "meal": "cena",
+              "top": true,
+              "price": "¥2.500-4.000",
+              "suggestedTime": "19:00"
             },
             {
               "id": "rest-24-2",
@@ -6161,20 +6447,6 @@ export const TRIP_DATA: TripItinerary = {
               "specialty": "Tamagoyaki (Tortilla dulce japonesa ensartada)",
               "recommendation": "Brocheta de tortilla caliente por solo 150 yenes recién hecha.",
               "locationQuery": "Yamacho Tsukiji"
-            },
-            {
-              "id": "rest-23-1",
-              "name": "Wasai Yakura Komachidori",
-              "specialty": "Shirasu Don (Arroz con pececillos de Kamakura)",
-              "recommendation": "Especialidad marinera típica de la costa de Kamakura.",
-              "locationQuery": "Wasai Yakura Komachidori Kamakura"
-            },
-            {
-              "id": "rest-23-2",
-              "name": "Kamakura Rokuyata",
-              "specialty": "Kamakura Tofu Hamburger",
-              "recommendation": "Hamburguesas de tofu artesanal deliciosas y ligeras.",
-              "locationQuery": "Kamakura Rokuyata"
             }
           ],
           "planNote": "Tsukiji se pasa a este martes porque el miércoles 13 el mercado cierra (miércoles, domingos y festivos). Desayuno a las 7:30, salida a pie a Shimbashi hacia las 9:45 y JR Yokosuka directo a Kamakura (unos 50 min). Ruta sin ir y venir: Hase-dera, Gran Buda, cruce de Slam Dunk, Komachi y Tsurugaoka, para terminar con el atardecer a las 16:50. Si apretáis, se pierde la playa de Yuigahama.",
@@ -6344,6 +6616,51 @@ export const TRIP_DATA: TripItinerary = {
             }
           ],
           "restaurants": [
+            {
+              "id": "rest-0113-r1",
+              "name": "Tsukiji Hongwanji Cafe Tsumugi",
+              "specialty": "Desayuno japonés en el templo",
+              "recommendation": "Café del templo Tsukiji Hongwanji (3-15-1 Tsukiji), abierto 8:00-17:00; el desayuno termina hacia las 10:30-11:00. Hay un set japonés tradicional ¥750, el desayuno de 18 platillos ¥1.800 (sólo 30 raciones entre semana) y granola japonesa ¥850. Vegetariano: Posible: granola o set sin pescado (el set lleva pescado a la plancha, preguntar).",
+              "locationQuery": "Tsukiji Hongwanji Cafe Tsumugi Tokyo",
+              "meal": "desayuno",
+              "top": true,
+              "price": "¥750-1.800",
+              "suggestedTime": "08:00"
+            },
+            {
+              "id": "rest-0113-r2",
+              "name": "Erick South Yaesu",
+              "specialty": "Curry del sur de la India",
+              "recommendation": "Tabelog 3.66 en Yaechika (subterráneo de Yaesu), junto a Tokyo Station. Curry y thali del sur, ~¥1.000-2.000 por persona. Buena opción para la persona vegetariana (pedir menú vegetariano), los niños pueden comer arroz con curry suave. Vegetariano: Sí: opciones vegetarianas (preguntar por thali vegetariano).",
+              "locationQuery": "Erick South Yaesu Tokyo Station",
+              "meal": "comida",
+              "top": true,
+              "price": "¥1.000-2.000",
+              "suggestedTime": "13:30",
+              "verify": true
+            },
+            {
+              "id": "rest-0113-r3",
+              "name": "Katsu Kichi Shin-Marunouchi",
+              "specialty": "Tonkatsu y kushiage",
+              "recommendation": "Tabelog 3.57 en la 5ª planta del Shin-Marunouchi Building. Tonkatsu, kushiage o curry, ~¥1.000-3.000. Cerca de KITTE (15:15). Los niños comen tonkatsu sin problemas. Vegetariano: No: tonkatsu y kushiage de carne; kushiage de verdura (no verificado).",
+              "locationQuery": "Katsu Kichi Shin Marunouchi Building 5F",
+              "meal": "comida",
+              "price": "¥1.500-3.000",
+              "suggestedTime": "13:30",
+              "verify": true
+            },
+            {
+              "id": "rest-0113-r4",
+              "name": "Ginza Kimuraya Sohonten Cafe",
+              "specialty": "Anpan y café en Ginza",
+              "recommendation": "En la ruta de Ginza (17:00): anpan de levadura de sake y café en la 2ª planta; abre 10:00-20:00. Ideal para los últimos regalos dulces. Vegetariano: Sí: anpan, panes dulces.",
+              "locationQuery": "Ginza Kimuraya Sohonten Ginza 4-chome",
+              "meal": "cena",
+              "top": true,
+              "price": "¥1.800-3.000",
+              "suggestedTime": "17:30"
+            },
             {
               "id": "rest-24-v2-11",
               "name": "Tokyo Ramen Street",
