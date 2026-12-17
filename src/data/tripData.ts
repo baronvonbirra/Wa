@@ -2213,6 +2213,14 @@ export const TRIP_DATA: TripItinerary = {
               "suggestedTime": "16:00"
             },
             {
+              "id": "rest-6-3",
+              "name": "Maidreamin Akihabara",
+              "specialty": "Maid Cafe Experiencia Temática",
+              "recommendation": "Vivencia icónica de la cultura otaku con tortillas dibujadas. Lo habéis elegido vosotros: id sin prisa y reservad o llegad pronto, porque en fin de semana suele haber espera.",
+              "locationQuery": "Maidreamin Akihabara",
+              "meal": "merienda"
+            },
+            {
               "id": "rest-1227-r6",
               "name": "Sekai no Yamachan Akihabara Showa-dori",
               "specialty": "Alitas de pollo estilo Nagoya",
@@ -2227,12 +2235,17 @@ export const TRIP_DATA: TripItinerary = {
               "suggestedTime": "19:00"
             },
             {
-              "id": "rest-6-3",
-              "name": "Maidreamin Akihabara",
-              "specialty": "Maid Cafe Experiencia Temática",
-              "recommendation": "Vivencia icónica de la cultura otaku con tortillas dibujadas. Lo habéis elegido vosotros: id sin prisa y reservad o llegad pronto, porque en fin de semana suele haber espera.",
-              "locationQuery": "Maidreamin Akihabara",
-              "meal": "merienda"
+              "id": "rest-1227-uogashi",
+              "name": "Sushi Uogashi Nihon-ichi Asakusabashi (寿司 魚がし日本一 浅草橋店)",
+              "specialty": "Sushi informal de cadena",
+              "recommendation": "Vuestro sushi de siempre, a pocos pasos del hotel (Yanagibashi 1-13-3), ideal para una cena cómoda al volver. Es una sucursal de cadena, con barra y mesas: cena de unos ¥3.000–3.500 por persona más ¥440 de cargo de mesa. Las críticas son mixtas (Retty 71% positivas, TripAdvisor 3,8): en febrero de 2026 alguien tardó 20 minutos en recibir la comida por poco personal. Abre todos los días, entre semana hasta las 22:00 y fines de semana hasta las 21:30 (el 27 es domingo, así que llegad antes de las 21:00 para el último pedido).",
+              "locationQuery": "Sushi Uogashi Nihonichi Asakusabashi",
+              "meal": "cena",
+              "reservation": "recommended",
+              "reserveHow": "Reserva gratis en Gurunavi o por teléfono: 03-5820-5655.",
+              "price": "¥3.000-3.500",
+              "suggestedTime": "19:00",
+              "verify": true
             }
           ],
           "planNote": "Cerráis el día en Akihabara, a unos 10 min andando del hotel. El lunes el tren sale a las 8:30 de Shinjuku: no os alarguéis demasiado. Los domingos suelen cortar al tráfico la avenida Chuo-dori por la tarde (comprobar). Kappabashi cierra casi todo en domingo, por eso no está en el plan.",
@@ -4766,6 +4779,18 @@ export const TRIP_DATA: TripItinerary = {
               "suggestedTime": "16:00"
             },
             {
+              "id": "rest-0106-yamachan",
+              "name": "Sekai no Yamachan Sanjo Kiyamachi (世界の山ちゃん 三条木屋町店)",
+              "specialty": "Alitas de pollo estilo Nagoya",
+              "recommendation": "Vuestro Yamachan de Kioto, junto a Pontochō y a 3 min de la estación de Sanjō (Keihan): alitas picantes (tebasaki) para picar a media tarde. Abre sin día de cierre, aunque la ficha que he visto es de 2019 y da dos horarios distintos (16:00–20:00 o hasta las 21:00). Admite niños (los platos se pueden pedir sin picante) y tiene zona de fumadores separada.",
+              "locationQuery": "Sekai no Yamachan Sanjo Kiyamachi Kyoto",
+              "meal": "merienda",
+              "price": "¥1.500-2.500",
+              "kidFriendly": true,
+              "suggestedTime": "16:30",
+              "verify": true
+            },
+            {
               "id": "rest-0106-r2",
               "name": "Soba Rojina",
               "specialty": "Soba kioto, Bib Gourmand",
@@ -5328,6 +5353,18 @@ export const TRIP_DATA: TripItinerary = {
               "top": true,
               "price": "¥2.000-3.500",
               "suggestedTime": "21:00"
+            },
+            {
+              "id": "rest-0108-yama-kitte",
+              "name": "Yama KITTE Osaka (山ちゃん, versión más cuidada)",
+              "specialty": "Alitas estilo Nagoya y izakaya",
+              "recommendation": "La versión más elaborada de Yamachan, en la planta 5 del KITTE Osaka, a 200 m de la estación de Osaka, de camino de vuelta de Universal. Alitas, tempura de mentaiko, ensalada y filete de wagyu. Abre todos los días de 11:00 a 23:00 (último pedido 22:30) y no se fuma. De unos ¥2.500 a ¥7.000 por persona. No pude comprobar nada sobre niños.",
+              "locationQuery": "Yama KITTE Osaka 5F Umeda",
+              "meal": "cena",
+              "reservation": "recommended",
+              "reserveHow": "Reserva en AutoReserve o por teléfono: 06-6476-8688.",
+              "price": "¥2.500-7.000",
+              "verify": true
             },
             {
               "id": "rest-19-1",
