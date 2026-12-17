@@ -856,14 +856,19 @@ export const ItineraryModule: React.FC = () => {
                               {rest.specialty}
                             </span>
                           </div>
-                          {(rest.reservation === 'required' || rest.reservation === 'recommended' || rest.price || rest.kidFriendly === false || rest.verify) && (
+                          {(rest.booked || rest.reservation === 'required' || rest.reservation === 'recommended' || rest.price || rest.kidFriendly === false || rest.verify) && (
                             <div className="flex flex-wrap items-center gap-1.5 pt-0.5">
-                              {rest.reservation === 'required' && (
+                              {rest.booked && (
+                                <span className="text-[10px] font-black bg-emerald-50 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 px-2 py-0.5 rounded-full border border-emerald-200 dark:border-emerald-900">
+                                  ✅ Reservado
+                                </span>
+                              )}
+                              {!rest.booked && rest.reservation === 'required' && (
                                 <span className="text-[10px] font-black bg-rose-50 dark:bg-rose-950 text-rose-700 dark:text-rose-300 px-2 py-0.5 rounded-full border border-rose-200 dark:border-rose-900">
                                   Reserva obligatoria
                                 </span>
                               )}
-                              {rest.reservation === 'recommended' && (
+                              {!rest.booked && rest.reservation === 'recommended' && (
                                 <span className="text-[10px] font-black bg-orange-50 dark:bg-orange-950 text-orange-700 dark:text-orange-300 px-2 py-0.5 rounded-full border border-orange-200 dark:border-orange-900">
                                   Reserva recomendada
                                 </span>

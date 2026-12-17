@@ -1135,7 +1135,7 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "17:45"
+              "suggestedTime": "17:30"
             },
             {
               "id": "act-4-14",
@@ -1163,7 +1163,7 @@ export const TRIP_DATA: TripItinerary = {
                   }
                 ]
               },
-              "suggestedTime": "19:15"
+              "suggestedTime": "20:15"
             }
           ],
           "shops": [
@@ -1266,32 +1266,22 @@ export const TRIP_DATA: TripItinerary = {
               "verify": true
             },
             {
-              "id": "rest-1224-r2",
-              "name": "Nagasaka Sarashina Nunoya Tahei Azabu Sohonten",
-              "specialty": "Soba sarashina histórico (1789)",
-              "recommendation": "Casa histórica de soba blanco de Azabu-Juban, abierto diario 11:00-21:00 incluso domingos según Bento. Soba fría y tempura; los niños comen soba y tempura sin problema. Menú completo ~¥3.500. Para Nochebuena reservar por teléfono.",
-              "locationQuery": "Nagasaka Sarashina Nunoya Tahei Azabu Sohonten",
+              "id": "rest-1224-booked",
+              "name": "Yakitori Shouchan Roppongi",
+              "specialty": "Yakitori al carbón (binchotan)",
+              "recommendation": "CENA DE NOCHEBUENA YA RESERVADA para 4, jueves 18:30. Yakitori de brochetas variadas con cerveza en el 5.º piso del Coco Roppongi Building (junto a la salida 5 del metro de Roppongi, 3-11-10 Roppongi). Precio medio de unos ¥4.500–5.000 por persona, con cargo de mesa de ¥770 si no es menú cerrado. Ojo con los niños: Tabelog indica que no admite menores y permiten fumar tabaco calentado en todas las mesas. Llamad al 03-5843-1222 para confirmar que a las 18:30 podéis entrar con James y Lily y pedid mesa sin humo si se puede.",
+              "locationQuery": "Yakitori Shouchan Roppongi Coco Roppongi Building",
               "meal": "cena",
               "top": true,
-              "reservation": "recommended",
-              "reserveHow": "Llamar por teléfono o a través del conserje; no hay reserva online verificada.",
-              "price": "¥2.500-4.000",
-              "suggestedTime": "20:15"
-            },
-            {
-              "id": "rest-1224-r3",
-              "name": "Tonkatsu Nishiazabu Butagumi",
-              "specialty": "Tonkatsu de cerdo premium",
-              "recommendation": "Tonkatsu de cerdos seleccionados en Nishi-Azabu. Horario Mar-Dom 11:30-15:00 y 18:00-22:00 (último pedido 21:00); cierra lunes, abre el 24 (jueves). Reserva imprescindible en Nochebuena; llegar de la Torre de Tokio en taxi puede ir justo para el último pedido.",
-              "locationQuery": "Tonkatsu Nishiazabu Butagumi",
-              "meal": "cena",
+              "booked": true,
               "reservation": "required",
-              "reserveHow": "Reserva por Gurunavi/teléfono; reservar ya.",
-              "price": "¥3.000-5.000",
-              "suggestedTime": "20:00"
+              "reserveHow": "Reservado para 4 a las 18:30. Teléfono del local: 03-5843-1222.",
+              "price": "¥4.500-5.000",
+              "suggestedTime": "18:30",
+              "verify": true
             }
           ],
-          "planNote": "Ruta en una sola dirección, sin volver atrás: Shibuya por la mañana, Harajuku por la tarde y Roppongi al anochecer. Reservad la cena de Nochebuena con antelación y las entradas de Shibuya Sky. Si el día pesa, lo recortable es Harry Potter Shop y Kiddy Land.",
+          "planNote": "Ruta en una sola dirección, sin volver atrás: Shibuya por la mañana, Harajuku por la tarde y Roppongi al anochecer. Cena de Nochebuena ya reservada a las 18:30 en Yakitori Shouchan (Roppongi), así que Roppongi Hills y sus luces van antes de cenar (17:30) y la Torre de Tokio después (20:15). Reservad también las entradas de Shibuya Sky. Si el día pesa, lo recortable es Harry Potter Shop y Kiddy Land.",
           "planB": "Si llueve: más tiempo dentro de Shibuya PARCO y Shibuya Sky (reservada), y en Roppongi Hills las galerías cubiertas."
         },
         {
@@ -2469,11 +2459,46 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
+              "id": "rest-1228-r1",
+              "name": "Koshu Houtou Kosaku Kawaguchiko",
+              "specialty": "Hōtō (calabaza y jabalí)",
+              "recommendation": "Mejor valorada de las hōtō de la zona en Tabelog. Abre todos los días 11:00-20:00 (último pedido 19:30), no admite reserva, todo no fumador y con niños bienvenidos. Si ya has comido hōtō, pide mejor otra cosa que el hōtō de calabaza: hay platos de arroz y tempura.",
+              "locationQuery": "Koshu Houtou Kosaku Kawaguchiko, Funatsu, Fujikawaguchiko",
+              "meal": "comida",
+              "price": "¥1.500-2.200"
+            },
+            {
+              "id": "rest-1228-r3",
+              "name": "Lake Bake",
+              "specialty": "Panadería-cafetería",
+              "recommendation": "Panadería-cafetería junto al Parque Oishi, con muy buena nota en Tabelog. Abre 10:00-17:00 (último pedido 15:30); cierra miércoles y el 2º/4º jueves, por lo que el lunes 28 abre. Compra pan o bollería para llevar si llegas justo.",
+              "locationQuery": "Lake Bake, Oishi, Fujikawaguchiko",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥500-1.000",
+              "suggestedTime": "15:30"
+            },
+            {
               "id": "rest-8-1",
               "name": "Houtou Fudou Kawaguchiko",
               "specialty": "Houtou Udon (Fideos anchos en sopa de miso)",
               "recommendation": "Plato térmico tradicional imprescindible para combatir el frío invernal.",
-              "locationQuery": "Houtou Fudou Kawaguchiko"
+              "locationQuery": "Houtou Fudou Kawaguchiko",
+              "meal": "cena",
+              "top": true,
+              "price": "¥1.400-2.000",
+              "suggestedTime": "10:30"
+            },
+            {
+              "id": "rest-1228-r2",
+              "name": "Sanrokuen",
+              "specialty": "Robatayaki en casa con fogón",
+              "recommendation": "Parrilla de carbón en fogón central (irori), brochetas de carne, verduras y pescado, con ambiente de casa antigua. Cierra los jueves, así que el lunes 28 y martes 29 abre. Ojo: el local es algo ahumado; se paga ~¥4.000-5.000 por persona y es conocido entre turistas, pero con sabor auténtico. Acepta niños y es no fumador según Tabelog.",
+              "locationQuery": "Sanrokuen, Funatsu, Fujikawaguchiko",
+              "meal": "cena",
+              "top": true,
+              "price": "¥4.000-5.000",
+              "suggestedTime": "18:00"
             },
             {
               "id": "rest-8-2",
@@ -2606,25 +2631,57 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
+              "id": "rest-1229-r1",
+              "name": "Miura Udon",
+              "specialty": "Yoshida udon (fideos duros)",
+              "recommendation": "Yoshida udon de verdad, firmes y con repollo en caldo de miso y soja, en Shimoyoshida. Su nota alta viene de un listado de Tabelog de 2020 que lo da cerrado los miércoles, por lo que el martes 29 debería abrir. Hay tatami y niños admitidos. Es un local muy buscado: puede haber cola.",
+              "locationQuery": "Miura Udon, Shimoyoshida, Fujiyoshida",
+              "meal": "comida",
+              "top": true,
+              "price": "¥600-1.000",
+              "suggestedTime": "11:30",
+              "verify": true
+            },
+            {
+              "id": "rest-1229-r2",
+              "name": "Tensho-an (Oshino)",
+              "specialty": "Soba hecho a mano (bukkake)",
+              "recommendation": "Soba artesanal en casa antigua con techo de paja, con agua de manantial de Oshino y condimentos de su huerta. Pide el bukkake soba (~¥1.375). Abre desde las 11:00 hasta agotar, cierra los miércoles (el 29 es martes). Ojo: la ficha de Tabelog da nota 3.49 y es un clásico, no una trampa.",
+              "locationQuery": "Tensho-an soba, Oshino, Yamanashi",
+              "meal": "comida",
+              "price": "¥1.400-1.700",
+              "suggestedTime": "13:00"
+            },
+            {
+              "id": "rest-1229-r3",
+              "name": "Shinsuido",
+              "specialty": "Kakigori y zenzai",
+              "recommendation": "Tienda de hielo raspado y dulces japoneses con nota alta (3.55). En invierno tiene zenzai (sopa de judías dulces, ¥800). Ficha: 11:00-16:30, cierra los lunes (la ficha es incoherente), solo efectivo, 20 plazas. Reserva por Instagram. Ojo: tras Ubuyagasaki a las 16:00 hay muy poco margen, solo si adelantas la ruta.",
+              "locationQuery": "Shinsuido kakigori, Funatsu, Fujikawaguchiko",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥750-900",
+              "suggestedTime": "15:30"
+            },
+            {
               "id": "rest-9-1",
               "name": "Kosaku Kawaguchiko",
               "specialty": "Houtou Udon con Calabaza y Jabalí",
               "recommendation": "Restaurante en casa tradicional de madera con suelo de tatami.",
-              "locationQuery": "Kosaku Kawaguchiko"
+              "locationQuery": "Kosaku Kawaguchiko",
+              "meal": "cena",
+              "top": true,
+              "price": "¥1.500-2.200",
+              "suggestedTime": "18:00"
             },
             {
               "id": "rest-9-2",
               "name": "Sanrokuen",
               "specialty": "BBQ Robatayaki Tradicional",
               "recommendation": "Pescado de río y brochetas asadas en el fogón Irori central.",
-              "locationQuery": "Sanrokuen Kawaguchiko"
-            },
-            {
-              "id": "rest-9-v2-9",
-              "name": "Soba junto a Oshino Hakkai",
-              "specialty": "Soba local y dulces de castaña",
-              "recommendation": "Hay pequeños puestos y casas de comida junto a los manantiales. Comprobar cuáles abren.",
-              "locationQuery": "Oshino Hakkai soba restaurant"
+              "locationQuery": "Sanrokuen Kawaguchiko",
+              "meal": "cena",
+              "price": "¥4.000-5.000"
             }
           ],
           "planNote": "Ruta de este a oeste, sin volver sobre lo andado: Chureito por la mañana (el Fuji suele estar más claro), Fujiyoshida, Oshino a mediodía y vuelta a Kawaguchiko para el teleférico o Ubuyagasaki al atardecer. Quitados: Shinobi no Sato, Komagari Plaza, Arayayama y el barco.",
@@ -2750,11 +2807,38 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-10-1",
-              "name": "Hida Kotteushi",
-              "specialty": "Nigiri Sushi de Carne de Hida A5",
-              "recommendation": "Sushi de ternera A5 servido sobre una galleta crujiente de senbei.",
-              "locationQuery": "Hida Kotteushi Takayama"
+              "id": "rest-1230-r3",
+              "name": "Fujimiya Kajibashi",
+              "specialty": "Dango y gohei mochi",
+              "recommendation": "Parada clásica para mitarashi dango y gohei mochi (arroz a la brasa con miso-nuez, especialidad de Hida) junto al puente Kajibashi. Abre 8:00-18:00, cierra los jueves, así que el 30 abre pero hasta las 18:00. Muy ajustado tras Nakahashi a las 17:45: solo si llegas al Hida antes de lo previsto.",
+              "locationQuery": "Fujimiya Kajibashi, Honmachi, Takayama",
+              "meal": "merienda",
+              "price": "¥200-500",
+              "suggestedTime": "18:00"
+            },
+            {
+              "id": "rest-1230-r1",
+              "name": "Ajihei",
+              "specialty": "Izakaya local de Hida",
+              "recommendation": "Izakaya sencillo con platos de Hida: tsukemono steak (verdura encurtida a la plancha), hoba miso y marisco de Hokuriku. Abre 17:00-0:00 todos los días, pero CIERRA el 31 dic y el 1 ene, así que el 30 es su última noche. Niños bienvenidos; 6 min andando de la estación; reserva online disponible.",
+              "locationQuery": "Ajihei izakaya, Hatsuda-cho, Takayama",
+              "meal": "cena",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Reserva online en Hotpepper (hasta 3 días antes) o por teléfono",
+              "price": "¥2.000-3.000",
+              "suggestedTime": "18:45"
+            },
+            {
+              "id": "rest-1230-r2",
+              "name": "Ajikura Tengoku",
+              "specialty": "Yakiniku de carne de Hida",
+              "recommendation": "Es la rest-12-1 actual y está a 2 min de la estación. Yakiniku y sukiyaki con carne de Hida; cierra los martes, abre el 30. Sirve 17:00-22:00. Recomienda reservar con anticipación por teléfono (0577-37-1129). Fin de año no verificado.",
+              "locationQuery": "Ajikura Tengoku, Hanasato-cho, Takayama",
+              "meal": "cena",
+              "reservation": "recommended",
+              "reserveHow": "Llamar al 0577-37-1129 (en japonés) o pedir al hotel que lo haga",
+              "price": "¥4.000-6.000"
             },
             {
               "id": "rest-10-2",
@@ -2876,18 +2960,88 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-11-2",
-              "name": "Kyōya Takayama",
-              "specialty": "Cena de Nochevieja Tradicional",
-              "recommendation": "Restaurante histórico de Takayama para probar fideos Toshikoshi Soba de fin de año.",
-              "locationQuery": "Kyoya Takayama"
+              "id": "rest-1231-r1",
+              "name": "Tsuzumi Soba",
+              "specialty": "Ramen de Takayama (chuka soba)",
+              "recommendation": "Ramen de Takayama clásico: caldo de soja ligero y un toque dulce, con wantan-men como especialidad. Según una guía abre 11:30-14:00 y 17:00-21:00, cierra martes y el 1 de enero, por lo que el 31 abriría; es dato de guía sin fecha, confirma. Niños comen ramen sin problema.",
+              "locationQuery": "Tsuzumi Soba, Asahi-cho, Takayama",
+              "meal": "comida",
+              "top": true,
+              "price": "¥900-1.200",
+              "suggestedTime": "12:15"
             },
             {
               "id": "rest-10-3",
               "name": "Menya Shirakawa",
               "specialty": "Takayama Ramen",
               "recommendation": "Fideos finos rizados en caldo claro de pollo y salsa de soja frita.",
-              "locationQuery": "Menya Shirakawa Takayama"
+              "locationQuery": "Menya Shirakawa Takayama",
+              "meal": "comida",
+              "price": "¥900-1.100"
+            },
+            {
+              "id": "rest-1231-r2",
+              "name": "Hida Takayama Meat",
+              "specialty": "Carne de Hida, hamburguesa",
+              "recommendation": "Plan B seguro: la web oficial dice 'abierto todos los días del año' (restaurante 2º piso 11:00-17:00, tienda 8:30-18:00). Hamburguesa de ¥2.180 y steak de Hida desde ¥4.180. Es un sitio turístico en la calle Sanmachi, no es joya, pero abre en fin de año. Aviso: la web no confirma 31/1; llamar al 0577-57-7155.",
+              "locationQuery": "Hida Takayama Meat, Kamisannomachi, Takayama",
+              "meal": "comida",
+              "reservation": "recommended",
+              "reserveHow": "Teléfono 0577-57-7155",
+              "price": "¥2.200-4.200"
+            },
+            {
+              "id": "rest-1231-r5",
+              "name": "Hida Kotte-ushi",
+              "specialty": "Nigiri de carne de Hida",
+              "recommendation": "Nigiri de carne de Hida de comer en la calle (3 piezas, ~¥700-1.000), se suelen servir flameados; confirma en el puesto que no sea crudo para los niños. Abre 10:00-17:00, 'abierto todo el año'. Es la rest-10-1 actual, pero tiene sentido el 31, no la tarde del 30.",
+              "locationQuery": "Hida Kotte Ushi, Kamisannomachi, Takayama",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥700-1.000",
+              "suggestedTime": "14:00"
+            },
+            {
+              "id": "rest-1231-r6",
+              "name": "Mizuma",
+              "specialty": "Mitarashi dango y gohei mochi",
+              "recommendation": "Tienda de dulces japoneses con mitarashi dango a ~¥80 el palo, gohei mochi y dagashi. Horario según ficha: 9:30-17:00 lunes, martes, jueves y viernes; cierra los miércoles. El 31 (jueves) abriría. Fin de año no consta.",
+              "locationQuery": "Mizuma wagashi, Kamiichinomachi, Takayama",
+              "meal": "merienda",
+              "price": "¥100-400"
+            },
+            {
+              "id": "rest-1231-r3",
+              "name": "Maruaki Hida Takayama",
+              "specialty": "Yakiniku de carne de Hida",
+              "recommendation": "Es la rest-10-2 actual. Hotpepper dice abierto todos los días del año salvo el 1 de enero: 17:00-21:00 (último pedido 20:30), así que el 31 abre pero conviene ir pronto. Familias bienvenidas con mesa horigotatsu y sala privada para 4. Sin reserva online: hay lista en el local.",
+              "locationQuery": "Maruaki Hida Takayama, Tenma-cho, Takayama",
+              "meal": "cena",
+              "top": true,
+              "price": "¥3.500-5.000",
+              "suggestedTime": "17:30"
+            },
+            {
+              "id": "rest-1231-r4",
+              "name": "Nihonkai Shoya Takayama Ekimae",
+              "specialty": "Izakaya de cadena (plan B)",
+              "recommendation": "Es una cadena, no una joya, pero verificado: el 31 dic 2026 abre 16:00-21:00 (horario reducido) y se reserva online. A 2 min de la estación. Úsala solo como plan B de Nochevieja. El 1 ene aparece como 'llamar'.",
+              "locationQuery": "Nihonkai Shoya Takayama Ekimae",
+              "meal": "cena",
+              "reservation": "recommended",
+              "reserveHow": "Reserva online en Hotpepper (cierra a las 21:00 del mismo día)",
+              "price": "¥2.500-3.500"
+            },
+            {
+              "id": "rest-11-2",
+              "name": "Kyōya Takayama",
+              "specialty": "Cena de Nochevieja Tradicional",
+              "recommendation": "Restaurante histórico de Takayama para probar fideos Toshikoshi Soba de fin de año.",
+              "locationQuery": "Kyoya Takayama",
+              "meal": "cena",
+              "reservation": "required",
+              "reserveHow": "Llamad o escribid al local ya: las dos fuentes que encontré se contradicen en el horario de Nochevieja y no he podido confirmar que abra.",
+              "verify": true
             }
           ],
           "planNote": "Mañana en el mercado de Miyagawa y las casas históricas; tarde en las destilerías de sake. Varias entradas cierran del 29 dic al 3 ene (por ejemplo la Takayama Jinya): comprobad cada una antes de ir. Reservad la cena de Nochevieja, muchos restaurantes cierran.",
@@ -3034,18 +3188,64 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-12-1",
-              "name": "Ajikura Tengoku",
-              "specialty": "Hida Beef Yakiniku",
-              "recommendation": "Parrilla de ternera A5 galardonada ubicada cerca de la estación de Takayama.",
-              "locationQuery": "Ajikura Tengoku Takayama"
+              "id": "rest-0101-r1",
+              "name": "Hida Takayama Meat",
+              "specialty": "Carne de Hida, hamburguesa",
+              "recommendation": "La web oficial dice abierto todos los días del año: restaurante 2º piso 11:00-17:00. Hamburguesa ¥2.180. El 1 ene casi todo lo demás cierra, por eso es la opción más fiable. Es turístico en la calle Sanmachi; llama antes (0577-57-7155).",
+              "locationQuery": "Hida Takayama Meat, Kamisannomachi, Takayama",
+              "meal": "comida",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Teléfono 0577-57-7155",
+              "price": "¥2.200-4.200"
             },
             {
-              "id": "rest-12-2",
-              "name": "Brochetas en la calle de Takayama",
-              "specialty": "Hida Beef Skewers",
-              "recommendation": "Probar las brochetas de carne A5 recién hechas al carbón.",
-              "locationQuery": "Takayama Old Town Street Food"
+              "id": "rest-0101-r2",
+              "name": "Hida Soba Hida (Hida-san Soba)",
+              "specialty": "Soba de Hida",
+              "recommendation": "Soba de trigo sarraceno de Hida a 1 min de la estación, con tatami y niños bienvenidos. Cierra los jueves. Hotpepper marca el 1-3 ene como 'solicitud de reserva', es decir, puede aceptar clientes. 11:00-15:00, hasta agotar. Llama antes.",
+              "locationQuery": "Hida soba Hida, Hanasato-cho, Takayama",
+              "meal": "comida",
+              "reservation": "recommended",
+              "reserveHow": "Hotpepper (solicitud) o teléfono",
+              "price": "¥1.200-1.800",
+              "verify": true
+            },
+            {
+              "id": "rest-0101-r5",
+              "name": "Hida Kotte-ushi",
+              "specialty": "Nigiri de carne de Hida",
+              "recommendation": "Según GLT abre sin día de cierre, 10:00-17:00. No hay aviso de Año Nuevo. Nigiri de carne para comer caminando.",
+              "locationQuery": "Hida Kotte Ushi, Kamisannomachi, Takayama",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥700-1.000",
+              "verify": true
+            },
+            {
+              "id": "rest-0101-r3",
+              "name": "Izakaya Maruichi",
+              "specialty": "Izakaya",
+              "recommendation": "Izakaya a 1 min de la estación. La ficha da 17:00-22:00 todos los días y festivos, sin aviso de Año Nuevo. Reservas online no activas: llamar. Opción plausible, no verificada.",
+              "locationQuery": "Izakaya Maruichi, Hanasato-cho, Takayama",
+              "meal": "cena",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Llamar",
+              "price": "¥2.500-3.500",
+              "verify": true
+            },
+            {
+              "id": "rest-0101-r4",
+              "name": "Nihonkai Shoya Takayama Ekimae",
+              "specialty": "Izakaya de cadena (plan B)",
+              "recommendation": "Cadena, pero abre 16:00-23:00 en días normales; el 1 de enero aparece como 'llamar' en Hotpepper. Opción de último recurso. Plan B real: konbini y comida pedida en el hotel.",
+              "locationQuery": "Nihonkai Shoya Takayama Ekimae",
+              "meal": "cena",
+              "reservation": "recommended",
+              "reserveHow": "Llamar para confirmar",
+              "price": "¥2.500-3.500",
+              "verify": true
             }
           ],
           "planNote": "Hatsumode por la mañana y luego una de las opciones según la nieve. Shirakawa-go: solo si no hay nieve fuerte ni avisos de carretera; el autobús requiere reserva. Si hay dudas, tren a Hida-Furukawa. Con el cansancio de Nochevieja, el plan local es perfectamente válido.",
@@ -3303,11 +3503,62 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-13-1",
-              "name": "Katsukura Kyoto Porta",
-              "specialty": "Tonkotsu & Tonkatsu de Cerdo Premium",
-              "recommendation": "Uno de los mejores empanados tonkatsu de Kioto con sésamo molido.",
-              "locationQuery": "Katsukura Kyoto Porta"
+              "id": "rest-0102-r1",
+              "name": "Warajiya",
+              "specialty": "Anguila a la parrilla (unagi), clásico",
+              "recommendation": "Casa clásica de anguila junto a Sanjūsangen-dō, de las mejor valoradas de la zona. Pide unaju/unadon o el set de hitsumabushi; los niños suelen comer bien el unadon. Cierra los martes. Precio alto (≈¥4.000-8.000 según la ficha); no he podido confirmar que abra el 2 de enero.",
+              "locationQuery": "Warajiya Shichijo Higashiyama Kyoto",
+              "meal": "comida",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Teléfono o Tabelog; llamar antes para confirmar apertura el 2 ene",
+              "price": "¥4.000-8.000",
+              "suggestedTime": "13:00",
+              "verify": true
+            },
+            {
+              "id": "rest-0102-r2",
+              "name": "Honke Daiichi-Asahi Honten",
+              "specialty": "Ramen kyoto de toda la vida",
+              "recommendation": "Ramen de caldo claro de cerdo y fideos finos, sitio de barrio desde hace décadas, enorme puntuación. Pide el ramen normal o el de char siu; lo comen bien los niños. Cierra los jueves; abre desde la mañana hasta la madrugada, útil si otros locales están cerrados por Año Nuevo.",
+              "locationQuery": "Honke Daiichi-Asahi Honten Kyoto Station",
+              "meal": "comida",
+              "price": "¥1.000-1.500"
+            },
+            {
+              "id": "rest-0102-r4",
+              "name": "Maeda Coffee Muromachi Honten",
+              "specialty": "Kissaten clásico en antigua tienda de kimonos",
+              "recommendation": "Kissaten amplio en un edificio de antigua tienda de kimonos; café Ryunosuke y bocadillos. Abre de 7:00 a 18:00 sin día de cierre semanal. Pide café y un dulce. Sirve para media tarde antes de Nintendo.",
+              "locationQuery": "Maeda Coffee Muromachi Honten Kyoto",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥700-1.500",
+              "suggestedTime": "16:45"
+            },
+            {
+              "id": "rest-0102-r5",
+              "name": "Ogawa Coffee Sakaimachi Nishiki",
+              "specialty": "Kissaten en machiya centenaria",
+              "recommendation": "Café en una machiya de más de 100 años con vigas de madera, abre 7:00-20:00 sin cierre semanal. Tostada a la brasa y café. Está junto a Nishiki sin ser parte de la calle turística.",
+              "locationQuery": "Ogawa Coffee Sakaimachi Nishiki Kyoto",
+              "meal": "merienda",
+              "price": "¥800-1.500",
+              "suggestedTime": "17:00"
+            },
+            {
+              "id": "rest-0102-r3",
+              "name": "Tsukeyasai ISOISM",
+              "specialty": "Verduras kioto encurtidas, obanzai moderno",
+              "recommendation": "Obanzai creativo con verduras de Kioto en miso, aceite o sakekasu, muy bien puntuado y a 5 min de la estación. Pide el plato de 12 verduras encurtidas con arroz. Cena de 17:00 a 22:00 (LO). Cierre irregular: confirmar el 2 de enero.",
+              "locationQuery": "Tsukeyasai Isoism Shichijo Karasuma Kyoto",
+              "meal": "cena",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Web de reservas del local o teléfono 075-353-5016",
+              "price": "¥2.000-3.500",
+              "suggestedTime": "19:00",
+              "verify": true
             },
             {
               "id": "rest-13-2",
@@ -3315,13 +3566,6 @@ export const TRIP_DATA: TripItinerary = {
               "specialty": "Kaitenzushi (Sushi en cinta transportadora)",
               "recommendation": "Sushi fresco, rápido y sabroso dentro del pasillo de la estación.",
               "locationQuery": "Sushi no Musashi Kyoto Station"
-            },
-            {
-              "id": "rest-13-v3-1",
-              "name": "Kyoto Ramen Koji (10ª planta de Kyoto Station)",
-              "specialty": "Ramen de varias regiones en un pasillo",
-              "recommendation": "Varios locales en un mismo sitio, bueno para elegir con niños. Comprobar horario.",
-              "locationQuery": "Kyoto Ramen Koji Kyoto Station"
             }
           ],
           "planNote": "Llegáis a las 11:15. Dejad las maletas en el hotel (Toji queda pegado a su puerta este) y empezad por Toji. Luego Sanjūsangen-dō (abre todos los días, 9:00–16:00, 600 ¥), los dos Honganji (gratis; Higashi cierra a las 16:30 y Nishi a las 17:00) y de noche Nintendo KYOTO en Daimaru. Tofuku-ji es opcional: cierra pronto (comprobar) y obliga a recortar Higashi Honganji. Fushimi Inari NO este día: hatsumode con multitudes del 1 al 3.",
@@ -3633,26 +3877,51 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-14-1",
-              "name": "Steak Otsuka",
-              "specialty": "Cortes de Ternera Japonesa A5 / Murasawa Beef",
-              "recommendation": "Restaurante de carne icónico cerca de la estación de Saga-Arashiyama.",
-              "locationQuery": "Steak Otsuka Arashiyama"
-            },
-            {
-              "id": "rest-14-2",
-              "name": "% Arabica Kyoto Arashiyama",
-              "specialty": "Café de Especialidad con Vistas al Río",
-              "recommendation": "Tomar un café espresso helado frente al puente Togetsukyo.",
-              "locationQuery": "Arabica Kyoto Arashiyama"
-            },
-            {
               "id": "rest-14-3",
               "name": "Arashiyama Yoshimura",
               "specialty": "Soba Artesanal con Vistas al Río",
               "recommendation": "Degustar soba fresco artesanal junto al río Oi y vistas al puente Togetsukyo, perfecto para descansar y comer tras pasear por el bosque de bambú.",
               "locationQuery": "Arashiyama Yoshimura Kyoto",
-              "url": "https://maps.app.goo.gl/s4aEEwu7NM9Ez8NX9"
+              "url": "https://maps.app.goo.gl/s4aEEwu7NM9Ez8NX9",
+              "meal": "comida",
+              "top": true,
+              "price": "¥1.200-2.000",
+              "suggestedTime": "11:15",
+              "verify": true
+            },
+            {
+              "id": "rest-0103-r1",
+              "name": "Tenryuji Shigetsu",
+              "specialty": "Shojin ryori en templo zen",
+              "recommendation": "Comida vegetariana del templo Tenryū-ji, servida de 11:00 a 14:00 (LO), cierra los jueves. Se reserva el día antes para los menús de 2 personas; precio desde ¥3.300 más entrada al jardín (adulto ¥500, niño ¥300). Para los niños es un menú de adultos; mejor si comen de todo.",
+              "locationQuery": "Tenryuji Shigetsu Arashiyama Kyoto",
+              "meal": "comida",
+              "reservation": "recommended",
+              "reserveHow": "Teléfono o reserva previa (día anterior)",
+              "price": "¥3.300-5.000",
+              "suggestedTime": "08:45"
+            },
+            {
+              "id": "rest-0103-r3",
+              "name": "Kamishichiken Futaba",
+              "specialty": "Udon barato de barrio",
+              "recommendation": "Udon de barrio en Kamishichiken: kitsune ankake (tanuki) y curry nanban a precio muy bajo (~¥650). Abre 11:00-18:30 y cierra los miércoles. Ideal como snack o comida ligera antes de la cena. Datos de 2017.",
+              "locationQuery": "Kamishichiken Futaba udon Kyoto",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥650-1.000",
+              "suggestedTime": "16:45"
+            },
+            {
+              "id": "rest-0103-r2",
+              "name": "Gontaro Kinkakuji",
+              "specialty": "Udon y soba kioto, udon-suki",
+              "recommendation": "Udon y soba con dashi de la casa, udon-suki (olla de udon), yuba ankake y zenzai caliente; ambiente tranquilo y apto para niños. Cierra los miércoles; domingos abre de 11:00 a 21:30. Presupuesto cercano a ¥2.000.",
+              "locationQuery": "Gontaro Kinkakuji Kyoto",
+              "meal": "cena",
+              "top": true,
+              "price": "¥1.500-2.500",
+              "suggestedTime": "16:15"
             },
             {
               "id": "rest-14-v3-2",
@@ -3904,18 +4173,58 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-15-1",
-              "name": "Omen Ginkaku-ji",
-              "specialty": "Udon Tradicional",
-              "recommendation": "Fideos udon servidos con caldo caliente y verduras de estación de Kioto.",
-              "locationQuery": "Omen Ginkakuji Kyoto"
+              "id": "rest-0104-r1",
+              "name": "Yamamoto Menzo",
+              "specialty": "Udon artesano, Bib Gourmand",
+              "recommendation": "Udon de autor en Okazaki, con puntuación muy alta (Tabelog ~4.0) y Bib Gourmand. Reserva por la web; si no, hay local de bento de udon a 3 puertas. Abre 10:00-16:00 (domingo hasta 17:00), cierra los jueves y cierres irregulares. Lunes 4 de enero: confirmar.",
+              "locationQuery": "Yamamoto Menzo Okazaki Kyoto",
+              "meal": "comida",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Reserva web (TableCheck) o teléfono el mismo día desde las 9:00",
+              "price": "¥1.500-2.500",
+              "suggestedTime": "10:55"
             },
             {
               "id": "rest-15-2",
               "name": "Kyoudon Kisoba Okakita",
               "specialty": "Udon & Soba",
               "recommendation": "Excelente restaurante de fideos caseros junto al canal.",
-              "locationQuery": "Okakita Kyoto"
+              "locationQuery": "Okakita Kyoto",
+              "meal": "comida",
+              "price": "¥1.000-2.000"
+            },
+            {
+              "id": "rest-0104-r4",
+              "name": "Demachi Futaba",
+              "specialty": "Mame mochi (mochi con judía)",
+              "recommendation": "Wagashi de culto: mame mochi (¥220 la pieza) y dulces de temporada. Abre 8:30-17:30, cierra martes y 4º miércoles, por lo que el lunes debería abrir. Sin sitio para sentarse; cola frecuente.",
+              "locationQuery": "Demachi Futaba Kyoto",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥300-700",
+              "suggestedTime": "16:30"
+            },
+            {
+              "id": "rest-0104-r2",
+              "name": "Tenkaippin Sohonten",
+              "specialty": "Ramen espeso (kotteri) original",
+              "recommendation": "Casa matriz de Tenkaippin en Ichijoji, ramen de caldo muy espeso; los niños pueden pedir una versión más suave o gyoza. Abre 11:00-1:00 sin cierre semanal. A diez minutos de Ginkaku-ji.",
+              "locationQuery": "Tenkaippin Sohonten Ichijoji Kyoto",
+              "meal": "cena",
+              "top": true,
+              "price": "¥1.000-1.500",
+              "suggestedTime": "15:40"
+            },
+            {
+              "id": "rest-0104-r3",
+              "name": "Sarasa Nishijin",
+              "specialty": "Café en antigua sentō",
+              "recommendation": "Cafe-restaurante en una antigua casa de baños con azulejos retro; curry, platos y postres. Cierra los miércoles (según la ficha). Está en Kuramaguchi, así que implica desvío de 15-20 min en metro Karasuma.",
+              "locationQuery": "Sarasa Nishijin Kyoto",
+              "meal": "cena",
+              "price": "¥1.500-2.500",
+              "suggestedTime": "17:30"
             }
           ],
           "planNote": "Nijō a primera hora (lunes 4: palacio Ninomaru abierto; el 1–3 solo recinto). Luego en metro Tozai hasta Keage y ruta de sur a norte para llegar a Ginkaku-ji hacia las 15:30 (cierra a las 16:30; abre todos los días, 1.000 ¥): Nanzen-ji, Eikan-dō, Kumano Nyakuoji, Paseo del Filósofo, Hōnen-in y Ginkaku-ji. Koun-ji y la tumba del emperador Reizei son paradas breves de camino. Heian Jingū es opcional si salís pronto de Nijō. Si vais justos de tiempo, saltad Hōnen-in o Eikan-dō.",
@@ -4117,18 +4426,57 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
+              "id": "rest-0105-r1",
+              "name": "Kakinoha-zushi Hompo Tanaka Nara Honten",
+              "specialty": "Kakinoha-zushi, sushi en hoja de caqui",
+              "recommendation": "Especialidad nara: sushi de caballa y salmón envuelto en hoja de caqui. Abre 9:30-19:00 todos los días, con salón Kakinoha Chaya de 11:00 a 16:00. Conviene comprar cajas para llevar. Algunos sets limitados no se sirven en Año Nuevo; por eso mejor llamar.",
+              "locationQuery": "Kakinoha Sushi Honpo Tanaka Nara Honten",
+              "meal": "comida",
+              "top": true,
+              "price": "¥1.000-2.000",
+              "suggestedTime": "12:30"
+            },
+            {
+              "id": "rest-0105-r2",
+              "name": "Chabo Dannan (Nara Orient-kan)",
+              "specialty": "Chagayu (gachas con té) de Nara",
+              "recommendation": "Gachas de arroz cocidas con té servidas en set con encurtidos de Nara; para ir a las 11:30, de lunes a viernes sirve 11:30-14:00. Cierra los lunes, abre martes. No acepta tarjeta ni takeout.",
+              "locationQuery": "Sabo Dannan Nara Orientkan Naramachi",
+              "meal": "comida",
+              "price": "¥1.500-2.000",
+              "suggestedTime": "11:30"
+            },
+            {
+              "id": "rest-0105-r4",
+              "name": "Kashiya (Yorozu Onkashi Atsurai-dokoro)",
+              "specialty": "Wagashi artesano y matcha",
+              "recommendation": "Wagashi hechos a la vista, con nerikiri de temporada y matcha; Tabelog 3.83. Tienda 9:00-18:00 y salón 11:00-16:30. El curso de wagashi (¥3.300) requiere reserva. Para los niños, compra dulces o kinton para llevar.",
+              "locationQuery": "Kashiya Naramachi Nara wagashi",
+              "meal": "merienda",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Reserva del curso por teléfono 0742-22-8899",
+              "price": "¥1.500-3.300",
+              "suggestedTime": "15:15",
+              "verify": true
+            },
+            {
+              "id": "rest-0105-r3",
+              "name": "Honke Daiichi-Asahi Honten",
+              "specialty": "Ramen kyoto de toda la vida",
+              "recommendation": "Para la vuelta de Nara: ramen clásico a 5 min de la estación de Kioto, abre hasta muy tarde. Cierra los jueves, así que el martes abre.",
+              "locationQuery": "Honke Daiichi-Asahi Honten Kyoto Station",
+              "meal": "cena",
+              "top": true,
+              "price": "¥1.000-1.500",
+              "suggestedTime": "18:30"
+            },
+            {
               "id": "rest-16-1",
               "name": "Nakatanidou (Nara)",
               "specialty": "Mochi Tradicional Machacado en Directo",
               "recommendation": "Ver el espectáculo del machacado de mochi super rápido y comerlo caliente.",
               "locationQuery": "Nakatanidou Nara"
-            },
-            {
-              "id": "rest-16-2",
-              "name": "Maguro Koya (Nara)",
-              "specialty": "Donburi de Atún",
-              "recommendation": "Boles de arroz con atún de máxima calidad gestionado por un matrimonio entrañable.",
-              "locationQuery": "Maguro Koya Nara"
             }
           ],
           "planNote": "Fushimi a las 7:00, con muy poca gente, subiendo hasta el mirador de Yotsutsuji (1 h aprox. con niños). Luego la misma línea JR a Nara (unos 45 min). En Nara, orden geográfico: Kofuku-ji, parque, Todai-ji, Kasuga Taisha. Nijo ya no está en este día (el martes está cerrado). Si queda energía, Naramachi (el barrio antiguo) es el paseo tranquilo de vuelta a la estación.",
@@ -4384,11 +4732,62 @@ export const TRIP_DATA: TripItinerary = {
           ],
           "restaurants": [
             {
-              "id": "rest-17-1",
-              "name": "Starbucks Coffee Kyoto Ninenzaka Yasaka Chaya",
-              "specialty": "Cafetería en Casa Machiya Tradicional",
-              "recommendation": "El único Starbucks del mundo donde te sientas en tatami sin zapatos.",
-              "locationQuery": "Starbucks Ninenzaka Kyoto"
+              "id": "rest-0106-r1",
+              "name": "Wabiya Korekido Gion Hanamikoji",
+              "specialty": "Oyakodon a la piedra, yakitori",
+              "recommendation": "Oyakodon en piedra caliente con barra a la vista, en Hanamikoji, muy bien puntuado y a precio razonable (~¥1.650). Turnos 11:30, 12:20, 13:10 y 14:00; cierra los domingos. Reserva web para el turno de ~12:20.",
+              "locationQuery": "Wabiya Korekido Gion Hanamikoji Kyoto",
+              "meal": "comida",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Reserva web; llamar al 075-532-3355",
+              "price": "¥1.650-2.500",
+              "suggestedTime": "11:15"
+            },
+            {
+              "id": "rest-0106-r3",
+              "name": "Kagizen Yoshifusa Shijo Honten",
+              "specialty": "Kuzukiri y wagashi clásico",
+              "recommendation": "Casa de wagashi de Gion: kuzukiri (fideos de kuzu) con sirope negro, clásico real. Abre de 10:00 a 18:00 (LO 17:30), cierra lunes, sin reserva. Cola frecuente.",
+              "locationQuery": "Kagizen Yoshifusa Shijo Honten Kyoto",
+              "meal": "merienda",
+              "top": true,
+              "price": "¥1.200-1.800",
+              "suggestedTime": "14:30"
+            },
+            {
+              "id": "rest-0106-r4",
+              "name": "Yamamoto Kissa",
+              "specialty": "Kissaten retro, soda de crema",
+              "recommendation": "Kissaten junto a Shirakawa, abre 7:00-17:00 y cierra martes. Cream soda y sándwich de huevo.",
+              "locationQuery": "Yamamoto Kissa Shirakawa Gion Kyoto",
+              "meal": "merienda",
+              "price": "¥900-1.500",
+              "suggestedTime": "16:00"
+            },
+            {
+              "id": "rest-0106-r2",
+              "name": "Soba Rojina",
+              "specialty": "Soba kioto, Bib Gourmand",
+              "recommendation": "Soba de autor con sake y platos pequeños; cena con reserva (sin reserva en el almuerzo). Prohíbe fumar en las mesas. A 10 min a pie del ayuntamiento de Kioto, no en Pontocho.",
+              "locationQuery": "Soba Rojina Kyoto",
+              "meal": "cena",
+              "top": true,
+              "reservation": "recommended",
+              "reserveHow": "Reserva solo para la cena; ver ficha Tabelog",
+              "price": "¥2.000-3.500",
+              "suggestedTime": "18:00",
+              "verify": true
+            },
+            {
+              "id": "rest-17-3",
+              "name": "Gyoza Hohei",
+              "specialty": "Gyozas de Gion",
+              "recommendation": "Gyozas crujientes recomendadas por la guía Michelin en pleno Gion.",
+              "locationQuery": "Gyoza Hohei Gion",
+              "meal": "cena",
+              "price": "¥1.200-2.000",
+              "suggestedTime": "18:00"
             },
             {
               "id": "rest-17-2",
@@ -4396,21 +4795,6 @@ export const TRIP_DATA: TripItinerary = {
               "specialty": "Okonomiyaki & Monjayaki",
               "recommendation": "Restaurante con vistas al canal de Shirakawa en Gion.",
               "locationQuery": "Gion Tanto Kyoto"
-            },
-            {
-              "id": "rest-17-3",
-              "name": "Gyoza Hohei",
-              "specialty": "Gyozas de Gion",
-              "recommendation": "Gyozas crujientes recomendadas por la guía Michelin en pleno Gion.",
-              "locationQuery": "Gyoza Hohei Gion"
-            },
-            {
-              "id": "rest-17-4",
-              "name": "Yamaneko Gion Craft Beer and Sake Bar Izakaya",
-              "specialty": "Izakaya Artesanal, Cerveza Craft & Sake",
-              "recommendation": "Parada técnica o cena en Gion para disfrutar de tapas japonesas caseras, cervezas artesanales y sakes locales en un callejón tradicional.",
-              "locationQuery": "Yamaneko Gion Kyoto",
-              "url": "https://maps.app.goo.gl/AUqZUQeo4r94oEt79"
             }
           ],
           "planNote": "Empezad pronto en Kiyomizu-dera y bajad por Sannenzaka y Ninenzaka (la tienda Ghibli Donguri abre hacia las 10:00). Terminad en Gion al atardecer, con Hanamikoji, y cenad en Pontocho. Nintendo ya está resuelto el día 2.",

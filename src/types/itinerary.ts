@@ -92,6 +92,7 @@ export interface RestaurantItem {
   price?: string; // precio aproximado por persona, p.ej. "¥1.000-1.500"
   kidFriendly?: boolean;
   suggestedTime?: string; // hora orientativa, p.ej. "12:45"
+  booked?: boolean; // reserva ya hecha
   verify?: boolean; // datos por confirmar (horario, cierre) antes de ir
 }
 
