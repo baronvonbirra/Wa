@@ -25,7 +25,7 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     description: 'Despegue desde Málaga (AGP) ✈️ Tokio (HND).',
     isUnlocked: (ids) => ids.includes('act-0-1')
   },
-  // Etapa 1: Tokio (Primera Parte), Disney y Nikko
+  // Etapa 1: Tokio (Primera Parte), Disney y Tsukuba
   {
     id: 'haneda-badge',
     name: 'Sello Konnichiwa Japón',
@@ -137,34 +137,44 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-4-15') || ids.includes('act-4-16')
   },
   {
-    id: 'monkeys-badge',
-    name: 'Sello Sabiduría Ancestral',
-    achievementName: 'Los Tres Monos de Nikko',
-    icon: '🙈',
-    stage: 'Etapa 1 • Nikko',
+    id: 'space-dome-badge',
+    name: 'Sello Astronauta',
+    achievementName: 'Cuenta Atrás en Tsukuba',
+    icon: '🚀',
+    stage: 'Etapa 1 • Tsukuba',
     stageGroup: 'Etapa 1',
-    description: 'Santuario Tōshō-gū (Nikko).',
+    description: 'JAXA Tsukuba Space Center: Space Dome y cohete H-II.',
     isUnlocked: (ids) => ids.includes('act-5-1')
   },
   {
-    id: 'kegon-badge',
-    name: 'Sello Cascada Kegon',
-    achievementName: 'El Rugido del Agua',
-    icon: '💦',
-    stage: 'Etapa 1 • Nikko',
+    id: 'kibo-control-badge',
+    name: 'Sello Control de Misión',
+    achievementName: 'Hola, Estación Espacial',
+    icon: '🛰️',
+    stage: 'Etapa 1 • Tsukuba',
     stageGroup: 'Etapa 1',
-    description: 'Cascada Kegon y Lago Chuzenji (Nikko).',
-    isUnlocked: (ids) => ids.includes('act-5-3')
+    description: 'Visita guiada JAXA: sala de control de Kibo.',
+    isUnlocked: (ids) => ids.includes('act-5-2')
   },
   {
-    id: 'utsunomiya-gyoza-badge',
-    name: 'Sello Maestro Gyoza',
-    achievementName: 'Cena de Utsunomiya',
-    icon: '🥟',
-    stage: 'Etapa 1 • Utsunomiya',
+    id: 'nagareyama-mirin-badge',
+    name: 'Sello Dulce Mirin',
+    achievementName: 'Pueblo de Comerciantes',
+    icon: '🍶',
+    stage: 'Etapa 1 • Nagareyama',
     stageGroup: 'Etapa 1',
-    description: 'Parada de gyozas en Utsunomiya.',
+    description: 'Casco antiguo de Nagareyama (mirin y casas Edo).',
     isUnlocked: (ids) => ids.includes('act-5-4')
+  },
+  {
+    id: 'kitasenju-christmas-badge',
+    name: 'Sello Navidad en Kita-Senju',
+    achievementName: 'Cena de Navidad Japonesa',
+    icon: '🎄',
+    stage: 'Etapa 1 • Kita-Senju',
+    stageGroup: 'Etapa 1',
+    description: 'Cena del 25 de diciembre en Kita-Senju.',
+    isUnlocked: (ids) => ids.includes('act-5-5')
   },
   {
     id: 'lantern-badge',

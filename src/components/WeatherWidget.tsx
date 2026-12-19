@@ -24,7 +24,7 @@ import {
   Radio
 } from 'lucide-react';
 
-// Day trips (Nikko, Nara, Kamakura) use the weather of the destination, not of the hotel
+// Day trips (Tsukuba, Nara, Kamakura) use the weather of the destination, not of the hotel
 const coordsForDay = (day: DayItinerary, accommodation?: Accommodation | null): WeatherCoordinates =>
   day.weatherLocation ? resolveCoordinates(day.weatherLocation) : resolveCoordinates(day.location, accommodation?.id);
 

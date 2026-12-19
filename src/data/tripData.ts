@@ -187,7 +187,7 @@ export const TRIP_DATA: TripItinerary = {
     },
     {
       "stage_id": 1,
-      "name": "Tokio (Primera Parte), Disney y Nikko",
+      "name": "Tokio (Primera Parte), Disney y Tsukuba",
       "subtitle": "Etapa 1",
       "dateRange": "21 – 27 Dic",
       "start_date": "2026-12-21",
@@ -1289,264 +1289,330 @@ export const TRIP_DATA: TripItinerary = {
           "date": "2026-12-25",
           "formattedDate": "Viernes, 25 de Diciembre de 2026",
           "shortDate": "25 Dic",
-          "title": "Nikko y gyozas en Utsunomiya",
+          "title": "Tsukuba Space Center, Nagareyama y Kita-Senju",
           "location": "Tokyo",
           "accommodationId": "hotel-2",
-          "weatherLocation": "Nikko",
+          "weatherLocation": "Tsukuba",
           "activities": [
             {
-              "id": "act-5-2",
-              "title": "Puente Shinkyo (Nikko)",
-              "locationQuery": "Shinkyo Bridge Nikko",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Puente Shinkyo",
-                "subtitle": "25 de Diciembre • Nikko",
-                "summary": "Un fotogénico puente sagrado lacado en rojo que cruza el río Daiya en la entrada de los templos de Nikko.",
-                "pills": [
-                  {
-                    "label": "Leyenda Sagrada",
-                    "text": "Según la leyenda, el monje Shodo Shonin cruzó el río embravecido sobre el lomo de dos serpientes gigantes transformadas en puente.",
-                    "type": "cultural"
-                  }
-                ]
-              },
-              "suggestedTime": "09:15"
-            },
-            {
               "id": "act-5-1",
-              "title": "Santuario Tōshō-gū (Nikko)",
-              "locationQuery": "Nikko Toshogu Shrine",
-              "type": "sights",
-              "learnInfo": {
-                "title": "Santuario Tōshō-gū (Nikko)",
-                "subtitle": "25 de Diciembre • Nikko",
-                "summary": "El lugar de descanso eterno del gran shōgun Tokugawa Ieyasu, declarado Patrimonio de la Humanidad.",
-                "pills": [
-                  {
-                    "label": "Dato Artístico/Kawaii",
-                    "text": "Aquí se encuentra el famoso grabado en madera de los Tres Monos Sabios (Mizaru, Kikazaru y Iwazaru): 'No ver el mal, no oír el mal, no decir el mal'.",
-                    "type": "historical"
-                  }
-                ]
-              },
-              "suggestedTime": "09:30"
-            },
-            {
-              "id": "act-5-5",
-              "title": "Templo Rinno-ji y Taiyu-in (Nikko)",
-              "locationQuery": "Rinnoji Temple Nikko",
+              "title": "JAXA Tsukuba Space Center: Space Dome y cohete H-II",
+              "locationQuery": "JAXA Tsukuba Space Center Space Dome",
               "type": "culture",
-              "suggestedTime": "11:30",
+              "suggestedTime": "10:00",
               "practical": {
-                "hours": "8:00–16:00 (invierno)",
-                "note": "Comprobar apertura: los horarios de invierno cierran antes."
+                "hours": "10:00–17:00",
+                "reservation": "none",
+                "note": "Entrada gratuita y sin reserva para el Space Dome, la tienda Planet Cube y el cohete H-II de Rocket Plaza. Cierra días sueltos y del 29 dic al 3 ene: comprobar el calendario oficial o llamar al 029-868-2023. Audioguía en inglés en el móvil."
               },
               "learnInfo": {
-                "title": "Rinnō-ji y Taiyū-in",
-                "subtitle": "Nikko",
-                "summary": "Rinnō-ji es el templo más importante de Nikko y Taiyū-in guarda la tumba del tercer shogun Tokugawa.",
+                "title": "JAXA Tsukuba Space Center",
+                "subtitle": "25 de Diciembre • Tsukuba",
+                "summary": "El mayor centro de investigación espacial de Japón. En el Space Dome hay réplicas de satélites y motores de cohete, y en el exterior un cohete H-II de unos 50 m.",
                 "pills": [
                   {
-                    "label": "Dato Histórico",
-                    "text": "Rinnō-ji fue fundado en el año 766 por el monje Shōdō. Su sala Sanbutsudō guarda tres grandes budas dorados.",
-                    "type": "historical"
+                    "label": "Dato Espacial",
+                    "text": "El cohete H-II de la entrada mide unos 50 metros y pesa 260 toneladas. Se construyó para pruebas en tierra.",
+                    "type": "funFact"
                   },
                   {
-                    "label": "Curiosidad",
-                    "text": "Taiyū-in es el mausoleo de Tokugawa Iemitsu, nieto de Ieyasu. Es más pequeño que Tōshō-gū pero igual de decorado.",
-                    "type": "cultural"
+                    "label": "Misión de los peques",
+                    "text": "Buscad el módulo Kibo, el laboratorio japonés de la Estación Espacial Internacional, y la comida de astronautas de la tienda Planet Cube.",
+                    "type": "general"
                   }
                 ]
               }
             },
             {
-              "id": "act-5-6",
-              "title": "Abismo Kanmangafuchi y Jizo de piedra (Nikko)",
-              "locationQuery": "Kanmangafuchi Abyss Nikko",
-              "type": "sights",
-              "suggestedTime": "13:30",
+              "id": "act-5-2",
+              "title": "Visita guiada JAXA: sala de control de Kibo (reservar)",
+              "locationQuery": "JAXA Tsukuba Space Center",
+              "type": "culture",
+              "suggestedTime": "11:30",
               "practical": {
-                "note": "Paseo corto por un camino junto al río con estatuas de Jizo. Se puede saltar si cae nieve."
+                "hours": "11:30 (70 min). También a las 15:00",
+                "reservation": "required",
+                "bookingUrl": "https://tksc-spacedome.revn.jp/",
+                "note": "Solo con reserva online (40 plazas por turno, cierra 1 h antes). ¥500 adultos solo en efectivo, menores de 18 gratis (a partir de 12 años llevar documento de identidad). Vídeo en japonés con subtítulos en inglés; consultar por el formulario si el autobús interior admite una silla de ruedas, por el pie de Lily.",
+                "warning": "Reservar cuanto antes: la web no muestra disponibilidad pública para el 25 dic."
               },
               "learnInfo": {
-                "title": "Abismo Kanmangafuchi",
-                "subtitle": "Nikko",
-                "summary": "Un sendero junto al río Daiya con una larga fila de estatuas de piedra del bodhisattva Jizō.",
+                "title": "Visita guiada de JAXA",
+                "subtitle": "Tsukuba",
+                "summary": "Recorrido de unos 70 minutos con vídeo introductorio, el edificio de entrenamiento de astronautas y la sala de control de Kibo.",
                 "pills": [
                   {
-                    "label": "Geografía",
-                    "text": "El desfiladero se formó con la lava de una erupción del monte Nantai hace siglos.",
-                    "type": "geography"
-                  },
-                  {
-                    "label": "Curiosidad Divertida",
-                    "text": "Dicen que las estatuas de Jizō cambian de número cada vez que se cuentan. ¡Contadlas los niños!",
-                    "type": "funFact"
+                    "label": "Dato Espacial",
+                    "text": "Desde esta sala de control se opera el laboratorio japonés Kibo que orbita la Tierra en la Estación Espacial Internacional.",
+                    "type": "general"
                   }
                 ]
               }
             },
             {
               "id": "act-5-3",
-              "title": "Opción · Cascada Kegon y lago Chuzenji (Nikko)",
-              "locationQuery": "Kegon Falls Nikko",
-              "type": "sights",
+              "title": "Comida en Tsukuba Center",
+              "locationQuery": "Tsukuba Station Q't",
+              "type": "food",
+              "suggestedTime": "13:20",
               "learnInfo": {
-                "title": "Cascada Kegon y Lago Chuzenji",
-                "subtitle": "25 de Diciembre • Nikko",
-                "summary": "Una impresionante caída de agua de casi 100 metros de altura que descarga las aguas del lago volcánico Chuzenji.",
+                "title": "Comida en Tsukuba",
+                "subtitle": "25 de Diciembre • Tsukuba",
+                "summary": "Tsukuba es una ciudad planificada y muy llana, con restaurantes junto a la estación. Comed con calma antes de volver.",
                 "pills": [
                   {
-                    "label": "Naturaleza Espectacular",
-                    "text": "Se puede bajar en un ascensor especial dentro de la roca de la montaña para ver la fuerza de la cascada a nivel del suelo.",
-                    "type": "geography"
+                    "label": "Ciudad Científica",
+                    "text": "Tsukuba se construyó en los años 60 para reunir institutos de investigación y universidades.",
+                    "type": "historical"
                   }
                 ]
-              },
-              "suggestedTime": "14:30"
+              }
             },
             {
               "id": "act-5-4",
-              "title": "Parada gastronómica y cena de gyozas en Utsunomiya",
-              "locationQuery": "Utsunomiya Station Gyoza",
-              "type": "food",
+              "title": "Opción · Casco antiguo de Nagareyama (mirin y casas antiguas)",
+              "locationQuery": "Nagareyama Honcho Shiro-mirin Museum",
+              "type": "sights",
+              "suggestedTime": "15:30",
+              "practical": {
+                "note": "Solo si salís de Tsukuba hacia las 14:30. Anochece sobre las 16:30 y muchos sitios cierran entre las 16:00 y las 17:00. Recorrido mínimo: Museo del Shiro-mirin con helado de mirin, paneles de Kikkoman en Honcho, tienda Akimoto y faroles al anochecer. Cierran los lunes. La casa de Kondo Isami está en obras."
+              },
               "learnInfo": {
-                "title": "Utsunomiya (La Capital de la Gyoza)",
-                "subtitle": "25 de Diciembre • Utsunomiya",
-                "summary": "Ciudad famosa en todo Japón por sus empanadillas al vapor y a la plancha (gyozas). ¡Incluso tienen una estatua de piedra con forma de gyoza en la estación!",
+                "title": "Nagareyama (Honcho)",
+                "subtitle": "Chiba",
+                "summary": "Antiguo pueblo de comerciantes famoso por el mirin, con casas de la época Edo, tiendas de siempre y poco turismo.",
                 "pills": [
                   {
-                    "label": "Gastronomía",
-                    "text": "Los habitantes de Utsunomiya consumen más gyozas al año que en cualquier otra ciudad japonesa. ¡Probaréis variedades a la plancha, fritas y en sopa!",
+                    "label": "Sabor local",
+                    "text": "En el museo del Shiro-mirin se vende helado soft con mirin, una especialidad local.",
                     "type": "funFact"
+                  },
+                  {
+                    "label": "Faroles",
+                    "text": "Al anochecer se encienden más de cien faroles de papel en el barrio (fechas sin confirmar).",
+                    "type": "cultural"
                   }
                 ]
-              },
-              "suggestedTime": "17:00"
-            }
-          ],
-          "shops": [
+              }
+            },
             {
-              "id": "shop-5-1",
-              "name": "Nikko Kaido Shopping Street",
-              "category": "Artesanía y Dulces",
-              "note": "Probar Yuba (piel de tofu) y recuerdos tallados en madera.",
-              "locationQuery": "Nikko Station Shopping Street"
+              "id": "act-5-5",
+              "title": "Cena de Navidad en Kita-Senju",
+              "locationQuery": "Kita-Senju Station West Exit",
+              "type": "food",
+              "suggestedTime": "17:45",
+              "learnInfo": {
+                "title": "Kita-Senju",
+                "subtitle": "25 de Diciembre • Tokio",
+                "summary": "Antigua ciudad-posta del camino de Nikko y Mito, con calles tradicionales de comercio y muchos izakayas y sitios de barrio.",
+                "pills": [
+                  {
+                    "label": "Historia",
+                    "text": "Kita-Senju fue la primera posta del camino Nikko Kaido en la época Edo, la misma ruta que iba hacia Nikko.",
+                    "type": "historical"
+                  }
+                ]
+              }
             }
           ],
+          "shops": [],
           "restaurants": [
             {
-              "id": "rest-1225-r1",
-              "name": "Nikko Yubamaki ZEN",
-              "specialty": "Yuba y cocina de tofu de Nikko",
-              "recommendation": "El mejor valorado de Nikko en su categoría (Tabelog 3.49). Comida 11:00-15:00 (último pedido 14:30), cierra los martes, abre el viernes 25. Menús desde ¥2.000. Los niños pueden comer yuba frita o arroz; la cena es solo con reserva.",
-              "locationQuery": "Nikko Yubamaki ZEN Nikko",
-              "meal": "comida",
+              "id": "rest-1225-s1",
+              "name": "Sakanasama Kita-Senju Honten",
+              "specialty": "Pescado fresco, shabu-shabu de pargo y kamameshi",
+              "recommendation": "Izakaya de pescado con vajilla infantil, sala sin humo y una sala privada para 10. Tabelog 3.43. Shabu-shabu de pargo o buri ¥2.750 por persona, kamameshi de dorada ¥1.518. Abre a las 17:00 (el 25 cae viernes). Está en un 2º piso y no consta ascensor (preguntar por el pie de Lily).",
+              "locationQuery": "Sakanasama Kita-Senju Honten",
+              "meal": "cena",
               "top": true,
               "reservation": "recommended",
-              "reserveHow": "Teléfono 0288-53-3470 (los asientos se pueden reservar).",
-              "price": "¥2.000-3.500",
-              "suggestedTime": "12:30"
+              "reserveHow": "Online en Gurunavi (r.gnavi.co.jp/p735401) o teléfono 050-5486-5030. Preguntar por opción vegetariana (dashi ok); cancelar el día antes cuesta el 30%.",
+              "price": "¥3.800 p.p.",
+              "kidFriendly": true,
+              "suggestedTime": "17:45",
+              "verify": true
             },
             {
-              "id": "rest-5-2",
-              "name": "Hippari Dako Nikko",
-              "specialty": "Soba & Noodles",
-              "recommendation": "Local acogedor famoso entre viajeros cerca de Shinkyo Bridge.",
-              "locationQuery": "Hippari Dako Nikko",
+              "id": "rest-1225-s2",
+              "name": "Kashiwaya (きそば柏屋)",
+              "specialty": "Soba de barrio desde 1904",
+              "recommendation": "Plan B sencillo y muy bueno para Merche: soba y udon de verduras con caldo de dashi. Tabelog 3.48. Platos de ¥1.000-1.600. Solo efectivo. Horario 11:00-20:00 (un listado indica cierre los miércoles, el viernes debería abrir).",
+              "locationQuery": "Kashiwaya Soba Kita-Senju",
+              "meal": "cena",
+              "reservation": "none",
+              "price": "¥1.000-1.600",
+              "suggestedTime": "17:30",
+              "verify": true
+            },
+            {
+              "id": "rest-1225-s3",
+              "name": "Kaiten Sushi Misaki (edificio de la estación)",
+              "specialty": "Sushi rotatorio",
+              "recommendation": "Plan C si el pie duele o vais cansados: está en el edificio de la propia estación, sin caminar. Sin humo, abierto 7:00-23:00 sin día de cierre. Platos desde ¥119. Pocas opciones vegetarianas.",
+              "locationQuery": "Kaiten Sushi Misaki Kita-Senju",
+              "meal": "cena",
+              "reservation": "none",
+              "price": "¥1.000-3.000 p.p.",
+              "kidFriendly": true,
+              "suggestedTime": "18:00",
+              "verify": true
+            },
+            {
+              "id": "rest-1225-s4",
+              "name": "Tempura Tsunahachi (Marui, 9º piso)",
+              "specialty": "Tempura",
+              "recommendation": "Cadena de tempura a un minuto de la salida oeste, sin humo, en un edificio con ascensores. Tempura de verduras posible para Merche (el tentsuyu lleva dashi). Unos ¥5.000 p.p. Sin reserva online confirmada.",
+              "locationQuery": "Tempura Tsunahachi Kita-Senju Marui",
+              "meal": "cena",
+              "reservation": "recommended",
+              "reserveHow": "Teléfono 050-5385-7577.",
+              "price": "¥5.000 p.p.",
+              "suggestedTime": "18:00",
+              "verify": true
+            },
+            {
+              "id": "rest-1225-t1",
+              "name": "Tsukuba Soba Monogatari (BiVi, 2º piso)",
+              "specialty": "Soba",
+              "recommendation": "Soba junto a la estación de Tsukuba, abierto todo el día. Para Merche, soba o udon con dashi. Horario del 25 sin confirmar.",
+              "locationQuery": "Tsukuba Soba Monogatari BiVi Tsukuba",
               "meal": "comida",
+              "reservation": "none",
               "price": "¥1.000-1.500",
-              "suggestedTime": "12:00",
+              "suggestedTime": "13:20",
               "verify": true
             },
             {
-              "id": "rest-1225-r2",
-              "name": "Hongu Cafe",
-              "specialty": "Café con dulces japoneses",
-              "recommendation": "Café junto a la entrada de la zona de templos (Tabelog 3.39). Pudin de matcha ¥550 y dumplings de artemisa ¥500; sopa de almejas en pan ¥1.200 si hay hambre. Cierra los jueves, abre el viernes.",
-              "locationQuery": "Hongu Cafe Nikko",
-              "meal": "merienda",
-              "top": true,
+              "id": "rest-1225-t2",
+              "name": "Berry Berry Cafe (Q't, planta 1)",
+              "specialty": "Cafetería en la zona de restauración",
+              "recommendation": "La opción más fácil con niños y poca caminata, en la zona de restauración de Q't. Menos de ¥1.000 p.p.",
+              "locationQuery": "Berry Berry Cafe Q't Tsukuba",
+              "meal": "comida",
+              "reservation": "none",
+              "price": "< ¥1.000",
+              "kidFriendly": true,
+              "suggestedTime": "13:20",
+              "verify": true
+            },
+            {
+              "id": "rest-1225-t3",
+              "name": "Saino (Q't, planta 3)",
+              "specialty": "Cocina india",
+              "recommendation": "Plan B para Merche si el soba no convence: la cocina india suele tener platos vegetarianos. Admite reserva online. Hay que comprobar la carta.",
+              "locationQuery": "Saino Q't Tsukuba",
+              "meal": "comida",
+              "reservation": "none",
               "price": "¥1.000-1.999",
-              "suggestedTime": "14:15",
+              "suggestedTime": "13:20",
               "verify": true
             },
             {
-              "id": "rest-1225-r3",
-              "name": "Gyoza Kaikan Honten",
-              "specialty": "Gyoza de Utsunomiya",
-              "recommendation": "Gyozas de Utsunomiya en una casa histórica. Horario Mar-Sáb 17:00-20:00 (último pedido 19:30), acepta reservas; abre el viernes 25. Unos ¥1.500 por persona. Cenar entre 17:00 y 18:15 para el shinkansen de las 19:00.",
-              "locationQuery": "Gyoza Kaikan Utsunomiya Koshido",
-              "meal": "cena",
-              "top": true,
-              "reservation": "recommended",
-              "reserveHow": "Teléfono +81 28-663-0947; reservar para las 17:00.",
-              "price": "¥1.200-1.800",
-              "suggestedTime": "17:00"
-            },
-            {
-              "id": "rest-1225-r4",
-              "name": "Orion Gyoza Utsunomiya Ekimae Dori",
-              "specialty": "Gyoza y cocina china casera",
-              "recommendation": "Plan B a unos 150 m de la estación, abierto a diario: comida 11:30-15:00 y cena 17:00-23:00 según fuente de usuarios. Opción segura si el otro está lleno.",
-              "locationQuery": "Orion Gyoza Utsunomiya Ekimae",
-              "meal": "cena",
-              "price": "¥1.500-2.500",
-              "suggestedTime": "17:00",
+              "id": "rest-1225-n1",
+              "name": "Museo del Shiro-mirin y helado de mirin (Nagareyama)",
+              "specialty": "Helado soft de mirin (¥480)",
+              "recommendation": "Merienda en Honcho si hacéis la parada en Nagareyama. Museo 9:00-17:00 (cierra los lunes), sala de pago ¥300 adultos y ¥150 primaria; los preescolares entran gratis. Confirmar el horario del 25.",
+              "locationQuery": "Shiro Mirin Museum Nagareyama",
+              "meal": "merienda",
+              "reservation": "none",
+              "price": "¥480",
+              "suggestedTime": "15:45",
               "verify": true
             }
           ],
-          "planNote": "Salid temprano: Toshogu abre hacia las 8:00 y cierra en invierno hacia las 16:00. Primero el puente y Toshogu con los tres monos y el gato durmiente, luego Rinno-ji y Taiyu-in, comida de yuba y, si hay luz y no hay hielo, el abismo Kanmangafuchi. Vuelta con gyozas en Utsunomiya.",
-          "planB": "Con nieve o alerta de hielo en la carretera Irohazaka, Kegon y Chuzenji se descartan: el día ya está completo con el pueblo de Nikko.",
+          "planNote": "Esquema del día: TX de Akihabara a Tsukuba (45 min) hacia las 08:30, bus Kantetsu 21A hasta la parada de 物質・材料研究機構 (a 1 minuto del JAXA), Space Dome desde las 10:00 y visita guiada a las 11:30 (reservar). Comida en Tsukuba sobre las 13:20 y TX de vuelta hacia las 14:30. Punto de decisión: si vais bien de tiempo, bajad en Nagareyama-Otakanomori y haced el paseo corto por Honcho; si no, seguid en TX hasta Kita-Senju. Cena sobre las 17:45. Anochece sobre las 16:30.",
+          "planB": "Si el pie de Lily no aguanta o se retrasa la visita: saltad Nagareyama, id directos en TX a Kita-Senju y cenad en Kashiwaya o en el sushi kaiten de la estación, sin caminar. Si no hay plaza en el tour de las 11:30, probad el de las 15:00 (colocando entonces la comida antes) o haced solo el Space Dome, que no necesita reserva.",
           "transport": {
             "id": "transport-5",
-            "title": "Tokio → Nikko → Utsunomiya → Tokio",
+            "title": "Tokio → Tsukuba → (Nagareyama) → Kita-Senju → Tokio",
             "status": "pending",
             "passengers": "2 adultos y 2 niños",
-            "note": "Horarios orientativos: comprobad el tren exacto en Google Maps la víspera. Ida en Tobu (unas 2 h) y vuelta con parada en Utsunomiya para las gyozas.",
+            "note": "Horarios orientativos sin verificar: comprobad el TX exacto y el bus en Google Maps la víspera. Los menores de 12 años pagan media tarifa. Tarifas no verificadas; Akihabara–Asakusa en TX cuesta ¥230 adulto y ¥120 niño.",
             "segments": [
               {
                 "id": "transport-5-1",
-                "mode": "limited-express",
-                "label": "Tobu (Asakusa → Tobu-Nikko)",
-                "from": "Asakusa",
-                "fromKanji": "浅草駅",
-                "fromQuery": "Tobu Asakusa Station",
-                "to": "Tobu-Nikko",
-                "toKanji": "東武日光駅",
-                "toQuery": "Tobu Nikko Station",
-                "depart": "07:00",
-                "arrive": "09:00",
-                "note": "Unas 2 h. Con rápido se paga solo la tarifa básica; con Spacia/Revaty hay suplemento y asiento reservado."
+                "mode": "train",
+                "label": "JR Sobu (Asakusabashi → Akihabara)",
+                "from": "Asakusabashi",
+                "fromKanji": "浅草橋駅",
+                "fromQuery": "Asakusabashi Station",
+                "to": "Akihabara",
+                "toKanji": "秋葉原駅",
+                "toQuery": "Akihabara Station",
+                "depart": "08:10",
+                "arrive": "08:13",
+                "note": "Una parada. Caminad hasta la estación TX de Akihabara."
               },
               {
                 "id": "transport-5-2",
                 "mode": "train",
-                "label": "JR Nikko → Utsunomiya",
-                "from": "Nikko",
-                "fromKanji": "日光駅",
-                "fromQuery": "JR Nikko Station",
-                "to": "Utsunomiya",
-                "toKanji": "宇都宮駅",
-                "toQuery": "Utsunomiya Station",
-                "depart": "16:00",
-                "arrive": "16:45",
-                "note": "Unos 45 min. Mirad el último tren de la tarde antes de salir de Nikko."
+                "label": "Tsukuba Express Rápido (Akihabara → Tsukuba)",
+                "from": "Akihabara",
+                "fromKanji": "秋葉原駅",
+                "fromQuery": "Akihabara Station Tsukuba Express",
+                "to": "Tsukuba",
+                "toKanji": "つくば駅",
+                "toQuery": "Tsukuba Station",
+                "depart": "08:30",
+                "arrive": "09:15",
+                "note": "Unos 45 min en rápido. Elegid uno de los trenes que salen cada pocos minutos."
               },
               {
                 "id": "transport-5-3",
-                "mode": "shinkansen",
-                "label": "Shinkansen Utsunomiya → Ueno",
-                "from": "Utsunomiya",
-                "fromKanji": "宇都宮駅",
-                "fromQuery": "Utsunomiya Station",
-                "to": "Ueno",
-                "toKanji": "上野駅",
-                "toQuery": "Ueno Station",
-                "depart": "19:00",
-                "arrive": "19:50",
-                "note": "Unos 50 min. Desde Ueno, 10 min de metro/tren hasta Asakusabashi."
+                "mode": "bus",
+                "label": "Bus Kantetsu 21A (Tsukuba Center → JAXA)",
+                "from": "Tsukuba Center (parada 4)",
+                "fromKanji": "つくばセンター",
+                "fromQuery": "Tsukuba Center Bus Terminal",
+                "to": "物質・材料研究機構 (JAXA)",
+                "toKanji": "物質・材料研究機構",
+                "toQuery": "JAXA Tsukuba Space Center",
+                "depart": "09:35",
+                "arrive": "09:45",
+                "detail": "Línea 21A, destino 荒川沖駅",
+                "note": "De 6 a 10 min. Taxi unos 10 min. Frecuencia y horario del viernes sin confirmar; la parada de vuelta es la de enfrente."
+              },
+              {
+                "id": "transport-5-4",
+                "mode": "train",
+                "label": "Tsukuba Express (Tsukuba → Nagareyama-Otakanomori)",
+                "from": "Tsukuba",
+                "fromKanji": "つくば駅",
+                "fromQuery": "Tsukuba Station",
+                "to": "Nagareyama-Otakanomori",
+                "toKanji": "流山おおたかの森駅",
+                "toQuery": "Nagareyama-Otakanomori Station",
+                "depart": "14:30",
+                "arrive": "15:00",
+                "note": "Para la opción Nagareyama. Después bus, tren Tobu o taxi hasta el casco antiguo (unos 15-20 min): comprobadlo en Google Maps."
+              },
+              {
+                "id": "transport-5-5",
+                "mode": "train",
+                "label": "Tsukuba Express (Nagareyama-Otakanomori → Kita-Senju)",
+                "from": "Nagareyama-Otakanomori",
+                "fromKanji": "流山おおたかの森駅",
+                "fromQuery": "Nagareyama-Otakanomori Station",
+                "to": "Kita-Senju",
+                "toKanji": "北千住駅",
+                "toQuery": "Kita-Senju Station",
+                "depart": "17:10",
+                "arrive": "17:25",
+                "note": "15 min y ¥580 adulto en TX rápido. Si no hacéis Nagareyama, id directo de Tsukuba a Kita-Senju."
+              },
+              {
+                "id": "transport-5-6",
+                "mode": "metro",
+                "label": "Vuelta al hotel (Kita-Senju → Asakusabashi)",
+                "from": "Kita-Senju",
+                "fromKanji": "北千住駅",
+                "fromQuery": "Kita-Senju Station",
+                "to": "Asakusabashi",
+                "toKanji": "浅草橋駅",
+                "toQuery": "Asakusabashi Station",
+                "depart": "20:00",
+                "arrive": "20:30",
+                "note": "Con TX hasta Asakusa (6 min) y andando, o JR hasta Akihabara y Sobu. Comprobad la mejor opción en Google Maps."
               }
             ]
           }

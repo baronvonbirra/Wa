@@ -148,6 +148,12 @@ export const LOCATION_COORDINATES: Record<string, WeatherCoordinates> = {
     locationName: 'Nikko',
     areaDescription: 'Santuarios de Nikko / Prefectura de Tochigi (el lago Chuzenji está más alto y más frío)'
   },
+  Tsukuba: {
+    latitude: 36.0835,
+    longitude: 140.1112,
+    locationName: 'Tsukuba',
+    areaDescription: 'Ciudad de la ciencia / Prefectura de Ibaraki (JAXA, a unos 50 km al noreste de Tokio)'
+  },
   Nara: {
     latitude: 34.6851,
     longitude: 135.8048,

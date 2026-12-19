@@ -25,6 +25,16 @@ export const TODO_CATEGORIES: TodoCategory[] = [
         id: 'task-dec-01-pokemon',
         categoryId: 'entradas-parques',
         text: '1 de diciembre de 2026 (10:00 h): Reserva de mesa en el Pokémon Café de Osaka (para la visita del 9 de enero).'
+      },
+      {
+        id: 'task-jaxa-tour',
+        categoryId: 'entradas-parques',
+        text: 'Cuanto antes: Reservar la visita guiada de JAXA Tsukuba Space Center del 25 de diciembre (11:30 o 15:00) en tksc-spacedome.revn.jp. Plazas limitadas (40 por turno) y cierra 1 hora antes. ¥500 adultos solo en efectivo, menores de 18 gratis.'
+      },
+      {
+        id: 'task-sakanasama-1225',
+        categoryId: 'entradas-parques',
+        text: 'Reservar la cena del 25 de diciembre en Sakanasama Kita-Senju (Gurunavi o teléfono 050-5486-5030): para 4 personas hacia las 17:45, preguntando por opción vegetariana y planta baja o ascensor.'
       }
     ]
   },

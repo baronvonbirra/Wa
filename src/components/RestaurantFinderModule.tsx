@@ -127,7 +127,8 @@ export const NEIGHBORHOODS: Neighborhood[] = [
   { id: 'osaka-shinsaibashi', name: 'Shinsaibashi / Amemura', city: 'Osaka', searchSuffix: 'Shinsaibashi Osaka' },
   { id: 'takayama', name: 'Centro Histórico Takayama', city: 'Takayama', searchSuffix: 'Takayama Gifu' },
   { id: 'kawaguchiko', name: 'Lago Kawaguchiko / Fuji', city: 'Kawaguchiko', searchSuffix: 'Kawaguchiko Yamanashi' },
-  { id: 'nikko', name: 'Nikko / Utsunomiya', city: 'Nikko', searchSuffix: 'Nikko Tochigi' },
+  { id: 'kita-senju', name: 'Kita-Senju', city: 'Tokio', searchSuffix: 'Kita-Senju Tokyo' },
+  { id: 'tsukuba', name: 'Tsukuba / Nagareyama', city: 'Tsukuba', searchSuffix: 'Tsukuba Ibaraki' },
   { id: 'kamakura', name: 'Kamakura', city: 'Kamakura', searchSuffix: 'Kamakura Kanagawa' },
   { id: 'nara', name: 'Nara Centro', city: 'Nara', searchSuffix: 'Nara Park Nara' }
 ];
@@ -652,7 +653,7 @@ export const RestaurantFinderModule: React.FC = () => {
 
               {/* City Filter Pills */}
               <div className="flex flex-wrap gap-1.5">
-                {['all', 'Tokyo', 'Kyoto', 'Osaka', 'Takayama', 'Fujikawaguchiko', 'Nikko', 'Nara'].map(
+                {['all', 'Tokyo', 'Kyoto', 'Osaka', 'Takayama', 'Fujikawaguchiko', 'Tsukuba', 'Nara'].map(
                   (city) => (
                     <button
                       key={city}
