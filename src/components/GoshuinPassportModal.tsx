@@ -147,13 +147,13 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     isUnlocked: (ids) => ids.includes('act-5-1')
   },
   {
-    id: 'kibo-control-badge',
-    name: 'Sello Control de Misión',
-    achievementName: 'Hola, Estación Espacial',
-    icon: '🛰️',
+    id: 'expo-center-badge',
+    name: 'Sello Joven Científico',
+    achievementName: 'Ciudad de la Ciencia',
+    icon: '🔭',
     stage: 'Etapa 1 • Tsukuba',
     stageGroup: 'Etapa 1',
-    description: 'Visita guiada JAXA: sala de control de Kibo.',
+    description: 'Tsukuba Expo Center.',
     isUnlocked: (ids) => ids.includes('act-5-2')
   },
   {
@@ -164,7 +164,17 @@ export const FEATURED_BADGES: FeaturedBadge[] = [
     stage: 'Etapa 1 • Nagareyama',
     stageGroup: 'Etapa 1',
     description: 'Casco antiguo de Nagareyama (mirin y casas Edo).',
-    isUnlocked: (ids) => ids.includes('act-5-4')
+    isUnlocked: (ids) => ids.includes('act-5-4') || ids.includes('act-5-6')
+  },
+  {
+    id: 'otakanomori-lights-badge',
+    name: 'Sello Luces de Navidad',
+    achievementName: '200.000 Bombillas',
+    icon: '✨',
+    stage: 'Etapa 1 • Otakanomori',
+    stageGroup: 'Etapa 1',
+    description: 'Iluminación de Nagareyama-Otakanomori.',
+    isUnlocked: (ids) => ids.includes('act-5-10')
   },
   {
     id: 'kitasenju-christmas-badge',

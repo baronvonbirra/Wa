@@ -1303,7 +1303,7 @@ export const TRIP_DATA: TripItinerary = {
               "practical": {
                 "hours": "10:00–17:00",
                 "reservation": "none",
-                "note": "Entrada gratuita y sin reserva para el Space Dome, la tienda Planet Cube y el cohete H-II de Rocket Plaza. Cierra días sueltos y del 29 dic al 3 ene: comprobar el calendario oficial o llamar al 029-868-2023. Audioguía en inglés en el móvil."
+                "note": "Entrada gratuita y sin reserva para el Space Dome, la tienda Planet Cube y el cohete H-II de Rocket Plaza (sin visita guiada). Calcular unas 1 h 45 min. Cierra días sueltos y del 29 dic al 3 ene: comprobar el calendario oficial o llamar al 029-868-2023. Audioguía en inglés en el móvil. La tienda cierra a las 16:30."
               },
               "learnInfo": {
                 "title": "JAXA Tsukuba Space Center",
@@ -1317,7 +1317,7 @@ export const TRIP_DATA: TripItinerary = {
                   },
                   {
                     "label": "Misión de los peques",
-                    "text": "Buscad el módulo Kibo, el laboratorio japonés de la Estación Espacial Internacional, y la comida de astronautas de la tienda Planet Cube.",
+                    "text": "Buscad el modelo a escala real del módulo Kibo, el laboratorio japonés de la Estación Espacial Internacional, y la comida de astronautas de la tienda Planet Cube.",
                     "type": "general"
                   }
                 ]
@@ -1325,26 +1325,24 @@ export const TRIP_DATA: TripItinerary = {
             },
             {
               "id": "act-5-2",
-              "title": "Visita guiada JAXA: sala de control de Kibo (reservar)",
-              "locationQuery": "JAXA Tsukuba Space Center",
+              "title": "Tsukuba Expo Center (museo de ciencia y planetario)",
+              "locationQuery": "Tsukuba Expo Center",
               "type": "culture",
-              "suggestedTime": "11:30",
+              "suggestedTime": "12:15",
               "practical": {
-                "hours": "11:30 (70 min). También a las 15:00",
-                "reservation": "required",
-                "bookingUrl": "https://tksc-spacedome.revn.jp/",
-                "note": "Solo con reserva online (40 plazas por turno, cierra 1 h antes). ¥500 adultos solo en efectivo, menores de 18 gratis (a partir de 12 años llevar documento de identidad). Vídeo en japonés con subtítulos en inglés; consultar por el formulario si el autobús interior admite una silla de ruedas, por el pie de Lily.",
-                "warning": "Reservar cuanto antes: la web no muestra disponibilidad pública para el 25 dic."
+                "hours": "9:50–17:00 (última entrada 30 min antes)",
+                "reservation": "none",
+                "note": "A 5 min a pie de la estación de Tsukuba y de Tsukuba Center, en llano. Entrada de unos ¥600 adultos y ¥300 desde los 4 años (los menores de 4 gratis); el planetario se paga aparte por programa con la misma tarifa. Cierra los lunes y en fin de año: el viernes 25 debería estar abierto, confirmarlo. Si no os convence, alternativa gratuita: Geological Museum de AIST (9:30–16:30, necesita bus)."
               },
               "learnInfo": {
-                "title": "Visita guiada de JAXA",
-                "subtitle": "Tsukuba",
-                "summary": "Recorrido de unos 70 minutos con vídeo introductorio, el edificio de entrenamiento de astronautas y la sala de control de Kibo.",
+                "title": "Tsukuba Expo Center",
+                "subtitle": "25 de Diciembre • Tsukuba",
+                "summary": "Museo de ciencia heredero de la Expo de 1985, con exposiciones interactivas y un planetario. Es corto, llano y perfecto para niños de 5 y 9 años.",
                 "pills": [
                   {
-                    "label": "Dato Espacial",
-                    "text": "Desde esta sala de control se opera el laboratorio japonés Kibo que orbita la Tierra en la Estación Espacial Internacional.",
-                    "type": "general"
+                    "label": "Ciudad científica",
+                    "text": "Tsukuba se construyó en los años 60 para reunir institutos de investigación. En 1985 acogió la Expo Internacional de la Ciencia y la Tecnología.",
+                    "type": "historical"
                   }
                 ]
               }
@@ -1354,7 +1352,7 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Comida en Tsukuba Center",
               "locationQuery": "Tsukuba Station Q't",
               "type": "food",
-              "suggestedTime": "13:20",
+              "suggestedTime": "13:15",
               "learnInfo": {
                 "title": "Comida en Tsukuba",
                 "subtitle": "25 de Diciembre • Tsukuba",
@@ -1370,26 +1368,135 @@ export const TRIP_DATA: TripItinerary = {
             },
             {
               "id": "act-5-4",
-              "title": "Opción · Casco antiguo de Nagareyama (mirin y casas antiguas)",
-              "locationQuery": "Nagareyama Honcho Shiro-mirin Museum",
-              "type": "sights",
+              "title": "Nagareyama: Museo del Shiro-mirin y helado de mirin",
+              "locationQuery": "Shiro Mirin Museum Nagareyama",
+              "type": "food",
               "suggestedTime": "15:30",
               "practical": {
-                "note": "Solo si salís de Tsukuba hacia las 14:30. Anochece sobre las 16:30 y muchos sitios cierran entre las 16:00 y las 17:00. Recorrido mínimo: Museo del Shiro-mirin con helado de mirin, paneles de Kikkoman en Honcho, tienda Akimoto y faroles al anochecer. Cierran los lunes. La casa de Kondo Isami está en obras."
+                "hours": "9:00–17:00",
+                "note": "Museo gratuito en su tienda; la sala de pago (¥300 adultos, ¥150 primaria, preescolares gratis) puede requerir reserva: saltarla. En la tienda se vende helado soft de mirin (¥480). Cierra los lunes y en fin de año (fechas sin confirmar). Anochece hacia las 16:30."
               },
               "learnInfo": {
-                "title": "Nagareyama (Honcho)",
-                "subtitle": "Chiba",
-                "summary": "Antiguo pueblo de comerciantes famoso por el mirin, con casas de la época Edo, tiendas de siempre y poco turismo.",
+                "title": "Museo del Shiro-mirin",
+                "subtitle": "Nagareyama",
+                "summary": "Museo dedicado al mirin blanco, el licor de arroz dulce que dio fama a Nagareyama. En su tienda venden helado de mirin.",
                 "pills": [
                   {
                     "label": "Sabor local",
-                    "text": "En el museo del Shiro-mirin se vende helado soft con mirin, una especialidad local.",
+                    "text": "El mirin de Nagareyama se elabora desde hace más de 200 años. Aquí se usa incluso para helado y dulces.",
                     "type": "funFact"
-                  },
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-5-6",
+              "title": "Nagareyama: paneles de Kikkoman y calles de Honcho",
+              "locationQuery": "Nagareyama Honcho Machinaka Museum",
+              "type": "sights",
+              "suggestedTime": "15:50",
+              "practical": {
+                "note": "Exposición al aire libre y gratuita sobre la historia del mirin y la salsa de soja, junto a la antigua fábrica de Kikkoman. Se pasea por calles llanas de casas antiguas."
+              },
+              "learnInfo": {
+                "title": "Honcho, el casco antiguo",
+                "subtitle": "Nagareyama",
+                "summary": "Calles de la época Edo con casas de comerciantes, tiendas centenarias y paneles que cuentan la historia del mirin.",
+                "pills": [
                   {
-                    "label": "Faroles",
-                    "text": "Al anochecer se encienden más de cien faroles de papel en el barrio (fechas sin confirmar).",
+                    "label": "Historia",
+                    "text": "Nagareyama fue un puerto fluvial sobre el río Edo y un centro de mirin y salsa de soja que abastecía a la ciudad de Edo.",
+                    "type": "historical"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-5-7",
+              "title": "Nagareyama: tienda Akimoto (mirin y recuerdos)",
+              "locationQuery": "Akimoto Sake Shop Nagareyama",
+              "type": "shopping",
+              "suggestedTime": "16:05",
+              "practical": {
+                "hours": "8:30–17:30 (cerrado domingos y festivos)",
+                "note": "Tienda de mirin en el solar de la antigua casa Nagaokaya, último cuartel de Kondo Isami. Un mirin de 720 ml ronda los ¥1.100. Dato de un artículo sin fecha, confirmar."
+              },
+              "learnInfo": {
+                "title": "Akimoto",
+                "subtitle": "Nagareyama",
+                "summary": "Tienda de licores que vende mirin tradicional de Nagareyama, situada donde estuvo la residencia donde Kondo Isami, jefe del Shinsengumi, tuvo su último cuartel.",
+                "pills": [
+                  {
+                    "label": "Shinsengumi",
+                    "text": "Kondo Isami fue el líder del Shinsengumi, la guardia del shogun, y su último cuartel estuvo en Nagareyama.",
+                    "type": "historical"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-5-8",
+              "title": "Nagareyama: galería de caleidoscopios",
+              "locationQuery": "Nagareyama Kaleidoscope Gallery Museum",
+              "type": "culture",
+              "suggestedTime": "16:20",
+              "practical": {
+                "hours": "10:00–17:00",
+                "note": "Entrada gratuita, cierra los lunes y en fin de año (confirmar). Un artículo antiguo indica que \"Misegura\" cierra lunes y martes: si el viernes está cerrada, pasad solo por Asama o los faroles."
+              },
+              "learnInfo": {
+                "title": "Galería de caleidoscopios",
+                "subtitle": "Nagareyama",
+                "summary": "Pequeña galería de caleidoscopios en una casa tradicional de comerciantes. Entrada gratis y fácil de ver con niños.",
+                "pills": [
+                  {
+                    "label": "Para peques",
+                    "text": "Mirad cada caleidoscopio y elegid el que más os guste: todos crean dibujos distintos.",
+                    "type": "funFact"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-5-9",
+              "title": "Opción · Santuario Asama y farolillos al atardecer",
+              "locationQuery": "Asama Shrine Nagareyama",
+              "type": "sights",
+              "suggestedTime": "16:35",
+              "practical": {
+                "note": "Solo si el pie de Lily va bien: el fujizuka (réplica del monte Fuji) implica subir. A última hora se encienden unos 100 farolillos de papel en el barrio (fechas sin confirmar)."
+              },
+              "learnInfo": {
+                "title": "Santuario Asama",
+                "subtitle": "Nagareyama",
+                "summary": "Santuario de 1644 con un fujizuka, una pequeña réplica del monte Fuji que se puede subir.",
+                "pills": [
+                  {
+                    "label": "Curiosidad",
+                    "text": "Los fujizuka eran montañas artificiales a las que iban en peregrinación quienes no podían subir al verdadero Fuji.",
+                    "type": "cultural"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "act-5-10",
+              "title": "Iluminación de Nagareyama-Otakanomori (junto a la estación)",
+              "locationQuery": "Otakanomori Shopping Center Nagareyama",
+              "type": "sights",
+              "suggestedTime": "17:15",
+              "practical": {
+                "hours": "16:00–22:00 (3 nov 2026 – 14 feb 2027)",
+                "note": "Unas 200.000 luces en el centro comercial Otakanomori S.C., pegado a la estación TX, con mercado navideño. Parada corta antes de tomar el TX a Kita-Senju. Confirmar en otakanomori-sc.com o 04-7152-3333."
+              },
+              "learnInfo": {
+                "title": "Iluminación de Otakanomori",
+                "subtitle": "Nagareyama",
+                "summary": "Iluminación navideña de 200.000 luces junto a la estación Nagareyama-Otakanomori, con mercadillo de Navidad.",
+                "pills": [
+                  {
+                    "label": "Navidad japonesa",
+                    "text": "En Japón la Navidad se vive como una noche de luces en pareja o en familia, más que como una fiesta religiosa.",
                     "type": "cultural"
                   }
                 ]
@@ -1400,7 +1507,7 @@ export const TRIP_DATA: TripItinerary = {
               "title": "Cena de Navidad en Kita-Senju",
               "locationQuery": "Kita-Senju Station West Exit",
               "type": "food",
-              "suggestedTime": "17:45",
+              "suggestedTime": "18:30",
               "learnInfo": {
                 "title": "Kita-Senju",
                 "subtitle": "25 de Diciembre • Tokio",
@@ -1429,7 +1536,7 @@ export const TRIP_DATA: TripItinerary = {
               "reserveHow": "Online en Gurunavi (r.gnavi.co.jp/p735401) o teléfono 050-5486-5030. Preguntar por opción vegetariana (dashi ok); cancelar el día antes cuesta el 30%.",
               "price": "¥3.800 p.p.",
               "kidFriendly": true,
-              "suggestedTime": "17:45",
+              "suggestedTime": "18:30",
               "verify": true
             },
             {
@@ -1441,7 +1548,7 @@ export const TRIP_DATA: TripItinerary = {
               "meal": "cena",
               "reservation": "none",
               "price": "¥1.000-1.600",
-              "suggestedTime": "17:30",
+              "suggestedTime": "18:15",
               "verify": true
             },
             {
@@ -1454,7 +1561,7 @@ export const TRIP_DATA: TripItinerary = {
               "reservation": "none",
               "price": "¥1.000-3.000 p.p.",
               "kidFriendly": true,
-              "suggestedTime": "18:00",
+              "suggestedTime": "18:30",
               "verify": true
             },
             {
@@ -1467,7 +1574,7 @@ export const TRIP_DATA: TripItinerary = {
               "reservation": "recommended",
               "reserveHow": "Teléfono 050-5385-7577.",
               "price": "¥5.000 p.p.",
-              "suggestedTime": "18:00",
+              "suggestedTime": "18:30",
               "verify": true
             },
             {
@@ -1479,7 +1586,7 @@ export const TRIP_DATA: TripItinerary = {
               "meal": "comida",
               "reservation": "none",
               "price": "¥1.000-1.500",
-              "suggestedTime": "13:20",
+              "suggestedTime": "13:15",
               "verify": true
             },
             {
@@ -1492,7 +1599,7 @@ export const TRIP_DATA: TripItinerary = {
               "reservation": "none",
               "price": "< ¥1.000",
               "kidFriendly": true,
-              "suggestedTime": "13:20",
+              "suggestedTime": "13:15",
               "verify": true
             },
             {
@@ -1504,7 +1611,7 @@ export const TRIP_DATA: TripItinerary = {
               "meal": "comida",
               "reservation": "none",
               "price": "¥1.000-1.999",
-              "suggestedTime": "13:20",
+              "suggestedTime": "13:15",
               "verify": true
             },
             {
@@ -1516,15 +1623,15 @@ export const TRIP_DATA: TripItinerary = {
               "meal": "merienda",
               "reservation": "none",
               "price": "¥480",
-              "suggestedTime": "15:45",
+              "suggestedTime": "15:30",
               "verify": true
             }
           ],
-          "planNote": "Esquema del día: TX de Akihabara a Tsukuba (45 min) hacia las 08:30, bus Kantetsu 21A hasta la parada de 物質・材料研究機構 (a 1 minuto del JAXA), Space Dome desde las 10:00 y visita guiada a las 11:30 (reservar). Comida en Tsukuba sobre las 13:20 y TX de vuelta hacia las 14:30. Punto de decisión: si vais bien de tiempo, bajad en Nagareyama-Otakanomori y haced el paseo corto por Honcho; si no, seguid en TX hasta Kita-Senju. Cena sobre las 17:45. Anochece sobre las 16:30.",
-          "planB": "Si el pie de Lily no aguanta o se retrasa la visita: saltad Nagareyama, id directos en TX a Kita-Senju y cenad en Kashiwaya o en el sushi kaiten de la estación, sin caminar. Si no hay plaza en el tour de las 11:30, probad el de las 15:00 (colocando entonces la comida antes) o haced solo el Space Dome, que no necesita reserva.",
+          "planNote": "Esquema del día: TX de Akihabara a Tsukuba (45 min) hacia las 08:30 y bus Kantetsu 21A hasta la parada 物質・材料研究機構 (a 1 minuto del JAXA). Space Dome de 10:00 a ~11:45 (sin visita guiada). Bus de vuelta a Tsukuba Center, Tsukuba Expo Center de 12:15 a 13:10 y comida hacia las 13:15. TX de vuelta hacia las 14:30 y bajáis en Nagareyama-Otakanomori (~15:00). Taxi o bus hasta Honcho (unos 15-20 min, sin verificar) y ruta a pie: museo del Shiro-mirin, paneles de Kikkoman, tienda Akimoto y galería de caleidoscopios hasta ~16:45, cuando anochece. Vuelta a Otakanomori para ver la iluminación junto a la estación y TX a Kita-Senju (15 min) para cenar a las 18:30.",
+          "planB": "Si Lily se cansa o se retrasa el día: saltad el Expo Center y la parte de Honcho que no sea el museo del Shiro-mirin, y bajad directos a Kita-Senju. Cena sin caminar en el sushi kaiten de la estación o en el soba Kashiwaya. Si el 25 no abre el Expo Center, comed con calma y visitad el Geological Museum (gratis, 9:30-16:30) o id antes a Nagareyama.",
           "transport": {
             "id": "transport-5",
-            "title": "Tokio → Tsukuba → (Nagareyama) → Kita-Senju → Tokio",
+            "title": "Tokio → Tsukuba → Nagareyama → Kita-Senju → Tokio",
             "status": "pending",
             "passengers": "2 adultos y 2 niños",
             "note": "Horarios orientativos sin verificar: comprobad el TX exacto y el bus en Google Maps la víspera. Los menores de 12 años pagan media tarifa. Tarifas no verificadas; Akihabara–Asakusa en TX cuesta ¥230 adulto y ¥120 niño.",
@@ -1570,10 +1677,24 @@ export const TRIP_DATA: TripItinerary = {
                 "depart": "09:35",
                 "arrive": "09:45",
                 "detail": "Línea 21A, destino 荒川沖駅",
-                "note": "De 6 a 10 min. Taxi unos 10 min. Frecuencia y horario del viernes sin confirmar; la parada de vuelta es la de enfrente."
+                "note": "De 6 a 10 min. Taxi unos 10 min. Frecuencia y horario del viernes sin confirmar."
               },
               {
                 "id": "transport-5-4",
+                "mode": "bus",
+                "label": "Bus de vuelta (JAXA → Tsukuba Center)",
+                "from": "物質・材料研究機構 (JAXA)",
+                "fromKanji": "物質・材料研究機構",
+                "fromQuery": "JAXA Tsukuba Space Center",
+                "to": "Tsukuba Center",
+                "toKanji": "つくばセンター",
+                "toQuery": "Tsukuba Center Bus Terminal",
+                "depart": "11:50",
+                "arrive": "12:10",
+                "note": "Parada de enfrente de la de ida. Horarios sin confirmar: comprobad el siguiente bus al llegar. Taxi como alternativa."
+              },
+              {
+                "id": "transport-5-5",
                 "mode": "train",
                 "label": "Tsukuba Express (Tsukuba → Nagareyama-Otakanomori)",
                 "from": "Tsukuba",
@@ -1584,10 +1705,38 @@ export const TRIP_DATA: TripItinerary = {
                 "toQuery": "Nagareyama-Otakanomori Station",
                 "depart": "14:30",
                 "arrive": "15:00",
-                "note": "Para la opción Nagareyama. Después bus, tren Tobu o taxi hasta el casco antiguo (unos 15-20 min): comprobadlo en Google Maps."
+                "note": "Unos 30 min en rápido, sin verificar. Bajad en Otakanomori."
               },
               {
-                "id": "transport-5-5",
+                "id": "transport-5-6",
+                "mode": "bus",
+                "label": "Taxi o bus a Honcho (Otakanomori → casco antiguo)",
+                "from": "Nagareyama-Otakanomori",
+                "fromKanji": "流山おおたかの森駅",
+                "fromQuery": "Nagareyama-Otakanomori Station",
+                "to": "Nagareyama Honcho",
+                "toKanji": "流山本町",
+                "toQuery": "Shiro Mirin Museum Nagareyama",
+                "depart": "15:05",
+                "arrive": "15:25",
+                "note": "No he podido verificar ninguna línea de bus directa con horario. Lo más fiable con el pie de Lily es un taxi desde la parada de la salida oeste, unos 15-20 min (precio sin verificar). Si queréis bus, mirad Google Maps o Navitime en destino."
+              },
+              {
+                "id": "transport-5-7",
+                "mode": "bus",
+                "label": "Taxi o bus de vuelta (Honcho → Otakanomori)",
+                "from": "Nagareyama Honcho",
+                "fromKanji": "流山本町",
+                "fromQuery": "Shiro Mirin Museum Nagareyama",
+                "to": "Nagareyama-Otakanomori",
+                "toKanji": "流山おおたかの森駅",
+                "toQuery": "Nagareyama-Otakanomori Station",
+                "depart": "16:55",
+                "arrive": "17:15",
+                "note": "Pedid el taxi o consultad el bus cuando salgáis. Un taxi desde el centro también se puede reservar por teléfono."
+              },
+              {
+                "id": "transport-5-8",
                 "mode": "train",
                 "label": "Tsukuba Express (Nagareyama-Otakanomori → Kita-Senju)",
                 "from": "Nagareyama-Otakanomori",
@@ -1596,12 +1745,12 @@ export const TRIP_DATA: TripItinerary = {
                 "to": "Kita-Senju",
                 "toKanji": "北千住駅",
                 "toQuery": "Kita-Senju Station",
-                "depart": "17:10",
-                "arrive": "17:25",
-                "note": "15 min y ¥580 adulto en TX rápido. Si no hacéis Nagareyama, id directo de Tsukuba a Kita-Senju."
+                "depart": "17:50",
+                "arrive": "18:05",
+                "note": "15 min y ¥580 adulto en TX rápido, tras ver la iluminación junto a la estación."
               },
               {
-                "id": "transport-5-6",
+                "id": "transport-5-9",
                 "mode": "metro",
                 "label": "Vuelta al hotel (Kita-Senju → Asakusabashi)",
                 "from": "Kita-Senju",
@@ -1610,8 +1759,8 @@ export const TRIP_DATA: TripItinerary = {
                 "to": "Asakusabashi",
                 "toKanji": "浅草橋駅",
                 "toQuery": "Asakusabashi Station",
-                "depart": "20:00",
-                "arrive": "20:30",
+                "depart": "20:15",
+                "arrive": "20:45",
                 "note": "Con TX hasta Asakusa (6 min) y andando, o JR hasta Akihabara y Sobu. Comprobad la mejor opción en Google Maps."
               }
             ]

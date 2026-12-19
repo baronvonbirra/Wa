@@ -89,9 +89,9 @@ export const DAILY_MASCOT_MESSAGES: Record<string, MascotMessage> = {
     panko: "La tradición navideña japonesa es cenar pollo frito y tarta de nata con fresas (Shortcake). ¡Hoy hay que cumplir la tradición!"
   },
   '2026-12-25': {
-    koji: "¡Feliz Navidad! Hoy salís pronto hacia Tsukuba en el Tsukuba Express. El Space Dome abre a las 10:00 y la visita guiada es a las 11:30: si no la tenéis reservada, hacedlo cuanto antes. Y llevad efectivo, que allí no aceptan tarjeta.",
-    tama: "En Tsukuba, buscad el cohete H-II de unos 50 metros y el módulo Kibo, el laboratorio japonés de la Estación Espacial Internacional. Desde esa sala de control se opera de verdad. ¡Misión de astronautas!",
-    panko: "Para comer en Tsukuba, soba calentito junto a la estación. Si hay tiempo, en Nagareyama probad el helado de mirin; y para cenar el día de Navidad, pescado fresco en Kita-Senju."
+    koji: "¡Feliz Navidad! Hoy salís pronto hacia Tsukuba en el Tsukuba Express. El Space Dome abre a las 10:00 y no necesita reserva. Por la tarde, tomad un taxi desde Otakanomori hasta el casco antiguo de Nagareyama: anochece a las 16:30, ¡id a tiro hecho!",
+    tama: "En el Space Dome, buscad el cohete H-II de unos 50 metros y el modelo del módulo Kibo, el laboratorio japonés de la Estación Espacial Internacional. Y en Nagareyama, el mirin ya se hacía hace más de 200 años.",
+    panko: "Para comer en Tsukuba, soba calentito junto a la estación. En Nagareyama, el helado de mirin del museo; al volver, luces de Navidad junto a la estación de Otakanomori y pescado fresco para cenar en Kita-Senju."
   },
   '2026-12-26': {
     koji: "¡Hoy toca ruta larga pero ordenada! Palacio, Jimbocho, Yotsuya y Shinjuku. Si os pesa el día, Yasukuni o Yotsuya se pueden dejar. Y los jardines del Palacio solo abren sábado y domingo en esta semana.",
